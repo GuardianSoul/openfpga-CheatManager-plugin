@@ -1,0 +1,12 @@
+# DRAFT for the Cheat Manager and the plugin: no core reads its cheats yet, so it is in no package. See docs/platforms.md.
+name  = PC Engine CD
+tag   = PCD
+file  = pcecd.bin
+id    = filename
+code  = 6+2
+
+# For the plugin Update Cheat Files (docs/plugin.md)
+games   = Assets/pcecd/common
+read    = name cue
+lists   = libretro/libretro-database/master/cht/NEC - PC Engine CD - TurboGrafx-CD
+licence = CC BY-SA 4.0

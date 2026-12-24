@@ -1,0 +1,12 @@
+# DRAFT for the Cheat Manager and the plugin: no core reads its cheats yet, so it is in no package. See docs/platforms.md.
+name  = Virtual Boy
+tag   = VB
+file  = virtualboy.bin
+id    = filename
+code  = 8+2
+
+# For the plugin Update Cheat Files (docs/plugin.md)
+games   = Assets/virtualboy/common
+read    = name vb vboy bin
+lists   = libretro/libretro-database/master/cht/Nintendo - Virtual Boy
+licence = CC BY-SA 4.0

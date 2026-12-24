@@ -1,0 +1,26 @@
+cheats = 6 
+
+cheat0_desc = "Infinite Nitro"
+cheat0_code = "800845B8+0000+800845BA+0000"
+cheat0_enable = false 
+
+cheat1_desc = "Infinite Armor"
+cheat1_code = "80065B30+0000+80065B32+0000"
+cheat1_enable = false 
+
+cheat2_desc = "Infinite Offensive Weapon Energy"
+cheat2_code = "8005981A+6464"
+cheat2_enable = false 
+
+cheat3_desc = "Have 65 Million Dollars Code"
+cheat3_code = "D0098DFA+0100+80099954+FFFF"
+cheat3_enable = false 
+
+cheat4_desc = "4000 Experience Points After Your First Race"
+cheat4_code = "80099956+0FFF"
+cheat4_enable = false 
+
+cheat5_desc = "Enable Next World"
+cheat5_code = "D0098DFA+0800+80056274+000C"
+cheat5_enable = false 
+

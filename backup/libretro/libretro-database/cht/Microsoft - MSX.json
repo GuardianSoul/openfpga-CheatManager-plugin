@@ -1,0 +1,2216 @@
+{
+"tree": [
+{
+"path": "1942 (Japan).cht",
+"sha": "28534cb10d2180a94b069c1a55afeead744ae542"
+},
+{
+"path": "3-D Bomberman.cht",
+"sha": "2a2fd145c6aafb451f0e568102a458093f61834a"
+},
+{
+"path": "3D Knockout.cht",
+"sha": "12d7b4d4690ae2721b3e5b0e9db529bd9dbf723a"
+},
+{
+"path": "Abu Simbel Profanation.cht",
+"sha": "6704d7faa01be0be1c2cb730983804bd0a82c10e"
+},
+{
+"path": "Actman (Japan).cht",
+"sha": "7c5b914f643516d1ea80a165ec240fe557ea3076"
+},
+{
+"path": "Addicta Ball.cht",
+"sha": "813c80a526d82eaff6c46d85953d4c1b97a09311"
+},
+{
+"path": "After Burner.cht",
+"sha": "99c343c27484ef196460093ca6a0e27ceb9823f9"
+},
+{
+"path": "After the War (Part 1).cht",
+"sha": "f8ae7e8efe8ab53096ed5bf45bea3cc943f606c0"
+},
+{
+"path": "After the War (Part 2).cht",
+"sha": "d43ab7a754a1a5d6fb35499ec008ffab4d1c917e"
+},
+{
+"path": "Alcazar - The Forgotten Fortress (Japan).cht",
+"sha": "66f01605e06500908bfc4e8f18e22af623e98f49"
+},
+{
+"path": "Ale Hop!.cht",
+"sha": "13f1f486a7c4e6a6d18dfca3addf6b531a7abb7f"
+},
+{
+"path": "Alibaba and 40 Thieves (Japan).cht",
+"sha": "fe0555617d0ad82df75fa058b264ab40ca4cee42"
+},
+{
+"path": "Alien 8 (Japan).cht",
+"sha": "4abfdf103f0e4b6dd42eab521a1c3d3c2b8c04a1"
+},
+{
+"path": "Aliens - Electric Dreams.cht",
+"sha": "5e11e5e267246884b3ea29e27d707dff74466c3a"
+},
+{
+"path": "Aliens 2.cht",
+"sha": "5662e805cb50f01547731e77312002075a5e6bc5"
+},
+{
+"path": "Alpha Blaster.cht",
+"sha": "223db7a2c275b86f8f9eff881b94008df73f4934"
+},
+{
+"path": "Alpha Roid (Japan).cht",
+"sha": "e397b86d093d69154b6394177e8b779083f675c3"
+},
+{
+"path": "Altered Beast.cht",
+"sha": "255bc782902d02db463ccf4ca39bd9aacb621bc8"
+},
+{
+"path": "American Truck (Japan).cht",
+"sha": "d6cadcb7885f3485b2164a318108ab311985d91d"
+},
+{
+"path": "Anaza - Kaleidoscope Special (Japan).cht",
+"sha": "030f2a72de7eb83cdc58c80b27f62c00d624a3ef"
+},
+{
+"path": "Antarctic Adventure (Europe).cht",
+"sha": "b312b6a15724c32668e101faf2ecf8317d84c275"
+},
+{
+"path": "Aramo (Japan).cht",
+"sha": "6aca5fd2fba75323e030e4b7f2b3d2410e4c4e9e"
+},
+{
+"path": "Arkanoid (Japan).cht",
+"sha": "b3f4257b6d915208570fe4df38ec4f2a3f5adf15"
+},
+{
+"path": "Arkos.cht",
+"sha": "40ff4afbf54a98513ac357b1c4fb9c9c66e9436b"
+},
+{
+"path": "Army Moves.cht",
+"sha": "d639d1a77fae01243ca7d6aa43b00c2bc4f7b348"
+},
+{
+"path": "Aspar GP Master.cht",
+"sha": "14bdc0385d72696547d73b5e1d22ec65bf74b187"
+},
+{
+"path": "Astro Blaster.cht",
+"sha": "23d13dd576d1f742e89f37e36bc6d07acbab2a37"
+},
+{
+"path": "Astro Marine Corps (Part 1).cht",
+"sha": "6dc39f9b8d59a9275c660d9289d89700a1562d72"
+},
+{
+"path": "Astro Marine Corps (Part 2).cht",
+"sha": "2a52c6edbbb5bd6f5e1264e90300a24917b70372"
+},
+{
+"path": "Athletic Land (Japan).cht",
+"sha": "f9a9b86c5bd45e446bf29ff7245cb0f07b0b513e"
+},
+{
+"path": "Auf Wiedersehen Monty.cht",
+"sha": "7a2284b0b9159a76b8e015ef0fd4c6815857c126"
+},
+{
+"path": "Avenger.cht",
+"sha": "aac0283fac3ead2c9e30156997587150194da4a7"
+},
+{
+"path": "B.C.'s Quest (Japan).cht",
+"sha": "3a85c6b9eaaefe6b8c1bad226cc1ae43cf79d4ec"
+},
+{
+"path": "BMX Simulator.cht",
+"sha": "9432ad8b93aa252fb93f3097beccf8fc5ed04884"
+},
+{
+"path": "BOP!.cht",
+"sha": "78b4cbc40a09b4f64649b9a348197fc28978fce9"
+},
+{
+"path": "Back to the Future (Japan).cht",
+"sha": "ccd24fd50e52108cbec048cf338e21ff1bda9f38"
+},
+{
+"path": "Ball Out 2.cht",
+"sha": "0a1a68ca598c982e8ba77670bf70ef639574f24d"
+},
+{
+"path": "Ball Out.cht",
+"sha": "106d56ee96bc76893a54cd441d5ebbcad96e9dbe"
+},
+{
+"path": "Ballblazer.cht",
+"sha": "5d7d6b5a2e2faff29ff7788e92fbac325a45d245"
+},
+{
+"path": "Bank Panic (Japan).cht",
+"sha": "459c2dda1eb17d5d0087e3a431400886cc82d799"
+},
+{
+"path": "Barbarian.cht",
+"sha": "12009d41f2da1f56751753ed864f1ca56283d313"
+},
+{
+"path": "Batman (Japan).cht",
+"sha": "bb86216e67cba468de910864f5cc12addf62fb36"
+},
+{
+"path": "Batman - The Movie.cht",
+"sha": "2e820a1dd822729d7bdbcad163813a92af00fb16"
+},
+{
+"path": "Batten Tanuki no Daibouken (Japan).cht",
+"sha": "83986e254ead3110080db40081f6c9fb86c3cd44"
+},
+{
+"path": "Battle Chopper.cht",
+"sha": "a0ca57a811f647a538f59d5c1a21f707cfa4d0da"
+},
+{
+"path": "Battleship Clapton II (Japan) (Cassette).cht",
+"sha": "0a5496b3490c893c0f836d52c0f01cb4feb30e25"
+},
+{
+"path": "Battleship Clapton II (Japan).cht",
+"sha": "15bef28e5354d51fd6df6519a1ad2b635854afcb"
+},
+{
+"path": "BeTiled! (2007) (CEZ GS).cht",
+"sha": "6ebe4416e8e24a9c68e3785bd3ea5571b4513a15"
+},
+{
+"path": "Beam Rider (Japan) (Cassette).cht",
+"sha": "54770d83f8f952dc518621b773883672945f3b89"
+},
+{
+"path": "Beam Rider (Japan).cht",
+"sha": "ff74a4df265ea710545c87bc8b22eb2c6e5525f5"
+},
+{
+"path": "Bestial Warrior.cht",
+"sha": "603089ad3fa508191b0e859f66681bc75b10f9fa"
+},
+{
+"path": "Black Beard.cht",
+"sha": "1dff700f080606a609603cfaccc0e4a5cf05a445"
+},
+{
+"path": "Blagger.cht",
+"sha": "e2d899c9aa8fd13218b6d37cfe401975f0c80ca0"
+},
+{
+"path": "Blocus.cht",
+"sha": "1299c4089b45b56f276028d326dc1127bbf09d41"
+},
+{
+"path": "Blow Up.cht",
+"sha": "33b785638a5785cdc5ff44ad25b45778eff37f5c"
+},
+{
+"path": "Boggy '84 (Japan).cht",
+"sha": "8331b1460352def93187ecfe6be8ca0cb6b58f87"
+},
+{
+"path": "Bokosuka Wars (Japan).cht",
+"sha": "9b777a1160081ce18c11bdc3a0f74ff440d971ca"
+},
+{
+"path": "Bomb Jack.cht",
+"sha": "a74f41c424bbf34d73a879d76d03ffbdb2ac3f03"
+},
+{
+"path": "Bomb Man (2005) (Andrea Gasparrini).cht",
+"sha": "0c980a72ae7b86ffd838c92f42c09d6dd50c1994"
+},
+{
+"path": "Bomber House.cht",
+"sha": "3fcd50abc219654e0974acca42919e9de89327a8"
+},
+{
+"path": "Bomber King (Japan).cht",
+"sha": "94c9b43733e1fa07e66cde0af9c55052905668ea"
+},
+{
+"path": "Bomberman (Japan).cht",
+"sha": "1f1093c7b7453ebe1308ff50a874b6a782f56e6b"
+},
+{
+"path": "Bomberman Special (Japan).cht",
+"sha": "fe7b5650ba617a07227cf87526e1062e5e5b96e5"
+},
+{
+"path": "Boom.cht",
+"sha": "0fac49bcd0a9a4c6848c671893b4136bb5834166"
+},
+{
+"path": "Booty.cht",
+"sha": "2cc114876268a8dcee59da5b59d1182246ad32d8"
+},
+{
+"path": "Borfesu (Japan).cht",
+"sha": "690a2c4bb08a7bf8c4c9a573c92c5b912e7dcabc"
+},
+{
+"path": "Bosconian (Japan).cht",
+"sha": "6c77d61caf67636119225905ebf56d5f0b1f38be"
+},
+{
+"path": "Bouken Roman - Dota (Japan).cht",
+"sha": "42e1b9ad3e5c0bc4b1234938529ddf0e5cab81ee"
+},
+{
+"path": "Boulder Dash (Japan).cht",
+"sha": "c803d1a12745d795801dd87c09cfe9fe1cd5836d"
+},
+{
+"path": "Boulder Dash 2.cht",
+"sha": "9b0e4177024ea0f9450d1cc04a618a3a97f9eee1"
+},
+{
+"path": "Bounce.cht",
+"sha": "ab88ddd8bb4417e4e170431e2d75d36bef81961c"
+},
+{
+"path": "Bounder.cht",
+"sha": "b062b2930cb51bffb5c634f0a2e361eb697e6184"
+},
+{
+"path": "Break In (Japan) (Cassette).cht",
+"sha": "9be470f9dc24f0ef6c489e579c8803a23cf2ccef"
+},
+{
+"path": "Break In (Japan).cht",
+"sha": "8370d3197f49424fcbad255cdf3def28db4833a8"
+},
+{
+"path": "Break Out (Japan).cht",
+"sha": "5404b19be94a8a5057060a85b7bb48905a37d826"
+},
+{
+"path": "Breaker Breaker.cht",
+"sha": "e45727be6dd0084534809c84c2ba1accc2cb8779"
+},
+{
+"path": "Breakout! The Great Computer Adventure.cht",
+"sha": "518a91f8db154518f366b359466c3f7428d89c2e"
+},
+{
+"path": "Bronx.cht",
+"sha": "2dd5a84a0128e7c66f85dfa5326e7f8d8ff126bc"
+},
+{
+"path": "Brother Adventure (Korea).cht",
+"sha": "5edbf733197b721c4bdf21d672b8daace8b5ecbf"
+},
+{
+"path": "Bruce Lee (Japan).cht",
+"sha": "179a669fbc851d20c1efe18a51fd2a3be68326c7"
+},
+{
+"path": "Buck Rogers - Planet of Zoom.cht",
+"sha": "01abaab3956ea822d9b2ab02e03b865454858f44"
+},
+{
+"path": "Buggy Ranger.cht",
+"sha": "e74616521bd7cf55a1ac835dd7c320b4d5567b04"
+},
+{
+"path": "Burgerkill.cht",
+"sha": "f3ec49f280900517ecf5c6698d184b435128121d"
+},
+{
+"path": "Bytebusters.cht",
+"sha": "1ede6cb4057081890aa5849d15415afece3ec286"
+},
+{
+"path": "Cabbage Patch Kids (Japan).cht",
+"sha": "0e54bc6219790a6cfa899a25ff0e259b2131b8e3"
+},
+{
+"path": "Camelot Warriors.cht",
+"sha": "a669993f6ccc04fcd32592c5a201cdfab123d8d7"
+},
+{
+"path": "Cannon Ball (Japan).cht",
+"sha": "f5b1952311c11d2c801dd85e3ac7a6d87056897c"
+},
+{
+"path": "Caos Begins (2007) (Hikaru Games).cht",
+"sha": "8076cbe32e01ebd929d75f4e7271e1b7a4776476"
+},
+{
+"path": "Capitan Sevilla.cht",
+"sha": "120d899d48842f1e7a70f539099b02079db2b9c1"
+},
+{
+"path": "Captain Chef (Japan).cht",
+"sha": "9bf1db7db1e17cb4c4cf62dbe686feab765ffd08"
+},
+{
+"path": "Car Fighter (Japan).cht",
+"sha": "a6fad4b5e494abd538fe29daa2fa7ab1e496ee83"
+},
+{
+"path": "Casanova.cht",
+"sha": "af25e319b2cda719afc45d66abd0bf3e71f8cbd6"
+},
+{
+"path": "Castle Excellent (Japan).cht",
+"sha": "6e26c8eb83669b0a4790c8f59b938f8ffe7d3726"
+},
+{
+"path": "Castle, The (Japan).cht",
+"sha": "6e26c8eb83669b0a4790c8f59b938f8ffe7d3726"
+},
+{
+"path": "Caverns of Titan (2005) (v1.1) (JLTurSan).cht",
+"sha": "4a604d05010e66fbfc6bd7f2849db4a278a74bc7"
+},
+{
+"path": "Chack'n Pop (Japan).cht",
+"sha": "c8697b98f3eaa2b177f7007ab191ac9eff388165"
+},
+{
+"path": "Chase H.Q..cht",
+"sha": "e0da74c685a7437167eb6f6d735df636e0107882"
+},
+{
+"path": "Cheating Wives (2005) (Crappysoft).cht",
+"sha": "e69d2b285b8985908c75205a20c93cfbd9ecc9c3"
+},
+{
+"path": "Chicken Chase.cht",
+"sha": "610a7bf96c29bfa1280e7c93e36aa6b9fd5af0b0"
+},
+{
+"path": "Chiller.cht",
+"sha": "382cd29cb59f170aaf5d036a555760fc0c0a6667"
+},
+{
+"path": "Chocobo Racing (2004) (HL-Soft).cht",
+"sha": "55837c6977b36a83810b37e62f2180a9fac65e7a"
+},
+{
+"path": "Choplifter (Japan).cht",
+"sha": "87275f3b336993ed1bf09d755f250f92efd0b2e0"
+},
+{
+"path": "Chopper.cht",
+"sha": "82c9fe3c63d01fb42c0bddf1b8d4fa47b3c53be2"
+},
+{
+"path": "Chubby Gristle.cht",
+"sha": "dc71add16922a0429f4c7615e09cb29173f92410"
+},
+{
+"path": "Chuckie Egg.cht",
+"sha": "601f46e3faf0367b0e2160c12760c8565b750121"
+},
+{
+"path": "Circus Charlie (Japan) (En) (Wii U Virtual Console).cht",
+"sha": "e460b81457b1a0c57ec1a7fea75b235609ba2847"
+},
+{
+"path": "Coaster Race (Japan).cht",
+"sha": "5b188fd0d551dd35f09b705079295a3374365db5"
+},
+{
+"path": "Cocos.cht",
+"sha": "d1467a71eeda4569b12e0b07df96faf7511c6ba9"
+},
+{
+"path": "Comando Tracer.cht",
+"sha": "6d1ee6c39daf7574d12cff76efed66973ca05f5e"
+},
+{
+"path": "Combat!.cht",
+"sha": "940da1e074b3d98bf883232f11bba5c41bbfc1fb"
+},
+{
+"path": "Come On! Picot (Japan).cht",
+"sha": "d1bc7f66240365443340f146f8ede522b54cc481"
+},
+{
+"path": "Comic Bakery (Japan).cht",
+"sha": "9a81f13288c4fbe2e1bb46072cf1e584c33c0ed1"
+},
+{
+"path": "Congo Bongo.cht",
+"sha": "509a212b6b4aaddeba33c78dc149863cc9f3563b"
+},
+{
+"path": "Corsarios.cht",
+"sha": "a81ecb1166f68cf55998a2aee8c14ab6561810ba"
+},
+{
+"path": "Cosmic Battle (2005) (Beta) (Vendetta).cht",
+"sha": "b81fb4c6104678bcc952a83c8b169a7e326e0ef7"
+},
+{
+"path": "Cosmo-Explorer (Japan).cht",
+"sha": "c18483bb36a3ff0844c56997577e37f7c903abb8"
+},
+{
+"path": "Craze (Japan).cht",
+"sha": "366828218fbf58ef8513486a02c876697dc67741"
+},
+{
+"path": "Crazy Buggy (2005) (Crappysoft).cht",
+"sha": "f30626e29014320c1d2bc2467db7f1dc11c1589a"
+},
+{
+"path": "Cross Blaim (Japan).cht",
+"sha": "26725386e9ae01f3d3277ce3fad12412bb032c0c"
+},
+{
+"path": "Crusader (Japan).cht",
+"sha": "6279b8af3497aa2b1e0944a1d81d3f077b17e9c6"
+},
+{
+"path": "Cure, The (2005) (XL2S Entertainment).cht",
+"sha": "3776de65929abf13e9a6bae42f0653e93cea174b"
+},
+{
+"path": "Curro Jimenez.cht",
+"sha": "5f882f0864aeafa1e8edf0cfed496e145daacccb"
+},
+{
+"path": "Cyberbig.cht",
+"sha": "8af7be9e187ef7eb1b5aa3f8bdee0a55d538149d"
+},
+{
+"path": "Daidasso (Japan) (Cassette).cht",
+"sha": "65b39c150322df8921abb4176535c31bd96784d9"
+},
+{
+"path": "Daidasso (Japan).cht",
+"sha": "f186045481ca38347b75cbf3355a5df5e5a69ab7"
+},
+{
+"path": "Daiva Story 4 - Asura's Bloodfeud (Japan).cht",
+"sha": "59bb1bf26681c3f6fde1912707ea114abd9a6b0f"
+},
+{
+"path": "Danger X4 (Japan).cht",
+"sha": "2ba7cc87dfa4516e42670359d69210ac946ace79"
+},
+{
+"path": "David II (Japan).cht",
+"sha": "fef2f2ab63c3d9f81245e3259c71786e2985017a"
+},
+{
+"path": "Death Wish 3.cht",
+"sha": "c6b65f6e61079f992770ef92d5c0f0fb0ec4b88a"
+},
+{
+"path": "Decathlon (Japan).cht",
+"sha": "eb90397fa4a153f923a0f27812da6daf3e80342e"
+},
+{
+"path": "Deep Dungeon (Japan).cht",
+"sha": "dbf57a1564e48969a40a31d2deb33f4c05bf7a9e"
+},
+{
+"path": "Deep Dungeon II (Japan).cht",
+"sha": "e8839560147d21304d9ac5c8820ab17300b2ef00"
+},
+{
+"path": "Demon Crystal, The (Japan).cht",
+"sha": "42447078e4c701dbe852719e7e812bd2438f7d96"
+},
+{
+"path": "Demonia.cht",
+"sha": "bde21761d22f476444c2fbcfe932bc502d1a38b5"
+},
+{
+"path": "Desolator.cht",
+"sha": "0ed5d25e638670dc46b6ab8933562b6611732653"
+},
+{
+"path": "Devil Zone.cht",
+"sha": "411556b0721b78c63ad33884950acb60155ecde3"
+},
+{
+"path": "Devil's Heaven (Japan).cht",
+"sha": "039119d3cd7dea7bfe7e65d75ffd5a0947fa73e7"
+},
+{
+"path": "Dig Dug (Japan).cht",
+"sha": "9d401ca4682019079f5cada66759fd7cadbe6c9a"
+},
+{
+"path": "Digital Devil Monogatari Megami Tensei (Japan).cht",
+"sha": "4bf34ecd6afcf5f673077d0c547640a7bb19c120"
+},
+{
+"path": "Disc Warrior.cht",
+"sha": "67dd450f9b525a10c839690df0302cce420f8556"
+},
+{
+"path": "Discovery.cht",
+"sha": "04b09c6565098a897f644357d08094e4587d579a"
+},
+{
+"path": "Docteur Galaxie.cht",
+"sha": "571a77231e7ba562fcbfe99bf85248c2af53a3da"
+},
+{
+"path": "Dog Fighter.cht",
+"sha": "7f51edb02d64bfbd78aa5687ea5d46ee1450f76b"
+},
+{
+"path": "Doki Doki Penguin Land (Japan).cht",
+"sha": "532745144c2afcc0ba8090c6b062dcc21dbb9202"
+},
+{
+"path": "Donkey Kong.cht",
+"sha": "aaf42c717d80e96f5448c047cc957028adbda47d"
+},
+{
+"path": "Dorodon (Japan).cht",
+"sha": "ef3f92ead99c8e2f78e3a6423eb0c9c0e1c49290"
+},
+{
+"path": "Double Dragon (Korea).cht",
+"sha": "87c53bef41c0ea1bd8a8d4e052e20153b6e756b5"
+},
+{
+"path": "Double Dragon II - The Revenge.cht",
+"sha": "cd94d95b659073695bf74746e5cfc42a6f4ead6f"
+},
+{
+"path": "Dr. Archie.cht",
+"sha": "c0db619b4919c8663fbc9b8e888f5dd10ae096bd"
+},
+{
+"path": "Dragon Quest (Japan).cht",
+"sha": "9a61fedc7d9d9b20e0f637362bbf95e8329d7066"
+},
+{
+"path": "Dragon Quest II (Japan).cht",
+"sha": "c2e252773140c3b464ac3b7e43e09fb442b0481f"
+},
+{
+"path": "Dragon Slayer (Japan).cht",
+"sha": "27eadef0f45f1aaa2344debe48f028ea8484c892"
+},
+{
+"path": "Dragon Slayer IV - Drasle Family (Japan).cht",
+"sha": "cc8110b5e2c504c60f0d08b3122f47648b8da00b"
+},
+{
+"path": "Drainer (Japan).cht",
+"sha": "8b56e4c33cf63cc6bc7eea9cb89752b72212569b"
+},
+{
+"path": "Drome.cht",
+"sha": "e6ff6659faba03033cbd3cbd9074f1221f3b5d5b"
+},
+{
+"path": "Duck Hunt (2004) (Karoshi Corp).cht",
+"sha": "54e0cedd00f0d29d8faaf3d38b2b30bb82b15093"
+},
+{
+"path": "Dustin.cht",
+"sha": "c3eb54027ab125c2f80969696afdbed4755ad20c"
+},
+{
+"path": "Dynamite Dan.cht",
+"sha": "7fb947fd706006a58e9a3a3c1b5e63dcdabcce52"
+},
+{
+"path": "Eat Blue! (2004) (Paxanga Soft).cht",
+"sha": "bb5b6ee15e9088cc3e49a864e62c787c9b762cd9"
+},
+{
+"path": "Eat Blue! (2004) - User Levels.cht",
+"sha": "26248eb733e1fec69b2abe0ee2c8a69dc89a5474"
+},
+{
+"path": "Eggerland Mystery (Japan).cht",
+"sha": "6399366198dabf5c19d8c08e6c9b4a9b8bb4d2c2"
+},
+{
+"path": "El Capitan Trueno.cht",
+"sha": "5febb4b64c9913b07d3f9aa83f1c444c4be27aa6"
+},
+{
+"path": "Elevator Action (Japan).cht",
+"sha": "6c5146dbd6afbf0afd287f66f7a6ee64f1bb0e33"
+},
+{
+"path": "Eric and the Floaters.cht",
+"sha": "aa6714fe00ffc50d0243a1d7355acccb2aa30c29"
+},
+{
+"path": "Escape.cht",
+"sha": "af5d23ab3eb6037b603c6611dec072f26f62165c"
+},
+{
+"path": "Exerion (Japan).cht",
+"sha": "1599bf1edaa8f38716ab056f4e1c927d2da2c701"
+},
+{
+"path": "Exerion 2 - Zorni.cht",
+"sha": "1599bf1edaa8f38716ab056f4e1c927d2da2c701"
+},
+{
+"path": "Exoide-Z (Japan).cht",
+"sha": "07d8d7a22623d04c42b9a16c4b88763f545858a2"
+},
+{
+"path": "Exoide-Z Area 5 (Japan).cht",
+"sha": "75aaa23ec8b058de7f9475cce15ce3b6b97e01b6"
+},
+{
+"path": "F-1 Spirit - The Way to Formula-1 (Japan).cht",
+"sha": "0b4f0a684d418d2ad932e0897fda230a757e663b"
+},
+{
+"path": "Factory Infection (2004) (Karoshi Corp).cht",
+"sha": "8651c304268bfcdbdf6fc81db48cb608b91a691f"
+},
+{
+"path": "Fairy (Japan).cht",
+"sha": "a9cca75d134ee2fb4444df7fbb88fecf7b7aac0d"
+},
+{
+"path": "Fairy Land Story, The (Japan).cht",
+"sha": "3ec0061940bd9d0559de8f3c4f2285a78482d487"
+},
+{
+"path": "Fantasy Zone (Japan).cht",
+"sha": "a90c5831eb27ea5feda76ae26e5474026a3537e6"
+},
+{
+"path": "Fernando Martin Basket Master.cht",
+"sha": "5b1fbf37038c778a752a36d5cc6e25e7da7f59ce"
+},
+{
+"path": "Fernando Martín Basket Master - Executive Version.cht",
+"sha": "a0824f38754e09915afb496c80e85fa0ad5c7ad3"
+},
+{
+"path": "Feud.cht",
+"sha": "cc7d065662e0dfa93f8ce7c1faa081116181acc0"
+},
+{
+"path": "Final Justice (Japan).cht",
+"sha": "8901bd1a492d54f2214dd9552c5f1d2c9e745a92"
+},
+{
+"path": "Final Zone Wolf (Japan).cht",
+"sha": "285fea630402ffee38d7043793007db641a2a496"
+},
+{
+"path": "Fire Rescue (Japan) (Cassette).cht",
+"sha": "d8cc7959b62f67dc04ed04ee194cb9b531dedba3"
+},
+{
+"path": "Fire Rescue (Japan).cht",
+"sha": "fcb6fe980e6f14c97bef1b8281a0219b0f74ef06"
+},
+{
+"path": "Firehawk - Thexder the Second Contact.cht",
+"sha": "7ab63d5118bdb61735526651745d4085ce5b34e5"
+},
+{
+"path": "Firehawk.cht",
+"sha": "d0467b759114f7235056c58527be6f2f7c1cc968"
+},
+{
+"path": "Flash Splash (Japan).cht",
+"sha": "dd30cf57bbb42c47bad2dafc710819872d89ee8c"
+},
+{
+"path": "Flicky (Japan).cht",
+"sha": "833b7b6b718d06826588fcac4d391616dc592034"
+},
+{
+"path": "Fly-boat.cht",
+"sha": "b92a3221ee8dc8f096567e9e8e4fd6c1c1fc978d"
+},
+{
+"path": "Freddy Hardest in South Manhattan.cht",
+"sha": "e9b29bdbefe5e307cf014a1b944f57694fed2b9a"
+},
+{
+"path": "Freddy Hardest.cht",
+"sha": "5a05730f1265ae4032b192e4a25f76b6a760352a"
+},
+{
+"path": "Frog (Ace Software).cht",
+"sha": "ec9fa5e745d117430fcdcd5ccde418d86646a3da"
+},
+{
+"path": "Frog.cht",
+"sha": "102b3f164c908d42117f4f408d731d8627470a23"
+},
+{
+"path": "Frogger (Japan).cht",
+"sha": "00e17129e05989496181f7688e2d17ea26848b80"
+},
+{
+"path": "Front Line (Japan).cht",
+"sha": "bb2c681e1ff25aca0a739ff768820b792f9dea2c"
+},
+{
+"path": "Fruity Frank.cht",
+"sha": "84637302cf485558019217714db0836e64147fc7"
+},
+{
+"path": "Funky Mouse (Japan).cht",
+"sha": "6293a698de2b64e83b9c592230ad765217bade87"
+},
+{
+"path": "Future Knight.cht",
+"sha": "2e25b4e56105bb12bc59b206bbf2b8ce048152a6"
+},
+{
+"path": "GP World (Japan).cht",
+"sha": "898f616809894c2b391df341944f2db12583093a"
+},
+{
+"path": "Galaga (Japan).cht",
+"sha": "73161740b6716bf5fa497601bea1c7828ba51775"
+},
+{
+"path": "Galaxian (Japan).cht",
+"sha": "cae4492fbe264181f550863b184822bd773d020c"
+},
+{
+"path": "Gall Force.cht",
+"sha": "604817647446724bcf7b9f540635d3d3498b790c"
+},
+{
+"path": "Game Over (Part 1).cht",
+"sha": "9f6939b0accb26df038638c3f3e32898febc9c60"
+},
+{
+"path": "Game Over (Part 2).cht",
+"sha": "e30420c33f1d68fe1e590f588a66d732ed92d9aa"
+},
+{
+"path": "Game Over II (Part 1).cht",
+"sha": "499a5cec9061277ee60ac0343aedebff3f3304a1"
+},
+{
+"path": "Game Over II (Part 2).cht",
+"sha": "2fd9a809f26f01157d46d512b2da61255b0a45c6"
+},
+{
+"path": "Ghostbusters (Europe).cht",
+"sha": "5b2482a9a540e7dbbf461a245e0818cc748d4f16"
+},
+{
+"path": "Ghostbusters II.cht",
+"sha": "b339e50d8f6935e17a87ce73993e10dbdfaf41db"
+},
+{
+"path": "Girl's Garden.cht",
+"sha": "e39ba868f1e735ebdf77886b81b08a11e93304b4"
+},
+{
+"path": "Godzilla-kun.cht",
+"sha": "fe97c8a64add1715bfce08f9c19f8405fcf6241f"
+},
+{
+"path": "Golvellius (Japan).cht",
+"sha": "8a1d1e22a6f16677ba8b1cb43472ceba29b11215"
+},
+{
+"path": "Goody.cht",
+"sha": "850b924cc2ce6da5a72feeeac346c32703bf72c4"
+},
+{
+"path": "Goonies, The (Japan).cht",
+"sha": "8b74344b59feb68656811e0cf162c8b9dc17f375"
+},
+{
+"path": "Gradius (Japan) (Wii U Virtual Console).cht",
+"sha": "104f8723392685555ee95f9b41aa36b57bcb235a"
+},
+{
+"path": "Gradius 2 (Japan, Europe) (En) (Wii U Virtual Console).cht",
+"sha": "6b59e9a8fe55b0e08d9aa6463877d5a607374ac1"
+},
+{
+"path": "Gradius 2 - Nemesis 2.cht",
+"sha": "c7e612bca2584b10139b5a86452c6a67301db2da"
+},
+{
+"path": "Green Beret (Europe).cht",
+"sha": "395229a30cbd470e7e0a12fe30886392d8443e9b"
+},
+{
+"path": "Gremlins 2.cht",
+"sha": "9cff867679f006260f986d8ce520ec5dfc8ca0f4"
+},
+{
+"path": "Griel's Quest for the Sangraal (2005) (Karoshi Corp).cht",
+"sha": "92abe214f4eced05ee0e71fff018626b4f916bd4"
+},
+{
+"path": "Grog's Revenge (Japan).cht",
+"sha": "4a1057c3e68fbf3df81f23d4576fbb43d329a119"
+},
+{
+"path": "Guardic (Japan).cht",
+"sha": "3fa4d005f27c3d3bcc6d8a919e91064c2234dc16"
+},
+{
+"path": "Gulkave (Japan).cht",
+"sha": "1bf2cbf3031445464e453dcaadb5574c97d4be15"
+},
+{
+"path": "Gun Fright (Japan).cht",
+"sha": "1234a7641dde830b092352bfdf49fde4f1e49fc3"
+},
+{
+"path": "Guru Logic.cht",
+"sha": "e92f65ab10eaa4f13033c3acc1b1b2124e038b27"
+},
+{
+"path": "Gusano.cht",
+"sha": "454508c96d9cc7e5ecd517a178ffe9e75a111033"
+},
+{
+"path": "Guttblaster.cht",
+"sha": "8fc644c39aa4deb0ebeb7179023be8415ee17ccd"
+},
+{
+"path": "Gyro Adventure.cht",
+"sha": "2e8e9b68b3de6fdda59e0d504edc43c8daf27add"
+},
+{
+"path": "Gyrodine (Japan).cht",
+"sha": "8ce8496cb51c9dff03a84c3654f053c6f7f0ad3a"
+},
+{
+"path": "H.E.R.O. (Japan) (Cassette).cht",
+"sha": "d99627bcbdd4177bd8595d61d496a5fcafe14488"
+},
+{
+"path": "H.E.R.O. (Japan).cht",
+"sha": "5789ba8b1cc58bdbe027029ba996e9ea199cceae"
+},
+{
+"path": "Hades no Monsho (Japan).cht",
+"sha": "21d784c0b575640f54b77c5bff8134bade49683a"
+},
+{
+"path": "Hammer Boy.cht",
+"sha": "9fd4558b3b33cb51b5e886e4c3c43159ede3c379"
+},
+{
+"path": "Hang-On (Japan).cht",
+"sha": "0ea9a0d169c30a04f13387e8510725f174877884"
+},
+{
+"path": "Happy Fret.cht",
+"sha": "a94a1026baab4cf51c3c0bf0ab621975b757126b"
+},
+{
+"path": "Hard Boiled.cht",
+"sha": "bafa8bd7c451b8fffdb9c48e8efdd1789a53e82b"
+},
+{
+"path": "Haunted House.cht",
+"sha": "557f68282d2cca51ddc09997d7cd0adf22c6768c"
+},
+{
+"path": "Head Over Heels.cht",
+"sha": "9a16714fe44e809188e6c3148998dcb2781b5f36"
+},
+{
+"path": "Heist, The (Japan).cht",
+"sha": "54cde6f55c0eb381cc5cd64a59f701d671212319"
+},
+{
+"path": "Hercule.cht",
+"sha": "a06fbc8ecc09b23d070b952944b5fd6a7954a2a7"
+},
+{
+"path": "High Way Star (Japan).cht",
+"sha": "bfd0ab03a2de4951554312a99738cdb3b6cdb86a"
+},
+{
+"path": "Highway Encounter.cht",
+"sha": "ed4dc11d496d56f4de82c391584522f23fd14ce3"
+},
+{
+"path": "Hole in One Professional (Japan).cht",
+"sha": "76d7e2f2b8eb1727e500cad5bf4872b6b3c7c801"
+},
+{
+"path": "Hopper (Europe).cht",
+"sha": "cee8453795075e55ec05323386cf91f29b558b64"
+},
+{
+"path": "Howard the Duck.cht",
+"sha": "524f2fce6c502201a902e954be0ae59f5f4a8dcb"
+},
+{
+"path": "Humphrey.cht",
+"sha": "75fc03c6e9fd230ccc8bb19911a1e65d201e4417"
+},
+{
+"path": "Hunchback.cht",
+"sha": "7608aa7f5778648a6b77d6df2d12e187edfaa2db"
+},
+{
+"path": "Hundra.cht",
+"sha": "00f099df441d2c4c44fc2a525efbfdc9216261d0"
+},
+{
+"path": "Hustle! Chumy (Japan) (Disk).cht",
+"sha": "1b225c81e7ae5464eb7b5340962a003ee81b31fa"
+},
+{
+"path": "Hustle! Chumy (Japan).cht",
+"sha": "d6f1db62cfb219af2c9bba02a0185bf7651df137"
+},
+{
+"path": "Hydlide (Japan).cht",
+"sha": "f10b8661e3adb859ad51a2b251f4238d46ce2f59"
+},
+{
+"path": "Hydlide 2.cht",
+"sha": "516faa85e884b378af1f44774d7c6251f3219507"
+},
+{
+"path": "Hydlide 3 - The Space Memories (Japan).cht",
+"sha": "df53a883c8cedfa453103693964523af5a565b72"
+},
+{
+"path": "Hype.cht",
+"sha": "03a663f614cfb17d7440a7104ab2e851d31fc75b"
+},
+{
+"path": "Hyper Olympic 1 (Japan).cht",
+"sha": "0f1be30bd0b9d52e224046ebc0167bf72ca467b6"
+},
+{
+"path": "Hyper Olympic 2 (Japan).cht",
+"sha": "3262c5ffbd9746b58d147e66c9207174b4941a72"
+},
+{
+"path": "Hyper Rally (Japan).cht",
+"sha": "f957acbe07904197749e4d6a32c3507ec4d3a4bb"
+},
+{
+"path": "Hyper Sports 1 (Japan).cht",
+"sha": "8648d2024aa8853a96482270eeaa744616c46830"
+},
+{
+"path": "Hyper Sports 2 (Japan) (Wii U Virtual Console).cht",
+"sha": "94663b63979b5518d2f9d4efd42fe59a729f0ce1"
+},
+{
+"path": "Hyper Sports 3 (Japan).cht",
+"sha": "f8d4e9cbb5743b5d50da8371b47137c6cb7ea0fd"
+},
+{
+"path": "ICE.cht",
+"sha": "a24d053f040b04e5433d0250257031867027d725"
+},
+{
+"path": "INK (Cassette).cht",
+"sha": "416d1ccdf7ff7604dc7275e3e083e210702cb4c4"
+},
+{
+"path": "INK.cht",
+"sha": "3bc82ced9b4d73bb01b668c992a8120de7c605e7"
+},
+{
+"path": "Ice World (Japan).cht",
+"sha": "64f0d6ac7dffa997ee97f5ac7412d700c77bf30c"
+},
+{
+"path": "Iga Ninpouten 1.cht",
+"sha": "d4c892f8085aa12ba8465f9d79eac97eefa0c383"
+},
+{
+"path": "Iga Ninpouten 2 - Small Ninja 2 (Japan).cht",
+"sha": "42ef580b3cf2e7229051a6993f9a7ce13c54c5ce"
+},
+{
+"path": "Iligks Episode IV - The Maze of Illegus.cht",
+"sha": "95e9f8ab2cb619d6e47eda7de608a56c8c32cfc3"
+},
+{
+"path": "Iligks Episode One - Theseus.cht",
+"sha": "d5cf00c4bd53f6bba4736c33e0cf508bd7bf4677"
+},
+{
+"path": "Illusions.cht",
+"sha": "3418f42af020f5c6529319fd3c55540519dc0120"
+},
+{
+"path": "Inca.cht",
+"sha": "9cbb244dd2a78f188a64a235b08deb2f3bff596e"
+},
+{
+"path": "Indian no Bouken (Japan).cht",
+"sha": "d1d3a0ee7adc0eff42206dfaadf4293fee1dc1fd"
+},
+{
+"path": "Indiana Jones and the Last Crusade.cht",
+"sha": "7ecfd9d9b2d8ecd6e590be8b756ac16b96f21514"
+},
+{
+"path": "Indiana Jones and the Temple of Doom.cht",
+"sha": "f1a956aae4cb82475dbb41c253c6d3b916f8cde0"
+},
+{
+"path": "Indy 500.cht",
+"sha": "9f88a16bf19e8f3b491075536d403e2e73c9f6c5"
+},
+{
+"path": "Inspecteur Z.cht",
+"sha": "82d15191d3885a710854941b2ae23babd06875d7"
+},
+{
+"path": "Iron Star.cht",
+"sha": "dd44aa2c2451a5ef9e7f258c268ed7efa711babc"
+},
+{
+"path": "Issunhoushi No Donnamondai (Japan).cht",
+"sha": "1192e313770e0be451f1af38661189a693f1998d"
+},
+{
+"path": "J.P. Winkle (Japan).cht",
+"sha": "88f1c73ffdc5ac7f945016d72ea3ee49b83f20c8"
+},
+{
+"path": "Jack the Nipper II - In Coconut Capers.cht",
+"sha": "35595ab76c9e9e6dc90e3d659ea1b8ef25df4013"
+},
+{
+"path": "Jack the Nipper.cht",
+"sha": "cd9f6a5868d04d18f630d1642403e861f4fe9f00"
+},
+{
+"path": "Jackson City.cht",
+"sha": "a98b098725002ebc3f4c5b165658fcc709004d71"
+},
+{
+"path": "Jagur (Japan).cht",
+"sha": "0cc226f5f1866a1acc77375978949729e523f4e5"
+},
+{
+"path": "Jaws.cht",
+"sha": "5ded3adebfc4952748812d110d7df153fed8ecd9"
+},
+{
+"path": "Jet Bomber.cht",
+"sha": "db68cb4f0bae314482e4ee1910d4e1b43b0bb643"
+},
+{
+"path": "Jet Fighter (Eurosoft).cht",
+"sha": "21b418ccb55ba0a1ec143bcaac9ff1674e69e4c1"
+},
+{
+"path": "Jet Set Willy (Japan).cht",
+"sha": "41edf07ec9c84570a3121bce48374499b069366b"
+},
+{
+"path": "Jimmy Quest.cht",
+"sha": "6c327c52450e7c7cb6738a86370ee11a8aa46405"
+},
+{
+"path": "Joe Blade.cht",
+"sha": "bcc29b58fa799b4be8f19a2c4b7ac16a02d589ef"
+},
+{
+"path": "Jungle Hunt.cht",
+"sha": "70679fc2db5f5eae9173a2110a3f9af581d87b03"
+},
+{
+"path": "Jungle Warrior.cht",
+"sha": "1db2eb22fae4bd64a0b0099da53f84912e803331"
+},
+{
+"path": "Kick It (Japan).cht",
+"sha": "663ab3060f6a2d0c04fb05963f86bd0876233612"
+},
+{
+"path": "King & Balloon (Japan).cht",
+"sha": "99b8f155ccf2271df85424e681939694b626041b"
+},
+{
+"path": "King Knight (Japan).cht",
+"sha": "06ed7b0f2049bfdb0d5be6f350ce2338a700e25f"
+},
+{
+"path": "King's Valley (Japan, Europe) (En).cht",
+"sha": "77d56b404d6a4b7935574e0dcd14001b1896b8cf"
+},
+{
+"path": "King's Valley II (Japan, Europe) (En).cht",
+"sha": "33774aaa7e9e327987f167aa728b74ed7d7d9fc1"
+},
+{
+"path": "King's Valley Plus.cht",
+"sha": "aadab7d3407a38d28a313dcdbce83e699fa8ce6e"
+},
+{
+"path": "Kinnikuman.cht",
+"sha": "35d219ca3dcd8416435825b692ee2a00e6bf3d81"
+},
+{
+"path": "Knight Lore (Japan).cht",
+"sha": "6c38b2173da835b97255ca907055fc5b5f1c88be"
+},
+{
+"path": "Knightmare II - The Maze of Galious (Japan).cht",
+"sha": "007ad1b2d6e17fe54c062c6ffd0b343041d0e356"
+},
+{
+"path": "Knightmare III - Shalom (Japan).cht",
+"sha": "6a92bf71ccb1a01025e55d87b9ae4e51e2c521e1"
+},
+{
+"path": "Knightmare.cht",
+"sha": "8c540ef2497c65cc2758e2c30925f02fc4fa45e1"
+},
+{
+"path": "Knither Special (Japan).cht",
+"sha": "2207cd6ac2eb9003f392602d303a954356d3eaf8"
+},
+{
+"path": "Kobashi.cht",
+"sha": "f41c72e6ba20b49774c2aa6d5bb8c4896f27f3a8"
+},
+{
+"path": "Konami's Billiards (Europe).cht",
+"sha": "769400cfe31419922e20a282a543fd3c378c26d8"
+},
+{
+"path": "Konami's Boxing (Japan).cht",
+"sha": "de9debdbfb777a3ecb01b56ee4c6f64a1dc6ab0d"
+},
+{
+"path": "Konami's Football (Europe).cht",
+"sha": "9d59782fb365f0c62f754bd35948600855e51249"
+},
+{
+"path": "Konami's Golf (Japan).cht",
+"sha": "adeea958717fba06a5d6909f8dc4c5cdd2f9e8d5"
+},
+{
+"path": "Koneko no Daibouken - Catboy (Japan).cht",
+"sha": "6b2140792f82b440ffb85b0d31725f36a11bdefe"
+},
+{
+"path": "Kong.cht",
+"sha": "a98ce5db0417937e8225e8c96c6d9f2d99be8ad4"
+},
+{
+"path": "Kralizec 8K Tetris (2004) (Kralizec).cht",
+"sha": "9bf501f01d62b1b092b07204b49d42816fbc9cb7"
+},
+{
+"path": "Kralizec Tetris 2.cht",
+"sha": "388f9b20049f445952bea39a6dbeb3dc19c4c7ea"
+},
+{
+"path": "Kung Fu Master (Japan).cht",
+"sha": "f123f57e1e5aa04709a8bbb653c74a7173537a05"
+},
+{
+"path": "La Espada Sagrada.cht",
+"sha": "6acf7c1afc8a43433d9ad6d819c1ee83cab33d82"
+},
+{
+"path": "Laptick 2 (Japan).cht",
+"sha": "7b02341d70789de04547547c663d0074c5b1262b"
+},
+{
+"path": "Lazy Jones.cht",
+"sha": "cd0b94e29eece68b771a023954495cc08403d072"
+},
+{
+"path": "Legendly Knight (Korea).cht",
+"sha": "e7527f4275ffba7a991895754d8fe363f0c29e63"
+},
+{
+"path": "Life in the fast lane.cht",
+"sha": "30ce567edd6e63caeea3b94ddfd8bc1101cc529f"
+},
+{
+"path": "Livingstone II.cht",
+"sha": "af05e3392b301a276125cd96c296a9dbf99b357d"
+},
+{
+"path": "Lode Run (2005) (Andrea Gasparrini).cht",
+"sha": "562b0e20119f7d35811650e21510f8ca2d9bea42"
+},
+{
+"path": "Lode Runner (Japan).cht",
+"sha": "fc67e0c476002ba6f6efb450cdfe27034713759e"
+},
+{
+"path": "M36 - A Life Planet (Japan).cht",
+"sha": "9431faf490885720af57c3a71b8fcca091579bb7"
+},
+{
+"path": "MSX Game.cht",
+"sha": "2e04bb13b9b39c8146bdb56bab0106218ebebb52"
+},
+{
+"path": "MSX-Logo.cht",
+"sha": "d4c8a52dbcb6c7166c5759dd82d05066ff1599c1"
+},
+{
+"path": "Mac Attack (Europe).cht",
+"sha": "bcae3ad353687c553da8ef68826a56a843ce8451"
+},
+{
+"path": "Macross (Japan).cht",
+"sha": "ab7df576137c60f0c86d744cc7ffe006bf3565c5"
+},
+{
+"path": "Magical Kid Wiz (Japan).cht",
+"sha": "d66de51869bab05f0ea514c8cecbe4fb2afba3c9"
+},
+{
+"path": "Magical Tree (Japan).cht",
+"sha": "ef09a8ffdec54ce890b84d2b0b8b50a48dc0f004"
+},
+{
+"path": "Magunam.cht",
+"sha": "511f8c53a1b37857d3b897af5c2b9a31609c5cff"
+},
+{
+"path": "Majikazo.cht",
+"sha": "f3284307a572028a1226ffb33081b753f8fc8d64"
+},
+{
+"path": "Malaika Prehistoric Quest (2006) (v1.3) (Karoshi Corp).cht",
+"sha": "c70c11580e69f405794c1a8b0a4630b42910b4d7"
+},
+{
+"path": "Manes (Japan).cht",
+"sha": "e6e80c872a25cd0eb1ec2defabaf6fe70b2b08e5"
+},
+{
+"path": "Mappy (Japan).cht",
+"sha": "954e033bcf9bf5575b605b354cdbdc5fe8b04e16"
+},
+{
+"path": "Mario and Fruit (Promo).cht",
+"sha": "7da2387e5693cb12bdb00fb66335eaf4b64f3e86"
+},
+{
+"path": "Mario and Fruit.cht",
+"sha": "5125a9bf838287e59d5ff1d4995debdb47268cbd"
+},
+{
+"path": "Mashou no Tachi Goblin (Japan).cht",
+"sha": "4b7ecdc32183fec0c45a57f4e28551850e56be88"
+},
+{
+"path": "Masters of the Universe.cht",
+"sha": "8f3df8279a02f90201ff4ebab1b25e03339f3959"
+},
+{
+"path": "Maze Master.cht",
+"sha": "de28672c5d7d668dc42a8878931c698104af5b7b"
+},
+{
+"path": "Mazes Unlimited.cht",
+"sha": "9c1dfbb9573af8881284b498d683b6c6aee425a4"
+},
+{
+"path": "Mega Phoenix.cht",
+"sha": "79dc5885b7df36ab48246c7c9201105186740ce0"
+},
+{
+"path": "Megalopolis SOS (Japan).cht",
+"sha": "4ebb97e8d527a8ce3c5fef1d175bfc73156f5ce9"
+},
+{
+"path": "Meganova.cht",
+"sha": "d58a0063f0b27c991c8d30b5aa00f1cfd1633e84"
+},
+{
+"path": "Metropolis.cht",
+"sha": "4e758d5743baa5165ecdb5e520c68fe00b4e1386"
+},
+{
+"path": "Mike Gunner.cht",
+"sha": "fd57cc451591f787b04bf55ebf9605e8c637a077"
+},
+{
+"path": "Mine Clearer.cht",
+"sha": "69cddbfdc7d2d9700ca7c8455a40fee1c014d1bf"
+},
+{
+"path": "Miner Machine.cht",
+"sha": "5a798d6d3463337c22316f893198b46fb980d514"
+},
+{
+"path": "Missile Command.cht",
+"sha": "4a3a9f8ddf0a9964ee17723fd2b6818c1307c0f3"
+},
+{
+"path": "Moai no Hibou (Japan).cht",
+"sha": "37a73aef8f53eb31531946c9dfeb21e4437e3370"
+},
+{
+"path": "Mobile Planet Suthirus - Approach from the Westgate (Japan).cht",
+"sha": "bcf5453cfebd4a554adccc7adfd6edda59fcbb36"
+},
+{
+"path": "Monkey Academy (Japan).cht",
+"sha": "eb4d7e69b7b63442a6d6d6400110d3f0a65d4c75"
+},
+{
+"path": "Monster Hunter (2006) (Es) (Nerlaska Studio) (Beta).cht",
+"sha": "d416f12d9ad6f13be898135348e5d62ad7266d3a"
+},
+{
+"path": "Monster Hunter (2006) (Es) (Nerlaska Studio).cht",
+"sha": "cc54a5db0ba294dcc66e94ab3d4ef402c9b269dc"
+},
+{
+"path": "Monster's Fair (Japan).cht",
+"sha": "22b945e54b243adc69313c4d60f5d37201126267"
+},
+{
+"path": "Montana John and the Templar's Treasure (2008) (MRC Ver.) (Infinite).cht",
+"sha": "32d8cd01ef2ec3235bbe60cf8fb06ce2a9a297f2"
+},
+{
+"path": "Montezuma's Revenge.cht",
+"sha": "babf2b9f1f03c798032ee0bbd74459c8094f09f4"
+},
+{
+"path": "Moon Patrol (Japan).cht",
+"sha": "c1db88ca74f2b888af3caf51cd596f2f1c02b5f2"
+},
+{
+"path": "Moon Rider.cht",
+"sha": "65600b5cf6a64abaf03024a97f813d4684681b76"
+},
+{
+"path": "Moonsweeper (Japan).cht",
+"sha": "fb006e9ea53acca4e10f3091196b3c673444aa9b"
+},
+{
+"path": "Mopiranger (Japan).cht",
+"sha": "21a4446ac626603261e46c478010dec590ee3557"
+},
+{
+"path": "Mr. Chin (Japan).cht",
+"sha": "21d1f2f418b05b6fff5c1e65bebf4b67aedff0cf"
+},
+{
+"path": "Mr. Wong's Loopy Laundry.cht",
+"sha": "c30454dd710e0493efc0f7c5793b0ba59847cf40"
+},
+{
+"path": "Mutant Monty.cht",
+"sha": "62ca53e3dd2af610509c7b3a775b81e3c3584b0a"
+},
+{
+"path": "Mythos.cht",
+"sha": "a842de8dbc1841acf43d81777dad14120ee85b9b"
+},
+{
+"path": "N-Sub.cht",
+"sha": "5acdf47408617b4f855acdabebed023897836a6b"
+},
+{
+"path": "Narco Police.cht",
+"sha": "aa2fffec5f30724e4c13c097fe71429f8f31d5c5"
+},
+{
+"path": "Nausicaa (Japan).cht",
+"sha": "66ef3e6943a0a9cf7f326100391a0eaf32c80e5a"
+},
+{
+"path": "Navy Moves (Part 1).cht",
+"sha": "2b735e5b6db65ceb94671f118c819f2cb40eabd1"
+},
+{
+"path": "Navy Moves (Part 2).cht",
+"sha": "f6c389ca420361b44fc1333ff751b8fc427f990c"
+},
+{
+"path": "Navy Moves - Part 1 (Spanish).cht",
+"sha": "5ea15f1a59079221472af55c0a384c9b6a115f5a"
+},
+{
+"path": "Navy Moves - Part 2 (Spanish).cht",
+"sha": "a9c439275b5e1c67a41d836fb74676a864f3d36c"
+},
+{
+"path": "Negrooli Panda.cht",
+"sha": "7df2ace242ec7124b5ac734120e55f844c2d43cd"
+},
+{
+"path": "Night Flight.cht",
+"sha": "e29a2cc1ab1ed94ef6a9010b5609940b864cddab"
+},
+{
+"path": "Night Shade (Japan).cht",
+"sha": "1e187d8e2e118279c5ad5560c14f31342d776039"
+},
+{
+"path": "Ninja Jajamaru-kun (Japan).cht",
+"sha": "2a775db2ee7001329a46547c2346250534e8dc53"
+},
+{
+"path": "Ninja Princess (Japan).cht",
+"sha": "b530c70fa6622aa296303b8ca2d649c115b3e405"
+},
+{
+"path": "Ninjakun (Japan).cht",
+"sha": "208160c00d28ffe9079d7a25c7b8472470f4f58c"
+},
+{
+"path": "Ninjya Kage (Japan).cht",
+"sha": "e6d4e381a395660c5f28214cd1332b6d21137f24"
+},
+{
+"path": "No Fuss.cht",
+"sha": "84d2255ead7c9356495c611222f11a8a20e2f877"
+},
+{
+"path": "Nonamed.cht",
+"sha": "4709ac3e2718fe521a08574d44e05b2dbd7e607f"
+},
+{
+"path": "Oberon 69.cht",
+"sha": "4a003291f503fbb394c6fd49c91e69a6ac6876fe"
+},
+{
+"path": "Oh Shit! (1986) (64K) (Asckosoft).cht",
+"sha": "0f5cb2c8c54149ff8dd3d8c0374e327cbdbee0ad"
+},
+{
+"path": "Oil's Well (Japan).cht",
+"sha": "f2e41939d2a2fdddcd1c2e602229b807bc8f2fe5"
+},
+{
+"path": "Operation Wolf (2006) (v3.0) (Toybox).cht",
+"sha": "8a9ed8ab878a73fade6646916a0254c04bf084fc"
+},
+{
+"path": "Operation Wolf.cht",
+"sha": "717a65ce8ad736ca912f8f3617534405ece13b13"
+},
+{
+"path": "Pac-Man (Japan).cht",
+"sha": "f372bc9bccfcfcf306f72f1c3a8598d560663dc0"
+},
+{
+"path": "Pai Panic (Japan).cht",
+"sha": "5e2281df951cd27ae81729aa309495c48355a3d6"
+},
+{
+"path": "Pair Logic (2005) (Andrea Gasparrini).cht",
+"sha": "7f4f003305b3cb57d5b98ac97ebec7707bb88962"
+},
+{
+"path": "Pairs (Japan).cht",
+"sha": "24b965fdb7d91b16d2d074d81fe11c1d28775ffa"
+},
+{
+"path": "Panique.cht",
+"sha": "1a77ee8069d376e75b0d8348c681139bff279102"
+},
+{
+"path": "Parodius (Japan) (Alt).cht",
+"sha": "f736a2c7883f4c8f43e1648f0338be2113c55b81"
+},
+{
+"path": "Pastfinder (Japan).cht",
+"sha": "bb1cd49dd950ca366c5660fe4840ebe8449baac9"
+},
+{
+"path": "Pegasus (Japan).cht",
+"sha": "c3fae91c1c79715d677fc6b67b26e1cb9db3b191"
+},
+{
+"path": "Penguin Adventure (Japan, Europe) (En).cht",
+"sha": "5c15d61406307066896dc294345309a629dc8e7c"
+},
+{
+"path": "Penguin Race (2003) (Dioniso).cht",
+"sha": "142e751de03696c413422c239c12697eae661d98"
+},
+{
+"path": "Penguin-kun Wars (Japan).cht",
+"sha": "b95511a0de60091bcf1061aef3f3462417f236e1"
+},
+{
+"path": "Penguin.cht",
+"sha": "a24d053f040b04e5433d0250257031867027d725"
+},
+{
+"path": "Pepper 2.cht",
+"sha": "4c84e3d3d60deedb14108808e31bcb6e68d9ef66"
+},
+{
+"path": "Phantis (Part 1).cht",
+"sha": "2fb794d7e2fc6c845669d87eef1da0850a683585"
+},
+{
+"path": "Phantis (Part 2).cht",
+"sha": "13c6cc2f4a7a823f33950dfedd9f1f94aef8efb6"
+},
+{
+"path": "Phantomas 2.cht",
+"sha": "c91746907885798d255b3a5946514f2122c303f6"
+},
+{
+"path": "Phantomas Saga - Infinity.cht",
+"sha": "095668528326a663a79b72d1e36c2f3e3bf84880"
+},
+{
+"path": "Pharaoh's Revenge.cht",
+"sha": "0da5801332286182eb2e9175fa1c816d88d36b45"
+},
+{
+"path": "Picture Puzzle (Japan).cht",
+"sha": "7dba2e8adf69d7b69f8738ea44928498e8d6d8ee"
+},
+{
+"path": "Pinball Blaster (Europe).cht",
+"sha": "e86c324667cdbd7fd79acab78a77e9aa075e4c19"
+},
+{
+"path": "Pine Applin (Japan).cht",
+"sha": "8905c53d2a05cf9ca6137db3621fa59fb250f869"
+},
+{
+"path": "Pipi (Japan).cht",
+"sha": "104f7de90613a956c42a50e7e80f615066453ae2"
+},
+{
+"path": "Pippols (Japan).cht",
+"sha": "115bc8fa49b3b6929d9c740443dcfdd1cf122e71"
+},
+{
+"path": "Pitfall II - Lost Caverns.cht",
+"sha": "18771b714c786d2535e55a7228e638a117a197b4"
+},
+{
+"path": "Pitfall! (Japan).cht",
+"sha": "6905f0f43b70b24a3117f31ebbf3595a855d2495"
+},
+{
+"path": "Polar Star.cht",
+"sha": "01a70ca2609f02d69fbb7ce2e7197c02e7e24d45"
+},
+{
+"path": "Police Academy II.cht",
+"sha": "4ad118c9be4aeb44b650026661a4b1af89006ae0"
+},
+{
+"path": "Police Academy.cht",
+"sha": "9386ff05cdafb07e18d1590c4dfbac54c9362471"
+},
+{
+"path": "Police Story, The (Japan).cht",
+"sha": "093d1b64c6474e90e2a7e2b200b27d874d25662a"
+},
+{
+"path": "Pooyan (Japan).cht",
+"sha": "e91b14f403785989b2543e5faca270be6435d3c3"
+},
+{
+"path": "Poppaq the Fish (Japan).cht",
+"sha": "93c1ef82aa8abd68de9beceaa61453467a3698a4"
+},
+{
+"path": "Poursuite.cht",
+"sha": "854df3f2c102211f5b00e2cb7170a1ab0761051b"
+},
+{
+"path": "Power Drift.cht",
+"sha": "54a559669b5b5353f7e3417545273e65319336e2"
+},
+{
+"path": "Psychic War - Cosmic Soldier 2 (Japan).cht",
+"sha": "850d63ffbae41974525410bdef479d4f37fab9c0"
+},
+{
+"path": "Pyramid Warp (Japan) (Cassette).cht",
+"sha": "0e3305d6f46a6f78ae96e73dda60de27ca0f7dc4"
+},
+{
+"path": "Pyramid Warp (Japan).cht",
+"sha": "f1531e9e104c7a31412b62abac6d5db647987b4f"
+},
+{
+"path": "Q-bert (Japan).cht",
+"sha": "3679cac215698b6f224b7ae3f60f21e2ea30254c"
+},
+{
+"path": "Quebert.cht",
+"sha": "b754fc914c67d4d9fcda10ef1e944b7edfb56821"
+},
+{
+"path": "R-Type (Japan).cht",
+"sha": "98d27517668525c46dde7c68b0e3d0ebb2680ea0"
+},
+{
+"path": "RNFF - Running Naked in a Field of Flowers (2006) (Infinite).cht",
+"sha": "457e420954bc6445523c741ac72ea1766eaccb2b"
+},
+{
+"path": "Raid on Bungeling Bay (Japan).cht",
+"sha": "dbcd30daf831f11f70891a46b04c5b8af5f346de"
+},
+{
+"path": "Rally-X (Japan).cht",
+"sha": "d217fc41c54c8d31c971e3c1918c07173a8c136b"
+},
+{
+"path": "Ramasse-Miettes.cht",
+"sha": "878a9d3eeac75c22745e867ddcb894b7e9d0c769"
+},
+{
+"path": "Rambo (Japan).cht",
+"sha": "b47045c433e7ab53c38310a671edb20d04a6d60d"
+},
+{
+"path": "Rambo III.cht",
+"sha": "f42eda34a405320ac06506d8163d81c8038dc3d4"
+},
+{
+"path": "Red Zone (Japan).cht",
+"sha": "ce40fa01b892ea95e779a456569bc8980f45508d"
+},
+{
+"path": "Rise Out.cht",
+"sha": "4f8111cde3afbeecb98466191646714cabb08e40"
+},
+{
+"path": "River Raid (Japan) (Cassette).cht",
+"sha": "2cc0448901fb35fc38a78223d52328521368b8c2"
+},
+{
+"path": "River Raid (Japan).cht",
+"sha": "f3d12abbe4c1ff2f37afb6c0c2003c2671885b75"
+},
+{
+"path": "Road Fighter (Japan) (Alt).cht",
+"sha": "1d6c954b0a5aa6ec652e34116d8a4061c6b6b2ce"
+},
+{
+"path": "Robocop.cht",
+"sha": "6e49cf2dd896cdc74ea571acf4561cd226a1a9e3"
+},
+{
+"path": "Robot Wars.cht",
+"sha": "021483625f92de61982f092655a9a84ec14e2dd6"
+},
+{
+"path": "Robots (2011) (Michel d'Alger).cht",
+"sha": "35fe6cc3432b29de129dc09a801147d6d198eab9"
+},
+{
+"path": "Roboy.cht",
+"sha": "070dc672087b3f23eb5580f261009867bf48b3ee"
+},
+{
+"path": "Rocket Roger.cht",
+"sha": "2d1c4efd4223ec7f85c8eaf30e72052cbddfef18"
+},
+{
+"path": "Rotors (Japan).cht",
+"sha": "f07410e7a546112ecfd8c29c5331f345e1186e2a"
+},
+{
+"path": "Saimazoom (2005) (Es) (Karoshi Corp).cht",
+"sha": "1da481fb63dbc87facb5280d4ace1215d3899b3a"
+},
+{
+"path": "Salamander (Japan) (Wii U Virtual Console).cht",
+"sha": "cc4de5c27246a9c9b2d8a5a98f7138667762f56c"
+},
+{
+"path": "Sammyu Densetsu - Takeru Densetsu.cht",
+"sha": "98c3466761c77bf36bb88cc76ed65732d5a74ec1"
+},
+{
+"path": "Sasa (Japan).cht",
+"sha": "bc034183ee3315711c740d800e9ccff6faacd375"
+},
+{
+"path": "Satan.cht",
+"sha": "adffa33f5eeb324758bd1179b0cf22045b887f27"
+},
+{
+"path": "Scarlet 7.cht",
+"sha": "8542ff7a3c169051037355e16e3f768430645844"
+},
+{
+"path": "Scentipede.cht",
+"sha": "b5815091b10e88b03a37042bc81edbdb59e9aa88"
+},
+{
+"path": "Science Fiction.cht",
+"sha": "fe331d93f56d20637e88c8e531bd594ca0b794c1"
+},
+{
+"path": "Scion (Japan).cht",
+"sha": "d8ddc2dceb5115789d338d1870e7cf2f4b95b40b"
+},
+{
+"path": "Scope On.cht",
+"sha": "14947427c4d183ce4756c0e7113a5ab6f71d7505"
+},
+{
+"path": "Seiken Acho.cht",
+"sha": "e17b2fccd00eef5b02314a270646bda3d445dfb7"
+},
+{
+"path": "Seleniak (2004) (Guzuta Raster Leisure).cht",
+"sha": "4daba646b65d89659bc3fd1bde25b750f4f53f7c"
+},
+{
+"path": "Senjo no Ookami (Japan).cht",
+"sha": "2643632056b6b02fc1f285d432c93bf6549ec237"
+},
+{
+"path": "Shout Match (Japan).cht",
+"sha": "7530fa4feb88eaa5ba558df264de341bc4ec277b"
+},
+{
+"path": "Sinbad (Japan).cht",
+"sha": "5afa9886113035df503104114e786d85df620f7c"
+},
+{
+"path": "Sink King (2004) (Guzuta Raster Leisure).cht",
+"sha": "823372758083da731c3e17c755f80148ab0a9868"
+},
+{
+"path": "Sir Fred.cht",
+"sha": "891102b32509ad7db71739e880cb5180528ba37e"
+},
+{
+"path": "Skooter (Japan).cht",
+"sha": "03b7dc1b7fcc953c4befc7468695e68eb2abd72a"
+},
+{
+"path": "Skramble.cht",
+"sha": "2db82748ca130c2afece4ed3bcc51f6ccc732c09"
+},
+{
+"path": "Sky Galdo (Japan).cht",
+"sha": "3a8fc5321e5752cafd10e8cbe0f800ae5d3e5477"
+},
+{
+"path": "Sky Jaguar (Japan) (Wii U Virtual Console).cht",
+"sha": "fcd104cd27deda8170545e8f8dfc9da915020b56"
+},
+{
+"path": "Sky Vision.cht",
+"sha": "9f75b4dca6d6da0114163dd56423c7c6722add40"
+},
+{
+"path": "Skyhawk.cht",
+"sha": "c9c526bfa5787a05a740b656061af79daf85d8ec"
+},
+{
+"path": "Smack Wacker.cht",
+"sha": "bc32feed203145342831b550246dd9a6732efe6a"
+},
+{
+"path": "Snail Maze (2004) (Demo) (Karoshi Corp).cht",
+"sha": "69aa8576980e9875e5281bafacec1c423751ed81"
+},
+{
+"path": "Snake It (Europe).cht",
+"sha": "c26770cac1f66925c61e1a732a2383005e1a98ae"
+},
+{
+"path": "Sofia (Japan).cht",
+"sha": "e279a879da00d3f3b182bab128bbebe3b695be8d"
+},
+{
+"path": "Soukoban Pocket Edition (2004) (Karoshi Corp).cht",
+"sha": "b08411eb45a618970b4fb9799fe69b92bf84192d"
+},
+{
+"path": "Space Busters.cht",
+"sha": "11d29523148a821d44a15ed1fceb809c78037ff0"
+},
+{
+"path": "Space Camp (Japan).cht",
+"sha": "0b71b85ab56e6b49184e6e7660c0ea8470c2d384"
+},
+{
+"path": "Space Invaders (Japan).cht",
+"sha": "ea1a904c55eaf73494b03873aff79dfa38e96ee6"
+},
+{
+"path": "Space Rescue.cht",
+"sha": "d6c2c013b95fed37bc9bb782be11429ba40a39ea"
+},
+{
+"path": "Sparkie (Japan).cht",
+"sha": "557a232364db08dd8b6f3cf5e65b527898eb6af3"
+},
+{
+"path": "Spelunker (Japan).cht",
+"sha": "60642c421ceb87d6483f4b3862928b69317a0ca6"
+},
+{
+"path": "Splash.cht",
+"sha": "2e3990e0d62293efe27cdcce7a11a88a4aecbc18"
+},
+{
+"path": "Star Blazer (Japan).cht",
+"sha": "77993cb581f3846907d17f313f5ceaac77840331"
+},
+{
+"path": "Star Buggy.cht",
+"sha": "65600b5cf6a64abaf03024a97f813d4684681b76"
+},
+{
+"path": "Star Fighter.cht",
+"sha": "d921a736c6dce7763a02ee54c5c86847a82086c9"
+},
+{
+"path": "Star Force (Japan).cht",
+"sha": "afb1a963ff5102829bbd9c940638f388fea9c9dc"
+},
+{
+"path": "Star Quake.cht",
+"sha": "885995ddf6f13721622425b0b91819d4a0ab7b3a"
+},
+{
+"path": "Star Soldier (Japan).cht",
+"sha": "0f8f0bece059cd0c28ce17ea08d79ecbf6792648"
+},
+{
+"path": "Star Wars.cht",
+"sha": "4a3a9f8ddf0a9964ee17723fd2b6818c1307c0f3"
+},
+{
+"path": "Starbite.cht",
+"sha": "2b8a8bfb78810791918c7f351f60f55a6c55df71"
+},
+{
+"path": "Stepper (Japan).cht",
+"sha": "69cf9fdd17f8cc02850dd15ed94e5119a4bc7975"
+},
+{
+"path": "Stone of Wisdom, The (Japan).cht",
+"sha": "56f9a4b0aab3f9916e3f8b5aa9000b6a22a742fa"
+},
+{
+"path": "Stop the Express.cht",
+"sha": "01b1e4fe72460e9befa56c488f2f97f3ac48a257"
+},
+{
+"path": "Strange Loop (Japan).cht",
+"sha": "3c6f4386fa9c3f7dd49b7999354d1271085227fe"
+},
+{
+"path": "Stratos (2004) (v2.0) (CEZ GS).cht",
+"sha": "dcdeb8f54ffe3149051d0a9c016014698659f973"
+},
+{
+"path": "Super Bioman 4 (Korea).cht",
+"sha": "54fee596bec5ff2c0ba46b2621be0f06b775d021"
+},
+{
+"path": "Super Boy 3 (Korea).cht",
+"sha": "af4ff4e15beb329f0062c6dd58ba0b47eb38b343"
+},
+{
+"path": "Super Boy I (Korea).cht",
+"sha": "fdf8b13d0e9cf971382592c7e879b21578add879"
+},
+{
+"path": "Super Boy II.cht",
+"sha": "fdf8b13d0e9cf971382592c7e879b21578add879"
+},
+{
+"path": "Super Cobra (Japan).cht",
+"sha": "bae678fbacf41dc6c5eb5aa0dc08fa3e15f6b33a"
+},
+{
+"path": "Super Laydock - Mission Striker (Japan).cht",
+"sha": "ae546b0b0c6f8ac6ac6ee01788343154327ea1a0"
+},
+{
+"path": "Super Pierrot (Japan).cht",
+"sha": "c4129c53299ff512f2b27c06e9423a99488a2730"
+},
+{
+"path": "Survivors.cht",
+"sha": "ef11605c2ee3f632e86e7827b965beb599d14a90"
+},
+{
+"path": "Swing (Japan).cht",
+"sha": "cefd5aadd6d1a996892e7b31fb518dae0988c964"
+},
+{
+"path": "T-Virus (2004) (Dioniso).cht",
+"sha": "3791d157cbbc01aa505619e7c09d2840fa09c422"
+},
+{
+"path": "TT Racer.cht",
+"sha": "38108ad42cbf7ae32c7a8d821554c089f45f975a"
+},
+{
+"path": "Tank Battalion (Japan).cht",
+"sha": "6ec7dd085d0d99cc65b601d23ab02d21e1b145f9"
+},
+{
+"path": "Tawara-kun (Japan).cht",
+"sha": "c2d949868451519659972a7ea1b89276ae38f644"
+},
+{
+"path": "Teki Paki (Beta) (2003) (CEZ GS).cht",
+"sha": "2442a2fffd25e7b577e381a65cd915aa0823be52"
+},
+{
+"path": "Telebunnie (Japan).cht",
+"sha": "fd1c47dcaaa2c90798dd054b4e8ce95febf278ac"
+},
+{
+"path": "Tensai Rabbian Daifunsen (Japan).cht",
+"sha": "f456f7dff71c0c07085a8fb1da503385a5fa4ad4"
+},
+{
+"path": "Terramex.cht",
+"sha": "9532bd2e9b234292df20d2e5eb7df15636bbe8d2"
+},
+{
+"path": "The Ice King.cht",
+"sha": "77f2c0b883230a8b4ec97f964775e088e881a76a"
+},
+{
+"path": "The Legend of Kage.cht",
+"sha": "c842a39b4301da6b504c1527b1e6611c43bdf955"
+},
+{
+"path": "The Munsters.cht",
+"sha": "e22d778e4b0202e52fa4f08f92e8faf33e486138"
+},
+{
+"path": "The Protector.cht",
+"sha": "766ff32ecd91ca18f8755e20853c55a3a871b0bf"
+},
+{
+"path": "The Three Dragon Story.cht",
+"sha": "827449258d6e979088066918c42cd1c316049157"
+},
+{
+"path": "The Tower of Druaga.cht",
+"sha": "2f59e163635181987aefc11aefd260b4f5493c55"
+},
+{
+"path": "The Untouchables.cht",
+"sha": "c0108f0f7644a43fe618f699587661b5bad4873e"
+},
+{
+"path": "Thexder (Japan).cht",
+"sha": "67303f1a78a69f40eaf323bf5b66f18c52a3c7cf"
+},
+{
+"path": "Thing Bounces Back.cht",
+"sha": "0e948e4f802f2542bfb7e419ce8ffcfa000232d0"
+},
+{
+"path": "Thunderbolt (Japan).cht",
+"sha": "6c8cb2411d510f9473b00bb066c08d7829a8b76c"
+},
+{
+"path": "Time Bomb.cht",
+"sha": "0b59342a3bf42b56764a7836f98354d728287dc0"
+},
+{
+"path": "Time Curb.cht",
+"sha": "25e56f64133c2b4225f3d02404dab6a7c69b082f"
+},
+{
+"path": "Time Pilot (Japan).cht",
+"sha": "54531be151019b49cda82d7d2be08c5a2f87f696"
+},
+{
+"path": "Time Rider.cht",
+"sha": "b6b6c594e0543ee31cdebd6cfb2c1ae4b1fb3f6a"
+},
+{
+"path": "Time Scanner.cht",
+"sha": "a2985eb280cf6aa37a28e58b4f808c58e3a709d3"
+},
+{
+"path": "Time Trax.cht",
+"sha": "bb5df447899ebfe3a777e86583aa205528edefde"
+},
+{
+"path": "Titanic.cht",
+"sha": "a5eace523457383af02bf799faf0312e7e8e49d9"
+},
+{
+"path": "Topple Zip (Japan).cht",
+"sha": "a933c46f5d626a1dbf4906a9555da4138e82459a"
+},
+{
+"path": "Traffic Jam (2006) (Imanok).cht",
+"sha": "b70d827838b888b5aab9a10f890262d2beebc4c1"
+},
+{
+"path": "Trailblazer.cht",
+"sha": "4bb841708a83f5c87202dbe3e869ac669704ff76"
+},
+{
+"path": "Tritorn (Japan).cht",
+"sha": "7c1ad2d65a9230403f0ab2029b52dec1094ebd3c"
+},
+{
+"path": "Turmoil (Japan) (Alt).cht",
+"sha": "d2c47031c36b67ba960daff12b8c6b0a418d5bce"
+},
+{
+"path": "Twin Bee (Japan) (Alt 2).cht",
+"sha": "734dda2b9ad6f82cb393a67f55b8407c533a96b8"
+},
+{
+"path": "Txupinazo! (2007) (Imanok).cht",
+"sha": "1deb501247a106cb2f5ffcf079452c6df06df031"
+},
+{
+"path": "Ulises.cht",
+"sha": "02bc7236eadccdc0936a2b4b811679193e6c0f5d"
+},
+{
+"path": "Universe - Unknown (2005) (v1.1) (Infinite).cht",
+"sha": "f2faaf45d902cdf599f38ec39cff665ea4197b24"
+},
+{
+"path": "Valis - The Fantasm Soldier.cht",
+"sha": "872017cc45a85d68e95423c1f8e7298f60fd73e4"
+},
+{
+"path": "Vampire.cht",
+"sha": "c91746907885798d255b3a5946514f2122c303f6"
+},
+{
+"path": "Vaxol - Heavy Armed Storm Vehicle (Japan).cht",
+"sha": "7a9072fa890053103d2b56935d03c40aa65cc8e0"
+},
+{
+"path": "Venom Strikes Back.cht",
+"sha": "f72e3ca84eeb4365acbc1db12eb7ad4ed90ff98c"
+},
+{
+"path": "Volguard (Japan) (Cassette).cht",
+"sha": "4c61d81605f1b86bd3470856dffee6f897f9bbb8"
+},
+{
+"path": "Volguard (Japan).cht",
+"sha": "917dc1dc7123eee75567b760fd0d2a1f83030d2e"
+},
+{
+"path": "Vortex Raider.cht",
+"sha": "d294e70a4560b5f5d002013966f2bdc77f8f51c7"
+},
+{
+"path": "Warp & Warp (Japan).cht",
+"sha": "76ddb513b97361dc7824cc549b000f67f8c1714e"
+},
+{
+"path": "Warroid (Japan).cht",
+"sha": "026d8b79c41f1a85260bbdee68709bf68f85429e"
+},
+{
+"path": "Who Dares Wins 2.cht",
+"sha": "693a3d024463349498560b2a3b110ba33e858da3"
+},
+{
+"path": "Winter Events.cht",
+"sha": "2274e2bb605528f08ed833cedf4d68e916b6c121"
+},
+{
+"path": "Winterhawk.cht",
+"sha": "32fcfac870b714551e9c980547901240fe793e9e"
+},
+{
+"path": "Wizard's Lair.cht",
+"sha": "80c80280e15e751022c04c8e36ed7b555940bb95"
+},
+{
+"path": "Wonder Boy (Japan).cht",
+"sha": "e35d3612143373fea3e342e48a31f4ee378bc623"
+},
+{
+"path": "Xyxolog (Japan).cht",
+"sha": "7819616d96c98beb2b019cfa7a5ebf4a050432f2"
+},
+{
+"path": "Yie Ar Kung-Fu (Japan).cht",
+"sha": "317096f7fe4eabd4de4cedc9dbf4a29a2b5748c8"
+},
+{
+"path": "Yie Ar Kung-Fu II - The Emperor Yie-Gah (Japan).cht",
+"sha": "012ba2fe9a5e2c0e962918242cf8eb1f6d72d720"
+},
+{
+"path": "Youkai Yashiki.cht",
+"sha": "e90932698402ec68cf6afb40510eaebc7006f6d2"
+},
+{
+"path": "Zaider - Battle of Peguss (Japan).cht",
+"sha": "2d18ec86f28271b1c1dd3a4d0272f1331ce2678d"
+},
+{
+"path": "Zambeze.cht",
+"sha": "0f0d7dcdc5c8c861609b92a9ef1b190db7e34773"
+},
+{
+"path": "Zanac (Japan).cht",
+"sha": "df326c0954149bf42d7f3a60d804e4e3d171c83f"
+},
+{
+"path": "Zaxxon (Japan).cht",
+"sha": "ead257a666dcf6e4daacc990e55e2c72c6d3de70"
+},
+{
+"path": "Zenji (Japan).cht",
+"sha": "654f8ff610ab8bf8a149882ddc951ddc42bfd300"
+},
+{
+"path": "Zexas Limited (Japan).cht",
+"sha": "4dae59d6399ea06b41b01c7e2bbd46b42177653e"
+},
+{
+"path": "Zexas.cht",
+"sha": "98891d67c8f078c497d89e7d21ffd644856763a9"
+},
+{
+"path": "Zoom 909 (Japan).cht",
+"sha": "aed15b1f26405c93ef1e1bdeee8c3704bec216b6"
+},
+{
+"path": "Zoot.cht",
+"sha": "30afa170cd6bba55deadc3ca52abfc18cd379632"
+}
+]
+}

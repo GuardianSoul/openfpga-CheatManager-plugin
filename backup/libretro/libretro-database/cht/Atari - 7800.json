@@ -1,0 +1,168 @@
+{
+"tree": [
+{
+"path": "Alien Brigade (Rumbles).cht",
+"sha": "faf40a71ae41ddc83237ff82086993fea8e73147"
+},
+{
+"path": "Alien Brigade.cht",
+"sha": "5b2ed5a072ea2bf93f7ba68bc2ae718e2ad5ddc3"
+},
+{
+"path": "Asteroids.cht",
+"sha": "da883a34aa4607a5e267d538c5b011bd60e67d4f"
+},
+{
+"path": "Basketbrawl.cht",
+"sha": "8cb5d9687694b051ae0a9b3ea5e7d423d46b0d94"
+},
+{
+"path": "Beef Drop (NTSC) (Demo) (Aftermarket) (AtariAge) (Rumbles).cht",
+"sha": "4236011922b1388d754994dd7bc836b19db4a718"
+},
+{
+"path": "Beef Drop (NTSC) (Demo) (Aftermarket) (AtariAge).cht",
+"sha": "ade8d88190ce420f3199efcfdaa01d45558028bf"
+},
+{
+"path": "Bonq Demo 16jun07.cht",
+"sha": "4805f9ef939af7e0c08808378134a3cb46b439f2"
+},
+{
+"path": "Bonq Demo.cht",
+"sha": "7f42f3cdc70544f09dbdb20e1988a7cfed80823b"
+},
+{
+"path": "Centipede.cht",
+"sha": "103f4897eafcc4b5e657b1fe048407360d366b87"
+},
+{
+"path": "Choplifter!.cht",
+"sha": "4efae42f6daf482c784d39478ce9a81694acc718"
+},
+{
+"path": "Commando.cht",
+"sha": "9d55db4d400c0cd7ac6d7274aed1c423b5e4e6dd"
+},
+{
+"path": "Dark Chambers.cht",
+"sha": "f424fff6ec675c7a46b65579a9d8997d7f017a33"
+},
+{
+"path": "Desert Falcon.cht",
+"sha": "6f4f645a84d0cd0c1749082e2c96a7be1005a66d"
+},
+{
+"path": "Dig Dug.cht",
+"sha": "78ef7f220b0aef112e40c8f8491c7dc2e63cfec9"
+},
+{
+"path": "Donkey Kong Junior.cht",
+"sha": "b74ce73b7be059d49e423aaf8042322e9f0267a9"
+},
+{
+"path": "Donkey Kong.cht",
+"sha": "fa7a8e2d64120f5d2bd6822ed527aa2c7885195d"
+},
+{
+"path": "Double Dragon (Rumbles).cht",
+"sha": "1c283ceab0fe1c3af1179bc0013b70a7a5e95c11"
+},
+{
+"path": "Double Dragon.cht",
+"sha": "54efe3ca87569a39c542c94b79709333b50c5be5"
+},
+{
+"path": "Dual Pacman.cht",
+"sha": "a3aeb315903e1033fd69d17ad029a7f440956697"
+},
+{
+"path": "Food Fight.cht",
+"sha": "d0a206b4dc9ea93c216f49161ea65f2d1e197898"
+},
+{
+"path": "Galaga.cht",
+"sha": "8fc5fdfb9bf23968bf8f11b89df493f74687cdfe"
+},
+{
+"path": "Ikari Warriors (Rumbles).cht",
+"sha": "3224041dd6fe2703a2319deacb7ab1d065e9bf64"
+},
+{
+"path": "Ikari Warriors.cht",
+"sha": "6c55eee51b9f2a8724f139ce2745cc919b0c2e04"
+},
+{
+"path": "Joust.cht",
+"sha": "e81372400f3dab82a227ddee59873aa09bc10d61"
+},
+{
+"path": "Karateka.cht",
+"sha": "b845eac9b33326c72d96a6e6d5c83ae2da1ca987"
+},
+{
+"path": "Kung-Fu Master (Rumbles).cht",
+"sha": "bfc080911e3c854bbfce7958fd27344fa9b3fb28"
+},
+{
+"path": "Kung-Fu Master.cht",
+"sha": "8646433ec63c4f65da8afadf746eee1cf05a9ea4"
+},
+{
+"path": "Mario Bros..cht",
+"sha": "43892412e02078f87e85fc300c0d93a0d178a9f5"
+},
+{
+"path": "Midnight Mutants (Rumbles).cht",
+"sha": "f9b3ad6ef0a8bae243779920931a86341b35dcc7"
+},
+{
+"path": "Midnight Mutants.cht",
+"sha": "67d490e0e7be5b6eb6e829bb1e5e68d999c24d41"
+},
+{
+"path": "Ms. Pac-Man.cht",
+"sha": "fc9220a9dff3c551aa74937444b9b6bf706589c0"
+},
+{
+"path": "Ninja Golf (Rumbles).cht",
+"sha": "25feeb5f8568f6b0e3c4aeedca331e3177e42b18"
+},
+{
+"path": "Ninja Golf.cht",
+"sha": "dcd8e8c3ef1554faa4879425f10d0349ef150067"
+},
+{
+"path": "Pacman Collection.cht",
+"sha": "fc9220a9dff3c551aa74937444b9b6bf706589c0"
+},
+{
+"path": "Planet Smashers (Rumbles).cht",
+"sha": "61defde197d04164526118400df8aee8c9deb49f"
+},
+{
+"path": "Planet Smashers.cht",
+"sha": "0c3bad8405f22504f86fa8bb9b652b6a27c93703"
+},
+{
+"path": "Rampage.cht",
+"sha": "e05d3a856cdf3bb1fc6ec5033244662d3b0e241f"
+},
+{
+"path": "Robotron - 2084.cht",
+"sha": "e2f25921314d472b7e6b60325ae2406ae4eb1ac3"
+},
+{
+"path": "Scrapyard Dog.cht",
+"sha": "63e7a9970bb87bcf5312b08c372bc6f2e1bf6bf1"
+},
+{
+"path": "Tank Command.cht",
+"sha": "85d27aa0b6101b28c72b031a9956a58de07bc335"
+},
+{
+"path": "Tower Toppler.cht",
+"sha": "27f12778638b23949ab18a95d455ae6d9126e2c9"
+}
+]
+}

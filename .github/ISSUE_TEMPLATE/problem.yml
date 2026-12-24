@@ -1,0 +1,35 @@
+name: Problem
+description: Something goes wrong in Cheat Manager or the plugin Update Cheat Files.
+title: "[Problem] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Is a cheat on, but it does nothing in the game? Then ask at the page of the game's core: the core runs the codes. Does no core on your card support Cheat Manager? Then no cheat can work.
+  - type: textarea
+    id: what
+    attributes:
+      label: What goes wrong, and what did you do just before?
+      description: If there is a message on the screen, copy all of it, with the number at the end. A photo is fine.
+    validations:
+      required: true
+  - type: input
+    id: core
+    attributes:
+      label: Console and game core
+      placeholder: Nintendo DS, the core's name and version
+    validations:
+      required: true
+  - type: input
+    id: list
+    attributes:
+      label: The cheat list's file name
+      placeholder: Name of the game (USA).cht
+  - type: input
+    id: version
+    attributes:
+      label: Version of Cheat Manager, and of the plugin if you use it
+      placeholder: 0.4.30
+    validations:
+      required: true

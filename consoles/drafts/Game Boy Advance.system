@@ -1,0 +1,12 @@
+# DRAFT for the Cheat Manager and the plugin: no core reads its cheats yet, so it is in no package. See docs/platforms.md.
+name  = Game Boy Advance
+tag   = GBA
+file  = gba.bin
+id    = filename
+code  = 8+4
+
+# For the plugin Update Cheat Files (docs/plugin.md)
+games   = Assets/gba/common
+read    = name gba
+lists   = libretro/libretro-database/master/cht/Nintendo - Game Boy Advance
+licence = CC BY-SA 4.0

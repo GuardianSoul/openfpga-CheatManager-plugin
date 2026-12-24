@@ -1,0 +1,6 @@
+{
+  "name": "Update Cheat Files",
+  "description": "Finds cheats for the games on the SD card and lets the Cheat Manager show them. Moves .cht files you added yourself to the Cheats folder. The lists come from libretro-database (CC BY-SA 4.0).",
+  "allowed_hosts": ["api.github.com", "raw.githubusercontent.com"],
+  "logo_url": "https://raw.githubusercontent.com/GuardianSoul/openfpga-CheatManager/main/art/icon.png"
+}

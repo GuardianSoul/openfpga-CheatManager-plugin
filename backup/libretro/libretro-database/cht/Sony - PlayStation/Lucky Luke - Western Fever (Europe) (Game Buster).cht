@@ -1,0 +1,30 @@
+cheats = 7 
+
+cheat0_desc = "Infinite Four Leaf Clovers"
+cheat0_code = "800B7A54+0063"
+cheat0_enable = false 
+
+cheat1_desc = "Infinite Health - Mission 1"
+cheat1_code = "8018F010+000B"
+cheat1_enable = false 
+
+cheat2_desc = "Infinite Health - Mission 2"
+cheat2_code = "80190968+000B"
+cheat2_enable = false 
+
+cheat3_desc = "Infinite Health - Mission 3"
+cheat3_code = "8018FA38+000B"
+cheat3_enable = false 
+
+cheat4_desc = "Infinite Health - Mission 4"
+cheat4_code = "80190850+000B"
+cheat4_enable = false 
+
+cheat5_desc = "Infinite Health - Mission 5"
+cheat5_code = "80190898+000B"
+cheat5_enable = false 
+
+cheat6_desc = "No Reload"
+cheat6_code = "800B7F20+0006"
+cheat6_enable = false 
+

@@ -1,0 +1,16 @@
+# Console file for the Cheat Manager (docs/console-files.md); for a DS core without a file of its own.
+# Id: the game code, with .1, .2 ... for a revision.
+name = Nintendo DS
+tag  = NDS
+file = nds.bin
+id   = XXXX(.9)
+hint = NTR-ADME-USA is entered as ADME.
+code = 8+8
+end  = D2000000 00000000
+
+# For the plugin Update Cheat Files (docs/plugin.md)
+games   = Assets/nds/common
+read    = rom 0x0C 0x1E nds
+lists   = libretro/libretro-database/master/cht/Nintendo - Nintendo DS
+buttons = 94000130 A B Select Start Right Left Up Down R L; 94000136 X Y; 927FFFA8 A B Select Start Right Left Up Down R L X Y; 92FFFFA8 A B Select Start Right Left Up Down R L X Y
+licence = CC BY-SA 4.0

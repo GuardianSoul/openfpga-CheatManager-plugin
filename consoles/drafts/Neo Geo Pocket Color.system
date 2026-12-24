@@ -1,0 +1,12 @@
+# DRAFT for the Cheat Manager and the plugin: no core reads its cheats yet, so it is in no package. See docs/platforms.md.
+name  = Neo Geo Pocket Color
+tag   = NGPC
+file  = ngpc.bin
+id    = filename
+code  = 4+2
+
+# For the plugin Update Cheat Files (docs/plugin.md)
+games   = Assets/ngpc/common
+read    = name ngc ngp npc
+lists   = libretro/libretro-database/master/cht/SNK - Neo Geo Pocket Color
+licence = CC BY-SA 4.0

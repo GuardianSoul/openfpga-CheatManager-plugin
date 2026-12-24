@@ -1,0 +1,12 @@
+# DRAFT for the Cheat Manager and the plugin: no core reads its cheats yet, so it is in no package. See docs/platforms.md.
+name  = Mega CD
+tag   = MCD
+file  = megacd.bin
+id    = filename
+code  = 6+4
+
+# For the plugin Update Cheat Files (docs/plugin.md)
+games   = Assets/megacd/common
+read    = name cue
+lists   = libretro/libretro-database/master/cht/Sega - Mega-CD - Sega CD
+licence = CC BY-SA 4.0

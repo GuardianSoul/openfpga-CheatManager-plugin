@@ -1,0 +1,17 @@
+# Console file for the Cheat Manager (docs/console-files.md)
+name  = PlayStation
+tag   = PS1
+file  = PlayStation.bin
+id    = AAAA_999.99
+start = SLUS_000.00
+hint  = SLUS-00603 is entered as SLUS_006.03.
+code  = 8+4
+types = 10-11 20-21 30 50 80 D0-D3 E0-E3
+max   = 30
+
+# For the plugin Update Cheat Files (docs/plugin.md); the Cheat Manager skips these.
+games   = Assets/playstation/common, Assets/psx/common
+read    = cd
+lists   = libretro/libretro-database/master/cht/Sony - PlayStation
+licence = CC BY-SA 4.0
+device  = yes

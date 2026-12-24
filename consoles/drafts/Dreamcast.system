@@ -1,0 +1,14 @@
+# DRAFT for the Cheat Manager and the plugin: no core reads its cheats yet, so it is in no package. See docs/platforms.md.
+name  = Dreamcast
+tag   = DC
+file  = dreamcast.bin
+id    = filename
+code  = 8+8
+
+# For the plugin Update Cheat Files (docs/plugin.md)
+games   = Assets/dreamcast/common
+read    = name json
+lists   = libretro/libretro-database/master/cht/Sega - Dreamcast
+licence = CC BY-SA 4.0
+convert = pairs
+base    = 0x0C000000

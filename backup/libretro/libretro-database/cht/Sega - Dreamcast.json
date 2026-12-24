@@ -1,0 +1,1184 @@
+{
+"tree": [
+{
+"path": "18 Wheeler - American Pro Trucker (Japan).cht",
+"sha": "b6c33f365b48424f3bd94eecb4206cc1c0586182"
+},
+{
+"path": "18 Wheeler - American Pro Trucker (USA).cht",
+"sha": "d840dc8c7e87c791727356af5d7983644c65e7e5"
+},
+{
+"path": "4 Wheel Thunder (USA).cht",
+"sha": "f48a8e032e75f73db3167504826f63d787bea704"
+},
+{
+"path": "4x4 Evo (USA).cht",
+"sha": "1e821ffd2c0ddad6a959683f62633b949480431d"
+},
+{
+"path": "AeroWings (USA).cht",
+"sha": "beb5ca24a979142e1f381b23a7e167642eb9bf0c"
+},
+{
+"path": "AeroWings 2 - Airstrike (USA).cht",
+"sha": "1c166d9df6fc4f902274f1298152e720ba5f2f85"
+},
+{
+"path": "AirForce Delta (USA).cht",
+"sha": "516378db63dc6fff2ef1e50707a8c038b422c9d0"
+},
+{
+"path": "Alien Front Online (USA).cht",
+"sha": "5f2e3f4f7156b97505af57ddc523cfde1a751621"
+},
+{
+"path": "Armada (USA).cht",
+"sha": "1b090ecf3545df79ae4e136056182baf07328f09"
+},
+{
+"path": "Army Men - Sarge's Heroes (USA).cht",
+"sha": "10d6b60f666cf708be263385b483702816a7f759"
+},
+{
+"path": "Atari Anniversary Edition (USA).cht",
+"sha": "553b24d9266190b89c9c7db477d051f4cfe31ab6"
+},
+{
+"path": "Bakumatsu Roman Daini Maku - Gekka no Kenshi - Final Edition (Japan).cht",
+"sha": "39b422a68c9e948ebac3e746f02411254d4e484d"
+},
+{
+"path": "Bio Hazard-Code Veronica-Complete.cht",
+"sha": "59138a89f078f47266b15c251e76c6de32b8e2db"
+},
+{
+"path": "Biohazard 3 - Last Escape (Japan).cht",
+"sha": "6e21739b0b12a9111d8b0f08454fd5d404d502d5"
+},
+{
+"path": "Blue Stinger (Japan).cht",
+"sha": "6e91d1e5a53ebf6d9a64c8faae0c3c5d52194406"
+},
+{
+"path": "Blue Stinger (USA).cht",
+"sha": "e036bcb0129b9fb29dbd8ae36f6f815b1f44c576"
+},
+{
+"path": "Bomberman Online (USA).cht",
+"sha": "ce7782ba15ec586d601f2f5244835f9f1298ec18"
+},
+{
+"path": "Buggy Heat (Japan).cht",
+"sha": "166fd9fcb614b26367cbc2431519fc041d04cb7f"
+},
+{
+"path": "Bust-A-Move 4 (USA).cht",
+"sha": "178ece18ccf296f0d9d0faaa9916c5183eda4edd"
+},
+{
+"path": "Cannon Spike (USA).cht",
+"sha": "1cfba2fe2d604a045c3d6f3019fdf7f5970414d7"
+},
+{
+"path": "Capcom vs. SNK (USA).cht",
+"sha": "19201a2e65cee8b3f88b54194ab7fa82e88ccd59"
+},
+{
+"path": "Capcom vs. SNK - Millennium Fight 2000 (Japan).cht",
+"sha": "c656a017a0e732c5cb264fcfcc4d92301f3e8faf"
+},
+{
+"path": "Centipede (USA).cht",
+"sha": "ca65da5eff39b8cbf8f5004f4d67566b86c59056"
+},
+{
+"path": "Charge 'N Blast (Japan).cht",
+"sha": "afb92cef8051268f407a0524cd341ac03634ef82"
+},
+{
+"path": "Charge 'N Blast (USA).cht",
+"sha": "bf7430f35e34a008e36f31c99f8791e031233ac5"
+},
+{
+"path": "Chicken Run (USA).cht",
+"sha": "8acdc25caa05434ef5c282152fdfcfea3d398aa8"
+},
+{
+"path": "Choukou Senki Kikaioh (Japan).cht",
+"sha": "7194d686605852480742c339cac2d03007943601"
+},
+{
+"path": "ChuChu Rocket! (USA) (En,Ja,Fr,De,Es).cht",
+"sha": "b1ce0ac949288ea483dbcd0b5c5bae51252b917f"
+},
+{
+"path": "Coaster Works (USA).cht",
+"sha": "18dcd6f982506b648d0ead7cc95dfea6b8af76d5"
+},
+{
+"path": "Confidential Mission (USA) (En,Ja,Fr,De,Es).cht",
+"sha": "e848f70fdc9ccac030bb1478618703bbb5b63ced"
+},
+{
+"path": "Crazy Taxi (USA) (En,Ja).cht",
+"sha": "982902aab17f969758e4c915bff2f981243c7fdd"
+},
+{
+"path": "Crazy Taxi 2 (Japan) (En,Ja).cht",
+"sha": "f33a9cd132bce24208536cde900e6501974c901a"
+},
+{
+"path": "Cyber Troopers - Virtual-On - Oratorio Tangram (USA).cht",
+"sha": "6975ec7e2b3857daf88765ec5bf69382bb5491c7"
+},
+{
+"path": "D2 (Japan).cht",
+"sha": "22a20560a9434c830c48060c09ac5c53831aee8b"
+},
+{
+"path": "D2 (USA).cht",
+"sha": "832955366098c608527a6bf83fd73977e7f6c74c"
+},
+{
+"path": "Dave Mirra Freestyle BMX (USA).cht",
+"sha": "341063bea1e701983218c4c9a85dcc1e6b354101"
+},
+{
+"path": "Daytona USA (USA).cht",
+"sha": "dd95554ec27316a8f3ce2ba8cb2e8a75713b2ab3"
+},
+{
+"path": "Daytona USA 2001 (Japan).cht",
+"sha": "65f190e4bb366c5eb245d730fc6ba90fff9d3263"
+},
+{
+"path": "Dead or Alive 2 (Japan) (Shokai Genteiban).cht",
+"sha": "9ba9e1373a9375d6bfd5a389f50e4787cd5df26b"
+},
+{
+"path": "Dead or Alive 2 (USA).cht",
+"sha": "53a3bca62208186511eca1bd45a6e64311f12e98"
+},
+{
+"path": "Death Crimson OX (Japan).cht",
+"sha": "37d756c7a86ff9d2539ded0292c35c2fa783ad0d"
+},
+{
+"path": "Death Crimson OX (USA).cht",
+"sha": "175bbb9ee76de05ec9c85ee682499411350a002a"
+},
+{
+"path": "Deep Fighter (USA).cht",
+"sha": "ce0ab6b7b57d0f40f9b16000a88ee3f233973ae9"
+},
+{
+"path": "Demolition Racer - No Exit (USA).cht",
+"sha": "76a09df5ec6ae029d8f067bc21821f263d13b23e"
+},
+{
+"path": "Dino Crisis (Japan).cht",
+"sha": "c40466e9b9cf91c7ab2c96ff3973eb1f2da1d75a"
+},
+{
+"path": "Dino Crisis (USA).cht",
+"sha": "6bb56ac27e894b03e675bbe5ebeac1e87c29e0eb"
+},
+{
+"path": "Disney's 102 Dalmatians - Puppies to the Rescue (USA).cht",
+"sha": "fb6b1ad221cf798b367d5d788d07577d569e8dca"
+},
+{
+"path": "Disney's Donald Duck - Goin' Quackers (USA).cht",
+"sha": "83bdc304b9981780fe8471443f9f25b18aea1ac1"
+},
+{
+"path": "Disney-Pixar Buzz Lightyear of Star Command (USA).cht",
+"sha": "18b4d7b1cb9101f1aececba172c630e5611a4d17"
+},
+{
+"path": "Disney-Pixar Toy Story 2 - Buzz Lightyear to the Rescue! (USA).cht",
+"sha": "f14bda6b1c572a3c8d9b6227af3a9e3333a40301"
+},
+{
+"path": "Draconus - Cult of the Wyrm (USA).cht",
+"sha": "86f85a2b6847a93f44d514d8221d3efaa6bc2a9b"
+},
+{
+"path": "Dragon Riders - Chronicles of Pern (USA).cht",
+"sha": "405ec10efd381011fe59d17ea650b973024ae15c"
+},
+{
+"path": "Ducati World - Racing Challenge (USA).cht",
+"sha": "63449483bc58396ea5ac20155380a17055cfd2b2"
+},
+{
+"path": "Dynamite Cop! (USA).cht",
+"sha": "8e1e5a3d0a124f1c91e98a0ddd4a705895323aff"
+},
+{
+"path": "ECW Anarchy Rulz (USA).cht",
+"sha": "963cbe0e846c46fffbcc50f41fa6b4eddbdd5176"
+},
+{
+"path": "ECW Hardcore Revolution (USA).cht",
+"sha": "e07ae2f0b7b52b621a3f98903d69c7eb73506bca"
+},
+{
+"path": "ESPN International Track & Field (USA).cht",
+"sha": "6e9b84d42b3d41f90db8a302afbb7aeee6609360"
+},
+{
+"path": "ESPN NBA 2Night (USA).cht",
+"sha": "9368e5c0489ac2e8556ec39421431d03298e3c63"
+},
+{
+"path": "Ecco the Dolphin - Defender of the Future (USA) (En,Fr,De,Es).cht",
+"sha": "d184388a9ac818cc0a0c3157f1d79b1efa9233ff"
+},
+{
+"path": "Eldorado Gate Dai-1-kan (Japan).cht",
+"sha": "006ed306fbdf3223cfc3af6df1a3313b28414870"
+},
+{
+"path": "Eldorado Gate Dai-3-kan (Japan).cht",
+"sha": "20d58f1e221794332d638864b2edb2a749b5724a"
+},
+{
+"path": "Elemental Gimmick Gear (Japan).cht",
+"sha": "1420bcf650d65b1dfb3bdbe791047c29141a0788"
+},
+{
+"path": "Elemental Gimmick Gear (USA).cht",
+"sha": "de7f75002e88ebb2c783c9ffc6b70152a5602acb"
+},
+{
+"path": "Evil Dead - Hail to the King (USA).cht",
+"sha": "e744f05794ce098174351e776990ee206085995a"
+},
+{
+"path": "Evolution - The World of Sacred Device (USA).cht",
+"sha": "cd30d7ddbd971ef6d6a7ec27519b7e4b27a1dc86"
+},
+{
+"path": "Evolution 2 - Far Off Promise (USA).cht",
+"sha": "fc3c855450e3c67f385c185a1d8a460a243530db"
+},
+{
+"path": "Exhibition of Speed (Europe) (En,Fr,De,Es,It,Nl).cht",
+"sha": "50fcac849c952aadcc453cd3723501f638cf3da4"
+},
+{
+"path": "Expendable (USA) (En,Fr,De,Es,It).cht",
+"sha": "ecba443a1f46b08cb078cee770f852715602b3dd"
+},
+{
+"path": "F1 World Grand Prix (USA) (En,Fr,De,Es).cht",
+"sha": "7ec976d1c86c9063f033542fe4764b16953d4227"
+},
+{
+"path": "F355 Challenge (Japan).cht",
+"sha": "08eb73e6258e8b4c7faf3fe4b56345453c1acbae"
+},
+{
+"path": "F355 Challenge - Passione Rossa (USA).cht",
+"sha": "bbd8ca13fd8c61b312735851beed09272a991230"
+},
+{
+"path": "Fatal Fury - Mark of the Wolves (USA).cht",
+"sha": "a034f198e2a0392681627fdb5113c446af8d0cf1"
+},
+{
+"path": "Fighting Force 2 (USA).cht",
+"sha": "3d1c70c016c1da9e4902497bdf3a8defcefd78fd"
+},
+{
+"path": "Fighting Vipers 2 (Europe) (En,Ja,Fr,De,Es,It).cht",
+"sha": "a6bb13a79c66700c22d39ddfaca160be9cd6f974"
+},
+{
+"path": "Fighting Vipers 2 (Japan) (En,Ja).cht",
+"sha": "34a3987bd5aba80c216b4dab2badfb06710700c7"
+},
+{
+"path": "Fire Pro Wrestling D (Japan).cht",
+"sha": "709de0d01fa337f34135168a88dc07f63a66d06e"
+},
+{
+"path": "Flag to Flag (USA).cht",
+"sha": "9bf2e3c2413a294caa784c44a1f63380c8d63c51"
+},
+{
+"path": "Floigan Bros. - Episode 1 (USA).cht",
+"sha": "2268f28f6e5a9114335c91d5a6ad278a8aa799f5"
+},
+{
+"path": "Frame Gride (Japan).cht",
+"sha": "0b36c04af9d5f0f58f95f6f58d49721ea0c7d608"
+},
+{
+"path": "Frogger 2 - Swampy's Revenge (USA).cht",
+"sha": "f50d0b6478071b685498c2d5618312b223421229"
+},
+{
+"path": "Fur Fighters (USA) (En,Fr,De,Es).cht",
+"sha": "09af4322f2984e1eea957b7795b627c632982506"
+},
+{
+"path": "Garou - Mark of the Wolves (Japan).cht",
+"sha": "e9f369f62e63d8ba9821ef5c0c37e312e74acc48"
+},
+{
+"path": "Gauntlet Legends (USA).cht",
+"sha": "1464e160793bba211d75b102e488d71f2129e812"
+},
+{
+"path": "Giant Gram 2000 - Zen Nihon Pro Wres 3 Eikou no Yuushatachi (Japan).cht",
+"sha": "1da46df4d58d3217693f9653d613dee68ccc5546"
+},
+{
+"path": "GigaWing (USA).cht",
+"sha": "f2b80830191f2efa62ee0c624057b73927b90168"
+},
+{
+"path": "GigaWing 2 (Japan).cht",
+"sha": "e585671c0b3bfd3bf605c8808d0dde5d472f1ca5"
+},
+{
+"path": "GigaWing 2 (USA).cht",
+"sha": "3a5754dfef005e76a61a58952556ee8cdb193488"
+},
+{
+"path": "Godzilla Generations - Maximum Impact (Japan).cht",
+"sha": "c98d7eaefe3f6930d55ed0d92b628083f5cc7796"
+},
+{
+"path": "Golf Shiyou yo 2 - Aratanaru Chousen (Japan).cht",
+"sha": "66af1978c1e81c576a395225805f9180c69dcb50"
+},
+{
+"path": "Grand Theft Auto 2 (USA).cht",
+"sha": "5a2ea1a74d30250ae24b9f0613f19526efdd43f8"
+},
+{
+"path": "Grandia II (Japan).cht",
+"sha": "4cc18f972dbf9518ee33021cab5b5e95bcfa13d1"
+},
+{
+"path": "Grandia II (USA).cht",
+"sha": "8e11e367e60c4d74b34e036475de69c51058d633"
+},
+{
+"path": "Grinch, The (USA) (En,Fr,Es).cht",
+"sha": "5a337e03240ad3d436d75d9d93a631d6bdda50a9"
+},
+{
+"path": "Guilty Gear X (Japan).cht",
+"sha": "ad9ed62a3cedd7a7ccbf2649d28fc3504e16297c"
+},
+{
+"path": "Gunbird 2 (USA).cht",
+"sha": "b480a6546d6e678a7d89e8d7fb1f74ab20a2ed68"
+},
+{
+"path": "Gundam Side Story 0079 - Rise from the Ashes (USA).cht",
+"sha": "a00c53b1684682393b029c029eaeb60e3d9a231c"
+},
+{
+"path": "Heavy Metal - Geomatrix (Japan).cht",
+"sha": "e0a39c8168c956e493df8c4c5e475c893392f678"
+},
+{
+"path": "House of the Dead 2, The (Japan).cht",
+"sha": "4ad99548a5beb42fd432ee791b5672930db1b1aa"
+},
+{
+"path": "House of the Dead 2, The (USA).cht",
+"sha": "34f4be34e9117f44622693f9fc95f17ddf909b5d"
+},
+{
+"path": "Hydro Thunder (USA) (Rev 1).cht",
+"sha": "3c6a80cc3fc1e2360939f49b6d5990144080e5a8"
+},
+{
+"path": "Hydro Thunder (USA).cht",
+"sha": "b5b733408bb147e6770ea4172f980492a3d2fa39"
+},
+{
+"path": "Illbleed (Japan) (En,Ja).cht",
+"sha": "091c65ae40afe9ea99bf7638537f758d6576104b"
+},
+{
+"path": "Illbleed (USA).cht",
+"sha": "407ff06daaafe35775059bc22f66f060078c0657"
+},
+{
+"path": "Imperial no Taka - Fighter of Zero (Japan).cht",
+"sha": "5d702738e3900f7bc296c7a2f38faaa0b26843e5"
+},
+{
+"path": "Incoming (USA).cht",
+"sha": "7efddbb0acfbb66a1ef209b11f4bae95d5d0dbba"
+},
+{
+"path": "Industrial Spy - Operation Espionage (USA).cht",
+"sha": "b3dedc569f07966c3ea3d4fd698e53ce84c6f25a"
+},
+{
+"path": "Intrepid Izzy.cht",
+"sha": "9aaca2d4ce318f81d2fecc45be5ec294927c880d"
+},
+{
+"path": "Iron Aces (USA).cht",
+"sha": "631c83c73875114040ac193e64eb3a281b7f2c4b"
+},
+{
+"path": "Jeremy McGrath Supercross 2000 (USA).cht",
+"sha": "578a2bf3adbf15594910f9a0401d7f14d41b2edc"
+},
+{
+"path": "Jet Grind Radio (USA).cht",
+"sha": "bfb13cf32751c57a84ecfcd690d54f349dfde83c"
+},
+{
+"path": "JoJo's Bizarre Adventure (USA).cht",
+"sha": "162930c66fc02bd8b02d9ea2c04b0f6825e446db"
+},
+{
+"path": "Kao the Kangaroo (Europe) (En,Fr,De,Es,It).cht",
+"sha": "b313d99742f8109353729625d53c60d2ebef0510"
+},
+{
+"path": "Kao the Kangaroo (USA) (En,Es).cht",
+"sha": "047f59bbd5bcede74e0068e087fa71e43aa1ffd7"
+},
+{
+"path": "King of Fighters, The - Dream Match 1999 (USA) (En,Ja,Es,Pt).cht",
+"sha": "f9fefa5473c015e06891edb1da36ca3258df2ba6"
+},
+{
+"path": "King of Fighters, The - Evolution (USA) (En,Ja,Es,Pt).cht",
+"sha": "478cdaca4721a271bf42f753ad6d565e756407da"
+},
+{
+"path": "Last Blade 2, The - Heart of the Samurai (USA).cht",
+"sha": "43a69c75ad07bf62a6752e18e68c3d7de62ae7a6"
+},
+{
+"path": "Legacy of Kain - Soul Reaver (USA).cht",
+"sha": "3f6ef5458181e59b6c0167ea33f10f9f00f639e6"
+},
+{
+"path": "Looney Tunes - Space Race (USA) (En,Fr,Es).cht",
+"sha": "0c13c1f337840f3bc024581a278e132b89cee64b"
+},
+{
+"path": "MDK2 (USA).cht",
+"sha": "f8759354bf50e07424413d152c0ead9c58bfaf8e"
+},
+{
+"path": "MSR - Metropolis Street Racer (Europe) (En,Fr,De,Es).cht",
+"sha": "62a34c282fc9893a53aae62857ee0924ca45a1cc"
+},
+{
+"path": "MSR - Metropolis Street Racer (USA).cht",
+"sha": "90fb80a9d259d2acfe191fc5c7037e29db67f9e6"
+},
+{
+"path": "Macross M3 (Japan).cht",
+"sha": "e09dfff1e25bf9112c8cd10827e175b92a55b52b"
+},
+{
+"path": "MagForce Racing (USA) (En,Fr,De,Es,It).cht",
+"sha": "4f34b8929b930690ff26874ba83b717af61c080b"
+},
+{
+"path": "Maken X (USA).cht",
+"sha": "ad404487a6cde8fdb7c9f9e4f24738b5458aa4ef"
+},
+{
+"path": "Mars Matrix (Japan).cht",
+"sha": "ab53dca417cefe4ff413fa04fce45332af81417d"
+},
+{
+"path": "Mars Matrix (USA).cht",
+"sha": "83431a8f9d53a2b4d352dbcc85445aaa67d02444"
+},
+{
+"path": "Marvel vs. Capcom - Clash of Super Heroes (Japan).cht",
+"sha": "191854537954d6c2cd35479dd2f9b9ec3895bcde"
+},
+{
+"path": "Marvel vs. Capcom - Clash of Super Heroes (USA).cht",
+"sha": "30306a891d576e17eed530328b1e29e98c4a5bc8"
+},
+{
+"path": "Marvel vs. Capcom 2 (USA).cht",
+"sha": "baf24948de3ac978d21a7acdf0c88ada12bd7efc"
+},
+{
+"path": "Mat Hoffman's Pro BMX (USA).cht",
+"sha": "59138a89f078f47266b15c251e76c6de32b8e2db"
+},
+{
+"path": "Max Steel - Covert Missions (USA).cht",
+"sha": "760867c40b4efac10c0816f3f9596674702c486f"
+},
+{
+"path": "Maximum Pool (USA).cht",
+"sha": "6e3718756f3d6b9bcc4e0093475040e69ccafa85"
+},
+{
+"path": "Midway's Greatest Arcade Hits - Volume 1 (USA).cht",
+"sha": "b0472ab457afcd0a1c9214cebda129122af299c6"
+},
+{
+"path": "Moero! Justice Gakuen (Japan).cht",
+"sha": "9dac4037ccd30e414d0a1c276caf8b4de37475c6"
+},
+{
+"path": "Monaco Grand Prix (USA).cht",
+"sha": "e261b59b9dfd67f96f2043e54142b6e56cf657ab"
+},
+{
+"path": "Mortal Kombat Gold (USA) (Rev 1).cht",
+"sha": "e3ef41c8457021ac58754f59b549b4ef6790b013"
+},
+{
+"path": "Mortal Kombat Gold (USA).cht",
+"sha": "e6ab75dfdb26c9bff2d3bdf66003e508d90a55f1"
+},
+{
+"path": "Mr. Driller (USA).cht",
+"sha": "ea41a6bae04a7c366f324e24fb587df923c8f2ca"
+},
+{
+"path": "Ms. Pac-Man Maze Madness (USA).cht",
+"sha": "796b6915f35f3ee497be927a02d97803df49f125"
+},
+{
+"path": "NBA 2K (USA).cht",
+"sha": "36916416d1438afc75c892707be1069373c143e0"
+},
+{
+"path": "NBA 2K1 (USA).cht",
+"sha": "c744e7b937ec9b91c6456b6eae48752130f57628"
+},
+{
+"path": "NBA 2K2 (USA).cht",
+"sha": "0d5b0506ddb68bdd6d73f5ee7c6a238588b05f4f"
+},
+{
+"path": "NBA Hoopz (USA).cht",
+"sha": "562b9669a710aa83845cea0c8bc3d114aebc2ecf"
+},
+{
+"path": "NBA Showtime - NBA on NBC (Europe).cht",
+"sha": "0b1fb482296f7f969c223efc7449a18fc385a45f"
+},
+{
+"path": "NCAA College Football 2K2 - Road to the Rose Bowl (USA).cht",
+"sha": "bf697b03081cf0a81524adf84f9375e05d8719ad"
+},
+{
+"path": "NFL 2K (USA).cht",
+"sha": "5d8ef37cb44ce8275dc791b8ece7a7bb94b27f86"
+},
+{
+"path": "NFL 2K1 (USA, Canada).cht",
+"sha": "a66844c313d83f89bee3c680d791c85ca1fad324"
+},
+{
+"path": "NFL 2K2 (USA).cht",
+"sha": "40f53b2ccc6b3019009576b1b4fb54b12b8c807f"
+},
+{
+"path": "NFL Blitz 2000 (USA).cht",
+"sha": "4e08279fa74ae57b62c02a7ed4250b74c2c62a4b"
+},
+{
+"path": "NFL Blitz 2001 (USA).cht",
+"sha": "3c907097950b5c87caea92682f8ed53dc36ca45f"
+},
+{
+"path": "NFL QB Club 2001 (USA).cht",
+"sha": "524edb8220a95885d775fb7ed1786b5f19de2de7"
+},
+{
+"path": "NFL Quarterback Club 2000 (USA).cht",
+"sha": "872d025c35564b1d77492982f3f0c7993e597c5b"
+},
+{
+"path": "NHL 2K (USA, Canada).cht",
+"sha": "b2c41af508a73a0754e82b6c88393f2681163a9c"
+},
+{
+"path": "Namco Museum (USA).cht",
+"sha": "458dc8fb57c27aa144afca23aa324b92227ec3d7"
+},
+{
+"path": "Nightmare Creatures II (USA).cht",
+"sha": "e102d45053d89cd78a891ec77c8a903c1bcf4d71"
+},
+{
+"path": "Official Sega Dreamcast Magazine Vol. 8 - November 2000 (USA).cht",
+"sha": "fa16de0eb3f9929542aa565e049ce34c96b3d3be"
+},
+{
+"path": "Omikron - The Nomad Soul (USA) (En,Fr,De,Es,It).cht",
+"sha": "37b3baaa51cc4953ec82be063e4e9e0db2962d30"
+},
+{
+"path": "Ooga Booga (USA).cht",
+"sha": "6eac6f8a743f08b5a4cb5c49fa25a71934533c06"
+},
+{
+"path": "Outtrigger (USA).cht",
+"sha": "55bb358d2dc6fc74111b9fe9fb5103345042c256"
+},
+{
+"path": "PenPen TriIcelon (USA).cht",
+"sha": "6f09f0d8854eb6879f65a13cea6118eba0c63182"
+},
+{
+"path": "Phantasy Star Online (Europe) (En,Ja,Fr,De,Es).cht",
+"sha": "92570c91ecc7673a6f6f549cef7b71a09f790b49"
+},
+{
+"path": "Phantasy Star Online (Japan) (En,Ja,Fr,De,Es).cht",
+"sha": "fc8db1f54ca0409be21c9990ed595110c4cfb1ab"
+},
+{
+"path": "Phantasy Star Online (USA) (En,Ja,Fr,De,Es).cht",
+"sha": "8cc3cd940a511c874a0545bf8285fa2538da4187"
+},
+{
+"path": "Phantasy Star Online Ver. 2 (Europe) (En,Ja,Fr,De,Es).cht",
+"sha": "a8f9cb317ab50000a1660c4d4c8f1d4c8df10a83"
+},
+{
+"path": "Phantasy Star Online Ver. 2 (Japan) (En,Ja,Fr,De,Es).cht",
+"sha": "52c7338494afc8f392f642dc125e1d4782dc9aa8"
+},
+{
+"path": "Phantasy Star Online Ver. 2 (USA) (En,Ja,Fr,De,Es).cht",
+"sha": "b05cf475e43c1dd5890cb74b228914a0237bd66b"
+},
+{
+"path": "Plasma Sword - Nightmare of Bilstein (USA).cht",
+"sha": "f188c8661ebe5240c833047f46b38c842ad1593e"
+},
+{
+"path": "Power Smash - Sega Professional Tennis (Japan).cht",
+"sha": "86ca68a50ee7557029245266fb65eaf40e7037ac"
+},
+{
+"path": "Power Stone (Japan).cht",
+"sha": "e193f5847dbedb766ce4c99749f5ae105646f907"
+},
+{
+"path": "Power Stone (USA).cht",
+"sha": "c67870fd01db6b04a5e28c1e1bf278bd86a63de0"
+},
+{
+"path": "Power Stone 2 (Japan).cht",
+"sha": "bf4bd90ce1a743a9d11942d8155045ce2a95e07f"
+},
+{
+"path": "Power Stone 2 (USA).cht",
+"sha": "8df5ae19ecd0ed8df2ea66bf38c21c3e9cec4e46"
+},
+{
+"path": "Prince of Persia - Arabian Nights (USA).cht",
+"sha": "9c2ae5c7a6914123ae8a83b16ef4105b987aaa87"
+},
+{
+"path": "Project Justice (USA).cht",
+"sha": "5f6242fcfbce97d9c1fac2c28d7614d7867c0668"
+},
+{
+"path": "Psychic Force 2012 (USA).cht",
+"sha": "7626d04f6cf3927c88107c0c40cd390c99fed761"
+},
+{
+"path": "Quake III - Arena (USA).cht",
+"sha": "fbbcece0de70ce581d38ee8fe7d2370ed9e1a1d6"
+},
+{
+"path": "Rayman 2 - The Great Escape (USA) (En,Fr,De,Es,It).cht",
+"sha": "defb2a0eaf4337d1f38ed097d177db7c30f931a1"
+},
+{
+"path": "Razor Freestyle Scooter (USA).cht",
+"sha": "b1bbab008fd1beda89d68dd6b7daea49bf211df1"
+},
+{
+"path": "Re-Volt (USA).cht",
+"sha": "eb190e6bc68331aafda959be4350c030f877f87b"
+},
+{
+"path": "Ready 2 Rumble Boxing (USA) (Rerelease).cht",
+"sha": "32bac675ed128ba728a054b7ecdabb3945eaee95"
+},
+{
+"path": "Ready 2 Rumble Boxing (USA).cht",
+"sha": "697cc02d73acf6269a0c6cf508de69a71245d106"
+},
+{
+"path": "Ready 2 Rumble Boxing - Round 2 (USA) (En,Fr,De).cht",
+"sha": "ea4fe6485f30e2eec73cd55b6d2174afa0ffb151"
+},
+{
+"path": "Record of Lodoss War (Europe).cht",
+"sha": "26819e22eb4e6055a3c010b07d6b05eff9ff9e61"
+},
+{
+"path": "Record of Lodoss War (USA).cht",
+"sha": "5a4d48d840332b2bca9477452fc4364e743431e3"
+},
+{
+"path": "Record of Lodoss War - The Advent of Cardice (Japan).cht",
+"sha": "486607a5534b5a35be76e4599aaec2d938149ff5"
+},
+{
+"path": "Red Dog - Superior Firepower (USA).cht",
+"sha": "2bac6ccb97f23202181764f9e7de91defd5e3d31"
+},
+{
+"path": "Reel Fishing + Wild (USA).cht",
+"sha": "e2f88fa7607b7b4c3cc14a3c0e29e83fba2fb83e"
+},
+{
+"path": "Resident Evil - Code - Veronica (USA).cht",
+"sha": "59138a89f078f47266b15c251e76c6de32b8e2db"
+},
+{
+"path": "Resident Evil 2 (USA).cht",
+"sha": "a267de752b7557071fc24c551767bb8f08c32961"
+},
+{
+"path": "Resident Evil 3 - Nemesis (USA).cht",
+"sha": "a267de752b7557071fc24c551767bb8f08c32961"
+},
+{
+"path": "Rez (Europe) (En,Ja,Fr,De,Es,It).cht",
+"sha": "0dc9de427ffeae1641b808f6ce3b88b6cca9134c"
+},
+{
+"path": "Ring, The (Japan).cht",
+"sha": "74781fa1b502e35dd0fd0cc8688fff6d4be5b8ff"
+},
+{
+"path": "Ring, The - Terror's Realm (USA).cht",
+"sha": "0f3c29cbce238a5b9e79fd472e5e58a87a49e766"
+},
+{
+"path": "Rippin' Riders Snowboarding (USA).cht",
+"sha": "656ceeabf3f10771c0373c5239337fb44ace6b9d"
+},
+{
+"path": "Roadsters (USA).cht",
+"sha": "c6a2c22881431f4ff893e02c02587fac959bda55"
+},
+{
+"path": "Samba de Amigo (USA).cht",
+"sha": "ac3f73532fccc953a12151427ec536306e7fd6e6"
+},
+{
+"path": "San Francisco Rush 2049 (USA) (En,Fr,De,Es,It,Nl).cht",
+"sha": "60f8a4b4a2979d8dfa69ac9e7e37472bdff76fd4"
+},
+{
+"path": "Seaman (USA).cht",
+"sha": "660f2ad9d8d5e681bf78d61b35a8755df7cc757a"
+},
+{
+"path": "Sega Bass Fishing 2 (USA).cht",
+"sha": "08fe6cd60623a70be997c6cd5ee854ccdb06eed1"
+},
+{
+"path": "Sega GT (USA).cht",
+"sha": "7b4425211303c4f3e0914c73eb7fabf56ddbadbe"
+},
+{
+"path": "Sega Marine Fishing (USA).cht",
+"sha": "c3d9b7d3b7afff74b5c4549145090e00de7ccccd"
+},
+{
+"path": "Sega Rally 2 (USA).cht",
+"sha": "433e423ec79a649106a790b0f25dfc380295f3fe"
+},
+{
+"path": "Sega Smash Pack - Volume 1 (USA).cht",
+"sha": "59138a89f078f47266b15c251e76c6de32b8e2db"
+},
+{
+"path": "Sega Tetris (Japan) (Rev A).cht",
+"sha": "801a1e48dec89a55e88388e81f5c3f25934475cc"
+},
+{
+"path": "Seitai Heiki Expendable (Japan).cht",
+"sha": "489408d7cb8dbb116ac9986a2ac6b7b30c68d714"
+},
+{
+"path": "Seventh Cross Evolution (USA).cht",
+"sha": "80a2061b8a6521cac6b9877742f82a34248b4ae7"
+},
+{
+"path": "Shadow Man (USA) (Rev A).cht",
+"sha": "73f7d473c2717b301e138465d558c0cbacce9b5c"
+},
+{
+"path": "Shadow Man (USA).cht",
+"sha": "e6868f0aa8519f93db25dcaaf8a90b303f74800f"
+},
+{
+"path": "Shenmue (USA).cht",
+"sha": "bdb397f1dce6a72351b23aa13d56fdf80b668e9c"
+},
+{
+"path": "Shenmue II (Europe).cht",
+"sha": "3542b6d12f55b9ba343072ea01b663436337b663"
+},
+{
+"path": "Shenmue II (Japan).cht",
+"sha": "9c37560b196d8dce5441542f699b8ca063c4667d"
+},
+{
+"path": "Shinki Sekai Evolution (Japan).cht",
+"sha": "fc44505ca7a846f3f36d273f36804abb007a6dea"
+},
+{
+"path": "Shutokou Battle 2 (Japan).cht",
+"sha": "3948df48aeb3ded70dab5ae9b1ae88302c6e1514"
+},
+{
+"path": "Silent Scope (Japan).cht",
+"sha": "963428a6d34c71409adf84b02aaac81db21522f7"
+},
+{
+"path": "Silent Scope (USA).cht",
+"sha": "00faa35c93133f203aad302d59aa3f8cd5ef6cdc"
+},
+{
+"path": "Silver (USA).cht",
+"sha": "bc367dfb8b070244a30a8b09aa54e01df09bb304"
+},
+{
+"path": "Skies of Arcadia (USA).cht",
+"sha": "59138a89f078f47266b15c251e76c6de32b8e2db"
+},
+{
+"path": "Slave Zero (USA).cht",
+"sha": "eb9b0e546722441ae0eb4da6e9734e899806896b"
+},
+{
+"path": "SnoCross Championship Racing (USA).cht",
+"sha": "c13593a94342518a44f55ae16571f6cedfa4d201"
+},
+{
+"path": "Soldier of Fortune (USA).cht",
+"sha": "172fb11800a5a03baf3b5312b240860501d02de1"
+},
+{
+"path": "Sonic Adventure (Japan).cht",
+"sha": "3e1e9a474fe56f42887a3ad00bab4119e4d01272"
+},
+{
+"path": "Sonic Adventure (USA) (En,Ja,Fr,De,Es) (Rev A).cht",
+"sha": "c4f8da8d712d6500a3938cb45d3bdabf36d3cb10"
+},
+{
+"path": "Sonic Adventure (USA) (En,Ja,Fr,De,Es).cht",
+"sha": "c07c3bd96fc0836698c06f79701a45c4f0f622cb"
+},
+{
+"path": "Sonic Adventure 2 (Europe) (En,Ja,Fr,De,Es).cht",
+"sha": "5fecf54fb962d8366dc1001e61ae08d4e0594d8d"
+},
+{
+"path": "Sonic Adventure 2 (Japan) (En,Ja,Fr,De,Es).cht",
+"sha": "5fecf54fb962d8366dc1001e61ae08d4e0594d8d"
+},
+{
+"path": "Sonic Adventure 2 (USA) (En,Ja,Fr,De,Es).cht",
+"sha": "5fecf54fb962d8366dc1001e61ae08d4e0594d8d"
+},
+{
+"path": "Sonic Adventure 2 - The Trial (USA, Japan) (En,Ja).cht",
+"sha": "4681a8be1298a154c927befbc722e859844eccba"
+},
+{
+"path": "Sonic Shuffle (USA).cht",
+"sha": "a033748e7b173ba3ccd4dce8ca22defa67649184"
+},
+{
+"path": "Soul Fighter (USA).cht",
+"sha": "357e9150d88e0dc30d8151e863fc7b60a72131ae"
+},
+{
+"path": "Soulcalibur (USA).cht",
+"sha": "ae53b7689aa76efa04e181eba9ce798e1ddb4e39"
+},
+{
+"path": "South Park - Chef's Luv Shack (USA).cht",
+"sha": "b960470ed254f52a99baa67932a853b5653180c5"
+},
+{
+"path": "South Park Rally (USA).cht",
+"sha": "f2da7995cae71dcd87a67b429b427ccc15da082b"
+},
+{
+"path": "Space Channel 5 (USA).cht",
+"sha": "8725807286c78d8b1b8aafce12a8f8eaf0a54b75"
+},
+{
+"path": "Spawn - In the Demon's Hand (USA).cht",
+"sha": "c46b7d29dbbcb01c83d219a254195836270c7d6b"
+},
+{
+"path": "Spec Ops II - Omega Squad (USA).cht",
+"sha": "a676d457c3367340d641e3b39b189a569c360588"
+},
+{
+"path": "Speed Devils (USA).cht",
+"sha": "1e6e2959839dfe2733cca9e7d9c07eb649a57ba0"
+},
+{
+"path": "Spider-Man (USA).cht",
+"sha": "eab1e908a902f4133a84408c88ed433e37ce9f48"
+},
+{
+"path": "Sports Jam (Japan).cht",
+"sha": "d2d87cfc1065b4b8ad6e6ba4ba15978b93895b06"
+},
+{
+"path": "Sports Jam (USA).cht",
+"sha": "3e9e611fb9b81eb8a1dcca3a94882ed5fe480e92"
+},
+{
+"path": "Star Wars - Demolition (USA).cht",
+"sha": "1b63620cf1f44ccf40231057a58fca3a0c0d15aa"
+},
+{
+"path": "Star Wars - Episode I - Jedi Power Battles (USA).cht",
+"sha": "5c869b6f57da7e5549c1869fe364a0f07148216f"
+},
+{
+"path": "Star Wars - Episode I - Racer (USA).cht",
+"sha": "8a1416f96e7c86e46b7a0e4db060fee7a5af2e3d"
+},
+{
+"path": "StarLancer (USA).cht",
+"sha": "c7f451e0c0adfde655517a0244c6537a13a1b2a1"
+},
+{
+"path": "Street Fighter Alpha 3 (USA).cht",
+"sha": "6e6937e6c4c4edd9aab52f7a6902c19af6b62e40"
+},
+{
+"path": "Street Fighter III - 3rd Strike (USA).cht",
+"sha": "56de281c372527d3f788c7023b701be9b7bb2644"
+},
+{
+"path": "Street Fighter III - 3rd Strike - Fight for the Future (Japan).cht",
+"sha": "2e95d32bfb97bc84bd433386e4e9b9afcd182bc2"
+},
+{
+"path": "Street Fighter III - Double Impact (Europe).cht",
+"sha": "5b8eef07d4bcb108a2c1934f24d543c8af9ff149"
+},
+{
+"path": "Street Fighter III - Double Impact (USA).cht",
+"sha": "94d7dfec0e81fc9002e1477e6eb2e26d1ba84b56"
+},
+{
+"path": "Street Fighter Zero 3 - Saikyo-ryu Dojo (Japan).cht",
+"sha": "465b6b6e09e816f3466b990fff91e2da552d29a1"
+},
+{
+"path": "Striker Pro 2000 (USA).cht",
+"sha": "83c4321d05e833d5aec365599575fab9f35a7178"
+},
+{
+"path": "Super Magnetic Neo (USA).cht",
+"sha": "314c66e4899b553f141162c3d7de8083d8208fde"
+},
+{
+"path": "Super Puzzle Fighter II X for Matching Service (Japan).cht",
+"sha": "67edd889f33bc8e0befd44fac6192a6ff9c3ec7f"
+},
+{
+"path": "Super Robot Taisen Alpha (Japan).cht",
+"sha": "ecebbb12ffd373ba5531872aec46afe227231eea"
+},
+{
+"path": "Super Runabout - San Francisco Edition (Japan).cht",
+"sha": "7a2a4c93f5cc0d1537f414729637c2fb0a2d78c1"
+},
+{
+"path": "Super Runabout - San Francisco Edition (USA).cht",
+"sha": "edcaa662c23210c292e8f89c90a9b3e917c56d10"
+},
+{
+"path": "Super Street Fighter II X for Matching Service (Japan).cht",
+"sha": "b36e73da7430afc0a9633511b205d05e507aad45"
+},
+{
+"path": "Surf Rocket Racers (USA).cht",
+"sha": "37ee42dd892710563db08b6825ae471307e1f604"
+},
+{
+"path": "Suzuki Alstare - Extreme Racing (USA).cht",
+"sha": "1c4c2b179c826642b7f16469a730eb7f5a1967af"
+},
+{
+"path": "Sword of the Berserk - Guts' Rage (USA).cht",
+"sha": "578a9911a7055f54eccd5a6a2b3b77c27947dc57"
+},
+{
+"path": "Sydney 2000 (USA).cht",
+"sha": "74be66c4b2ce16eca3504d47a10e558ba9306e9a"
+},
+{
+"path": "TNN Motorsports Hardcore Heat (USA).cht",
+"sha": "b01e186f656d9331b927ceb6ec16fe4aa0184a68"
+},
+{
+"path": "Tech Romancer (USA).cht",
+"sha": "12cdf7c0c085e9573b024e56844a3916e41c84bf"
+},
+{
+"path": "Tee Off (USA).cht",
+"sha": "39e87b481987e2f06bc8a04c71dc9c4977dcce6b"
+},
+{
+"path": "Tennis 2K2 (USA) (En,Ja,Fr,De,Es) (Rev A).cht",
+"sha": "3e147109f1bf057448cae9ac135130458c8ff772"
+},
+{
+"path": "Test Drive 6 (USA).cht",
+"sha": "17f9c60eaffc070eedce6c5432b4e7093c714474"
+},
+{
+"path": "Test Drive V-Rally (USA) (En,Fr,De).cht",
+"sha": "b8fb9efbb9910d42ca08286671cc84624b42f2e0"
+},
+{
+"path": "Time Stalkers (USA).cht",
+"sha": "1746dab390dcb5df610c998fe2ffa0f72de23258"
+},
+{
+"path": "Tokyo Xtreme Racer (USA).cht",
+"sha": "42280751f7335e94abc9c0358b1b16248277f2fd"
+},
+{
+"path": "Tokyo Xtreme Racer 2 (USA).cht",
+"sha": "58a7550b5b0e4b0bd93ef26430ca6522f4b7f65c"
+},
+{
+"path": "Tomb Raider - The Last Revelation (USA).cht",
+"sha": "7a2aa632b97daaf3212a01af4e03b7b560dd98c9"
+},
+{
+"path": "Tomb Raider Chronicles (USA).cht",
+"sha": "0ddeabe987b5070bbd2e8279f674202679de7d21"
+},
+{
+"path": "Tony Hawk's Pro Skater (USA).cht",
+"sha": "ce9605f89aa00909c482c00e890f71b44981e09f"
+},
+{
+"path": "Tony Hawk's Pro Skater 2 (USA).cht",
+"sha": "59138a89f078f47266b15c251e76c6de32b8e2db"
+},
+{
+"path": "Toy Commander (USA) (En,Fr,De,Es).cht",
+"sha": "14bc4fd1610b156d680068ca11b3a70cec5853c9"
+},
+{
+"path": "TrickStyle (USA).cht",
+"sha": "e56aa9c5355c9b280f9ac3d4e44047429313e0da"
+},
+{
+"path": "Typing of the Dead, The (USA).cht",
+"sha": "9088d94c20b8d4260fb053725db02416c4634868"
+},
+{
+"path": "Ultimate Fighting Championship (USA).cht",
+"sha": "e7dee88c2dbd99266afeda82e59302bfea2e0dba"
+},
+{
+"path": "Urban Chaos (USA) (En,Fr).cht",
+"sha": "cbd73d45a8a11c8c2a87fc71061f887f523f1b07"
+},
+{
+"path": "Vanishing Point (Japan).cht",
+"sha": "636433ae0c184f1e9e35a0987ae1bec3c195b23a"
+},
+{
+"path": "Vigilante 8 - 2nd Offense (USA).cht",
+"sha": "1b7d6e78ded35042aefc4286b24b44c2e02c4de9"
+},
+{
+"path": "Virtua Cop 2 (Japan).cht",
+"sha": "965540b1098eb4cf5f794eaeca3efee2233d39c8"
+},
+{
+"path": "Virtua Fighter 3tb (USA).cht",
+"sha": "7480d8694e04beff4861431bcdfe4e5610cf7cdb"
+},
+{
+"path": "Virtua Tennis (USA).cht",
+"sha": "e1597382a2c31e33bcba16e3b8bd9324d541112d"
+},
+{
+"path": "WWF Attitude (USA).cht",
+"sha": "9549b2d041dc7e010b2f742046b3935fae78fc54"
+},
+{
+"path": "WWF Royal Rumble (USA).cht",
+"sha": "dd09bbe9652ff49f4218f63cad7118ef5f12637f"
+},
+{
+"path": "Wacky Races (USA).cht",
+"sha": "3e05b79cc8478d4e9e860a11899258cdb32207be"
+},
+{
+"path": "Walt Disney World Quest - Magical Racing Tour (USA).cht",
+"sha": "817607beeb59179ad0614f7b0f28c73ca4c64b10"
+},
+{
+"path": "Wetrix+ (USA).cht",
+"sha": "fa48b97c2cee8be3112ad925e76401267ddb8e2a"
+},
+{
+"path": "Who Wants to Beat Up a Millionaire (USA).cht",
+"sha": "fd69b6265d0c5229c5073b17746f61d27fc85bcc"
+},
+{
+"path": "Wild Metal (USA) (En,Fr,De,Es,It,Pt).cht",
+"sha": "eff589d36103d7ba2a0e143860c92ab9777ef076"
+},
+{
+"path": "World Series Baseball 2K1 (USA).cht",
+"sha": "5a6eae2c80a2ede7d568e3dec7e196be4f12e78a"
+},
+{
+"path": "World Series Baseball 2K2 (USA).cht",
+"sha": "bd4c172ccc06b49f58c13ab55514134a37ecf8ad"
+},
+{
+"path": "Xtreme Sports (USA).cht",
+"sha": "f2286cd84acdc26b48b8059b363c19911536472d"
+},
+{
+"path": "Zero Gunner 2 (Japan).cht",
+"sha": "8824c7e27815faaf2cae07ddfea7baf7fa2a80a4"
+},
+{
+"path": "Zombie Revenge (USA).cht",
+"sha": "f85d21a7abfcf2ec565f8b08eb4135ae5f5b2e3f"
+}
+]
+}

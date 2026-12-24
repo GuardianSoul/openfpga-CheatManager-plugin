@@ -1,0 +1,154 @@
+cheats = 38 
+
+cheat0_desc = "Joker Command"
+cheat0_code = "D00CC620+????"
+cheat0_enable = false 
+
+cheat1_desc = "Infinite Time"
+cheat1_code = "800F360C+0FFF"
+cheat1_enable = false 
+
+cheat2_desc = "Infinite Money"
+cheat2_code = "800D0468+FFFF"
+cheat2_enable = false 
+
+cheat3_desc = "Max Money"
+cheat3_code = "800D0468+C9FF+800D046A+3B9A"
+cheat3_enable = false 
+
+cheat4_desc = "Extra Money (When Purchasing)"
+cheat4_code = "D0133624+1023+80133624+1021"
+cheat4_enable = false 
+
+cheat5_desc = "Items Cost Nothing"
+cheat5_code = "D0133628+02C0+8013362A+2400"
+cheat5_enable = false 
+
+cheat6_desc = "Infinite Credits"
+cheat6_code = "800CB988+0003"
+cheat6_enable = false 
+
+cheat7_desc = "Extra Credits"
+cheat7_code = "D002F6C8+FFFF+8002F6C8+0001"
+cheat7_enable = false 
+
+cheat8_desc = "Press Select To Complete Level"
+cheat8_code = "D00CC620+0100+800CB980+0001+D00CC620+0100+800C80B8+0001"
+cheat8_enable = false 
+
+cheat9_desc = "Infinite Time To Choose Today's Work"
+cheat9_code = "800CCCC4+0009"
+cheat9_enable = false 
+
+cheat10_desc = "Infinite Time To Continue"
+cheat10_code = "800FE7B8+0500"
+cheat10_enable = false 
+
+cheat11_desc = "Have All Items"
+cheat11_code = "800D046C+FFFF+800D046E+FFFF"
+cheat11_enable = false 
+
+cheat12_desc = "Max Accumulated Wages"
+cheat12_code = "800CBC10+C9FF+800CBC12+3B9A"
+cheat12_enable = false 
+
+cheat13_desc = "BGM/Background Music Off"
+cheat13_code = "800C8278+0000+800C827A+0000+800C827C+0000+800C827E+0000"
+cheat13_enable = false 
+
+cheat14_desc = "Finish License Test For Perfect Score - Breaking Rocks"
+cheat14_code = "300CFBA0+0064"
+cheat14_enable = false 
+
+cheat15_desc = "Finish License Test For Perfect Score - Bury A Long Hole"
+cheat15_code = "300CFB9F+0064"
+cheat15_enable = false 
+
+cheat16_desc = "Finish License Test For Perfect Score - Carrying Goods"
+cheat16_code = "300CFBA1+0064"
+cheat16_enable = false 
+
+cheat17_desc = "Finish License Test For Perfect Score - Digging Deep Hole"
+cheat17_code = "300CFB9D+0064"
+cheat17_enable = false 
+
+cheat18_desc = "Finish License Test For Perfect Score - Driving Parking"
+cheat18_code = "300CFB9A+0064"
+cheat18_enable = false 
+
+cheat19_desc = "Finish License Test For Perfect Score - Flat A Sand Mountain"
+cheat19_code = "300CFB9E+0064"
+cheat19_enable = false 
+
+cheat20_desc = "Finish License Test For Perfect Score - Knocking Down Poles"
+cheat20_code = "300CFB98+0064"
+cheat20_enable = false 
+
+cheat21_desc = "Finish License Test For Perfect Score - Parking"
+cheat21_code = "300CFB99+0064"
+cheat21_enable = false 
+
+cheat22_desc = "Finish License Test For Perfect Score - Scooping Certain Volume Sand"
+cheat22_code = "300CFB9C+0064"
+cheat22_enable = false 
+
+cheat23_desc = "Finish License Test For Perfect Score - Scooping Sand"
+cheat23_code = "300CFB9B+0064"
+cheat23_enable = false 
+
+cheat24_desc = "License Test - Always Perfect Overall Score"
+cheat24_code = "8013D444+0064"
+cheat24_enable = false 
+
+cheat25_desc = "License Test - Levels Don't End When You Hit Too Many Things"
+cheat25_code = "800C7E48+0064"
+cheat25_enable = false 
+
+cheat26_desc = "License Test - No Demerit Marks"
+cheat26_code = "8013D438+0000"
+cheat26_enable = false 
+
+cheat27_desc = "License Test - No Other Demerit Marks"
+cheat27_code = "8013D43C+0000"
+cheat27_enable = false 
+
+cheat28_desc = "License Test - Press Select To Complete Level"
+cheat28_code = "D00CC620+0100+800CB980+0001+D00CC620+0100+800C7E20+0001"
+cheat28_enable = false 
+
+cheat29_desc = "Pay Slip - Accumulated Wages Modifier"
+cheat29_code = "8013D458+????+8013D45A+????"
+cheat29_enable = false 
+
+cheat30_desc = "Pay Slip - Damage Comp. Modifier"
+cheat30_code = "8013D44C+????+8013D44E+????"
+cheat30_enable = false 
+
+cheat31_desc = "Pay Slip - Hours Worked Modifier"
+cheat31_code = "8013D43C+????+8013D43E+????"
+cheat31_enable = false 
+
+cheat32_desc = "Pay Slip - Jobs Completed Modifier"
+cheat32_code = "8013D438+????+8013D43A+????"
+cheat32_enable = false 
+
+cheat33_desc = "Pay Slip - Maintenance Modifier"
+cheat33_code = "8013D448+????+8013D44A+????"
+cheat33_enable = false 
+
+cheat34_desc = "Pay Slip - Net Wages Modifier"
+cheat34_code = "8013D454+????+8013D456+????"
+cheat34_enable = false 
+
+cheat35_desc = "Pay Slip - Special Bonus Modifier"
+cheat35_code = "8013D440+????+8013D442+????"
+cheat35_enable = false 
+
+cheat36_desc = "Pay Slip - Total Deductions Modifier"
+cheat36_code = "8013D450+????+8013D452+????"
+cheat36_enable = false 
+
+cheat37_desc = "Pay Slip - Total Modifier"
+cheat37_code = "8013D444+????+8013D446+????"
+cheat37_enable = false 
+

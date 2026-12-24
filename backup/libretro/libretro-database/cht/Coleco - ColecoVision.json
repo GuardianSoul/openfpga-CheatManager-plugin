@@ -1,0 +1,360 @@
+{
+"tree": [
+{
+"path": "Alcazar - The Forgotten Fortress (USA).cht",
+"sha": "ffa4021caeab1223e89b049ec6215474585474bb"
+},
+{
+"path": "Alphabet Zoo (USA).cht",
+"sha": "5f14efb507a245de9a102967dd5f75ebfba4f2d4"
+},
+{
+"path": "Antarctic Adventure (USA, Europe).cht",
+"sha": "4e5396c99467fed06648488c10a36c6fe09d377d"
+},
+{
+"path": "Aquattack (USA).cht",
+"sha": "5875d5ae2b6f22d835a98a526aa6ffbbd400c9c4"
+},
+{
+"path": "Artillery Duel (USA).cht",
+"sha": "41ac91850bec829a2b4a26f213521612b59c0cf9"
+},
+{
+"path": "BC's Quest for Tires (USA).cht",
+"sha": "3a9d71e2235723add4d3b3b51a72fae2058885d0"
+},
+{
+"path": "BC's Quest for Tires II - Grog's Revenge (USA).cht",
+"sha": "58cd3c9537534466dad9ba7353e5b9531e4e0bff"
+},
+{
+"path": "Beamrider (USA).cht",
+"sha": "db9dfe38b078c9d5c87fbe62d1352fa7e2f42ea0"
+},
+{
+"path": "Blockade Runner (USA).cht",
+"sha": "4b3ee73bc27bcbd3dea5c348b73a51807059352b"
+},
+{
+"path": "Boulder Dash (USA).cht",
+"sha": "b3fe4dc3246a97497c867106e80af8147af21f47"
+},
+{
+"path": "Buck Rogers - Planet of Zoom (USA, Europe).cht",
+"sha": "7ca87c3048e3938b2a7c785687f95532a2f56f30"
+},
+{
+"path": "Bump 'n' Jump (USA, Europe).cht",
+"sha": "2bbf05a1cde48f3fe8a16d89fb81769654b6b6e6"
+},
+{
+"path": "BurgerTime (USA, Europe).cht",
+"sha": "bc4f63f3e638c9c5812a90f39d3d315e608097da"
+},
+{
+"path": "Cabbage Patch Kids - Adventures in the Park (USA, Europe) (Beta 1).cht",
+"sha": "6cc8ceb3f3fc7ea96ec59f3c033a6da2f23f7ce5"
+},
+{
+"path": "Carnival (USA, Europe).cht",
+"sha": "647c7c3c480cb079a632ad277f8fbe568725df5c"
+},
+{
+"path": "Centipede (USA).cht",
+"sha": "b31bf2f0bc27fa5f11051a1ddb025b990c6ccf36"
+},
+{
+"path": "Choplifter! (USA).cht",
+"sha": "83333ff4c75e2a198b736dcce4a39fe2e9f239e0"
+},
+{
+"path": "Chuck Norris - Superkicks (USA).cht",
+"sha": "21028a69fa479ae87d5633153e00f81025a48b50"
+},
+{
+"path": "Congo Bongo (USA).cht",
+"sha": "7a8d3c2ba58b54ceea88753085cd2ceba123d7c4"
+},
+{
+"path": "Cosmic Avenger (USA, Europe).cht",
+"sha": "660c7b0e4fccfaaea59ea46cd86ef1a1dcd7e55a"
+},
+{
+"path": "Cosmic Crisis (Europe).cht",
+"sha": "836fd1ab940b5798d8630d95da257a012dfda054"
+},
+{
+"path": "Defender (USA).cht",
+"sha": "57d9216810510c49c42683fab96064d9a8394b4a"
+},
+{
+"path": "Destructor (USA, Europe).cht",
+"sha": "cb347fdc49bab37b58fbd7de093ac9fcf409401e"
+},
+{
+"path": "Donkey Kong (USA, Europe) (v1.1).cht",
+"sha": "a71a4108897100957831833a7f9a22423ade6ad8"
+},
+{
+"path": "Donkey Kong Junior (USA, Europe).cht",
+"sha": "3f3557853a533e0350113ba386aa043157a27881"
+},
+{
+"path": "Dragonfire (USA).cht",
+"sha": "56ad2a368cc1e23b707f3fbc6eea3e828abf49a5"
+},
+{
+"path": "Evolution (Canada).cht",
+"sha": "d38465c63f3b898129de2cf7e07a740150cdb08e"
+},
+{
+"path": "Flipper Slipper (USA).cht",
+"sha": "05e94a536da14909b29b6b0d5d2cf31ea459ba8b"
+},
+{
+"path": "Frantic Freddy (USA).cht",
+"sha": "65ed39e5321ce254a3ac375ec72d96c7ad557ee6"
+},
+{
+"path": "Frenzy (USA, Europe).cht",
+"sha": "eea0ae183cf144c9d446581e9a3ce257211c1b9b"
+},
+{
+"path": "Frogger (USA).cht",
+"sha": "608c67cd3eb23aa224464cc21478db8279ea64f7"
+},
+{
+"path": "Frogger II - ThreeeDeep! (USA).cht",
+"sha": "cc801493848fa6cbb593167d6300865bf569aa04"
+},
+{
+"path": "Front Line (USA, Europe) (Standard Controller).cht",
+"sha": "1f1081ae10e1056d7bcebbb94f2da6725cb97eeb"
+},
+{
+"path": "Galaxian (USA).cht",
+"sha": "5a13a7fbf5d2cdcf487928561eaec5669f60987e"
+},
+{
+"path": "Gateway to Apshai (USA, Europe).cht",
+"sha": "1ab935573d73005f9d07bc79ec3bb728954686ab"
+},
+{
+"path": "Gorf (USA, Europe).cht",
+"sha": "9446cd574e94f33e7e1e4a4f51a42cd6c1ce2bb5"
+},
+{
+"path": "Gust Buster (USA).cht",
+"sha": "cf1f0a15be96b7068227f2f6b3ec61a094ed5fdc"
+},
+{
+"path": "Gyruss (USA).cht",
+"sha": "37dbe7dbe9491dee502bd9d1b46e06dc41e8e2b3"
+},
+{
+"path": "H.E.R.O. - Helicopter Emergency Rescue Operation (USA).cht",
+"sha": "eb32cc9e95cda35865d223b71b5c63b2259720c7"
+},
+{
+"path": "Heist, The (USA).cht",
+"sha": "b4e3654232654c08e84a304bd9b0d2bfc06463f3"
+},
+{
+"path": "James Bond 007 (USA).cht",
+"sha": "ed2989fa46c34fe76d3e07adbc26615902cd45fc"
+},
+{
+"path": "Jumpman Junior (USA, Europe).cht",
+"sha": "2ef1033c829897007b743a158a53eaf985c579a5"
+},
+{
+"path": "Jungle Hunt (USA).cht",
+"sha": "ebff4c50cf49987baad2b6e49296757c2bf2c1a5"
+},
+{
+"path": "Keystone Kapers (USA).cht",
+"sha": "20a9b0f1496092732286c5b62c8dc7f5883c8a15"
+},
+{
+"path": "Lady Bug (USA, Europe).cht",
+"sha": "638b94efb1e824f186d601e8e82a5ee8ed3c2dde"
+},
+{
+"path": "Looping (USA, Europe).cht",
+"sha": "9c64bcedf952cdb1cd0015f6566a82eecefee3bb"
+},
+{
+"path": "Meteoric Shower (Europe).cht",
+"sha": "8d6974395929074b04983afcacb8b5bbad12de4e"
+},
+{
+"path": "Miner 2049er Starring Bounty Bob (USA, Europe).cht",
+"sha": "01e8921d867a4866c3bb34620c23dd4982a78b28"
+},
+{
+"path": "Montezuma's Revenge (USA).cht",
+"sha": "18b0e7d702de7690734465c3227539b485ee4369"
+},
+{
+"path": "Mr. Do! (USA, Europe).cht",
+"sha": "16c7c92adc9540a6a574cd23d4c54eb08f18004b"
+},
+{
+"path": "Mr. Do!'s Castle (USA).cht",
+"sha": "4f9ee89627ce31128905ebaf1b945067f0274005"
+},
+{
+"path": "Oil's Well (USA).cht",
+"sha": "1db769f3ca096eb3138bbb2c7fd3d900937a63e8"
+},
+{
+"path": "Pitfall! (USA).cht",
+"sha": "44b321f0d51d8bd4bf10c5b09369f957745454ec"
+},
+{
+"path": "Popeye (USA).cht",
+"sha": "b2a2fd55ce7dcfade004664c035edd250402cae3"
+},
+{
+"path": "River Raid (USA).cht",
+"sha": "fe6303b71d39f31e73a6bbbc670fe125a7be9659"
+},
+{
+"path": "Robin Hood (USA).cht",
+"sha": "8cfa03ddf50179b29c8fee2052e274a365104a3d"
+},
+{
+"path": "Roc 'N Rope (USA, Europe).cht",
+"sha": "cd5f50b9d24fac9505736242a2018238ac674b80"
+},
+{
+"path": "Rock n' Bolt (USA).cht",
+"sha": "798b3d769de1ee3ea9456f2f319be315693c43f6"
+},
+{
+"path": "Rolloverture (USA).cht",
+"sha": "2430e330adadd7c94dac10e741025187ab39ece0"
+},
+{
+"path": "Root Beer Tapper (USA).cht",
+"sha": "dc33e3e819576b73513bf7822e76c293d200d5d2"
+},
+{
+"path": "Sammy Lightfoot (USA).cht",
+"sha": "0e54825e2d2d4e5b57d1138b6a62395c15225d07"
+},
+{
+"path": "Sector Alpha (USA).cht",
+"sha": "07465ed11c410d5d90c43cce01fedda78ada3169"
+},
+{
+"path": "Sewer Sam (USA).cht",
+"sha": "2b144b4be01723caa2be659de5e3412fa4971720"
+},
+{
+"path": "Slither (USA, Europe).cht",
+"sha": "96e7479e127ff02428c6731877b73a60fa4df19b"
+},
+{
+"path": "Slurpy (USA).cht",
+"sha": "804736b7592d7829b8eda22ce78aecbc176beaa7"
+},
+{
+"path": "Smurf - Rescue in Gargamel's Castle (USA, Europe).cht",
+"sha": "35e05c5956917b76db878ff2b39d8661edc8f3fc"
+},
+{
+"path": "Space Fury (USA, Europe).cht",
+"sha": "8b360bbba54565373e2c3471bd2691534c0cb22a"
+},
+{
+"path": "Spectron (USA).cht",
+"sha": "88a7816138be33135691f537d8b63b15be41f411"
+},
+{
+"path": "Spy Hunter (USA).cht",
+"sha": "fc75144426af94baad121ecd895e16105c2a299d"
+},
+{
+"path": "Squish'em Featuring Sam (USA).cht",
+"sha": "274d6305172b3a663a0e0ba4517734f35ad1de7f"
+},
+{
+"path": "Star Trek - Strategic Operations Simulator (USA).cht",
+"sha": "efe69a54f0a2c95623bd92557129f360ace73123"
+},
+{
+"path": "Star Wars - The Arcade Game (USA).cht",
+"sha": "265c84d1541dab2fcd99e5f05938ee7391e29812"
+},
+{
+"path": "Strike It! (Europe).cht",
+"sha": "7b9e3df60a6d1a8cd4eff0f23123bc51de0df474"
+},
+{
+"path": "Subroc (USA, Europe).cht",
+"sha": "d480a1981b2c8521b991c011a328987f36aa6f30"
+},
+{
+"path": "Super Cobra (USA).cht",
+"sha": "43c3a3006ca83c9be42600bc6df322b9de28d301"
+},
+{
+"path": "Super Cross Force (USA, Europe).cht",
+"sha": "bf9a466bb8d5adde830b92989450b41f32a08d8e"
+},
+{
+"path": "TOMARC the Barbarian (USA).cht",
+"sha": "6636936b4bb02b486314d16d8d0d6b17e239ca4b"
+},
+{
+"path": "Tank Wars (Europe).cht",
+"sha": "4351a69fa0d3a3d2bf58a872ad062e6edbffaf60"
+},
+{
+"path": "Tarzan (USA, Europe).cht",
+"sha": "d6ebb8f78ca5bffee02387bba919a19c584a4bb6"
+},
+{
+"path": "Threshold (USA).cht",
+"sha": "44e293c38ff50caac5eae4c995aa4fa820313ca2"
+},
+{
+"path": "Time Pilot (USA, Europe).cht",
+"sha": "61b17dde6a35f86c4be9bff3fee4384a6ef55772"
+},
+{
+"path": "Turbo (USA, Europe).cht",
+"sha": "3f82cdb0afa124d9178d51ddc6cbb536931d65b5"
+},
+{
+"path": "Tutankham (USA).cht",
+"sha": "ee2eda341ce8c855cb83a23617caf19b088a7a11"
+},
+{
+"path": "Up 'n Down (USA).cht",
+"sha": "7c1fc141cb6f9da35d83b249cd57718d71816348"
+},
+{
+"path": "Venture (USA, Europe).cht",
+"sha": "911146f7e01468eb7272263e2cad56f30a4b15c4"
+},
+{
+"path": "Victory (USA).cht",
+"sha": "d427ef72b28f0ce01620faf52405f42de1b0575b"
+},
+{
+"path": "Wing War (USA).cht",
+"sha": "59b3801c6d493c0ed65acf08aa8a49bb812ec4a2"
+},
+{
+"path": "Zaxxon (USA, Europe).cht",
+"sha": "eff2f19d1df13f194e259a599380e3a5a49ceacf"
+},
+{
+"path": "Zenji (USA).cht",
+"sha": "df2fd7af075cdfcfcd893baae4c8431947d04355"
+}
+]
+}

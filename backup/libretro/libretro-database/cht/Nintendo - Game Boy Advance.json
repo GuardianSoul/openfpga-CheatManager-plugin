@@ -1,0 +1,2068 @@
+{
+"tree": [
+{
+"path": "007 - Everything or Nothing (World) (Code Breaker).cht",
+"sha": "15c6ebc0ead78dcaefcde12eeefc8b5845d1dab7"
+},
+{
+"path": "007 - NightFire (USA, Europe) (Code Breaker).cht",
+"sha": "821d57d153649f485cf2c1543dddd520d4f788ad"
+},
+{
+"path": "2 Games in 1 - SpongeBob SquarePants - Battle for Bikini Bottom (Unknown) (Code Breaker).cht",
+"sha": "b206b2de07cdb5f2e0d8901d323350819774845f"
+},
+{
+"path": "ATV - Quad Power Racing (USA, Europe) (Code Breaker).cht",
+"sha": "28078a7485fde872af18cabec1766ab715d711ea"
+},
+{
+"path": "Activision Anthology (USA) (Code Breaker).cht",
+"sha": "e44daf3076f2898a21610be23aef5527ccc28e3c"
+},
+{
+"path": "Advance GT2 (Japan) (Code Breaker).cht",
+"sha": "33727e73d6de2218d48061c058f30fc8d3f15b1a"
+},
+{
+"path": "Advance Guardian Heroes (World) (Code Breaker).cht",
+"sha": "ae8b5e9ebc8446d2dabb41833115e8f37000176b"
+},
+{
+"path": "Advance Wars (USA, Europe) (Code Breaker).cht",
+"sha": "d494c8941f2e76db12981f041713c8428f7a6892"
+},
+{
+"path": "Advance Wars 2 - Black Hole Rising (USA, Europe) (Code Breaker).cht",
+"sha": "fae1ca0b2b17594f1ede2f8c35522135c2450876"
+},
+{
+"path": "Adventures of Jimmy Neutron Boy Genius, The - Jet Fusion (USA, Europe) (Code Breaker).cht",
+"sha": "0a5b302b942438c43a76b8e0a5b77f8bc9f7ee51"
+},
+{
+"path": "Aero the Acro-Bat - Rascal Rival Revenge (USA, Europe) (Code Breaker).cht",
+"sha": "a54607ab1c32b4576927abb6f9be4015a8651b79"
+},
+{
+"path": "Agassi Tennis Generation (USA, Europe) (Code Breaker).cht",
+"sha": "d7bad98bc842d71e0bef2a4995f726c19422890d"
+},
+{
+"path": "AirForce Delta Storm (USA, Japan) (Code Breaker).cht",
+"sha": "4abf7cdd278038d72a30662d02bef1cce5d46ad6"
+},
+{
+"path": "Alienators - Evolution Continues (USA, Europe) (Code Breaker).cht",
+"sha": "59eaeb78818a5f7654e25316c29d437d3acae214"
+},
+{
+"path": "All-Star Baseball 2003 (USA) (Code Breaker).cht",
+"sha": "3939307fdcdb3bc4998794ce5b391097f5e41007"
+},
+{
+"path": "All-Star Baseball 2004 (USA) (Code Breaker).cht",
+"sha": "f3dec9c9ca8b645d5364395428f729de768e9f3a"
+},
+{
+"path": "American Bass Challenge (USA) (Code Breaker).cht",
+"sha": "148be7a6413e6ea4c233b8c1898c2b316816a238"
+},
+{
+"path": "American Tail - Fievel's Gold Rush (USA) (Code Breaker).cht",
+"sha": "649700292a2e156a41a411fc49bd26c60c824630"
+},
+{
+"path": "Army Men - Operation Green (USA) (Code Breaker).cht",
+"sha": "9e588466a3bc62c5459efa8bbdcfdf440b71ab57"
+},
+{
+"path": "Army Men Advance (USA, Europe) (Code Breaker).cht",
+"sha": "2df1310ad04a3082f127ec35f6d64ba07c8e9570"
+},
+{
+"path": "Around the World in 80 Days (USA, Europe) (Code Breaker).cht",
+"sha": "3f46510a73562b2830548a91b314849cf76ec5a9"
+},
+{
+"path": "Asterix and Obelix - Bash Them All! (Europe) (Code Breaker).cht",
+"sha": "c942e51998dd08d1f116010ba30fa0a38a3e7a61"
+},
+{
+"path": "Astro Boy - Omega Factor (USA, Europe) (Code Breaker).cht",
+"sha": "a24ade2d3395c8ed374a6f4dbd9fd11b07f55faf"
+},
+{
+"path": "Atari Anniversary Advance (USA, Europe) (Code Breaker).cht",
+"sha": "ecce234b66f7ce81b56b2052a45fb3b017262476"
+},
+{
+"path": "Atlantis - The Lost Empire (USA, Europe) (Code Breaker).cht",
+"sha": "4a1d779ab681ed6adf8adff79d869c231451493b"
+},
+{
+"path": "Back Track (USA, Europe) (Code Breaker).cht",
+"sha": "59627978e4dfb3639bb19c4148796db1ba9d5af1"
+},
+{
+"path": "Backyard Baseball (USA) (Code Breaker).cht",
+"sha": "4dd354502150dae58c475302bea0d322601e34c4"
+},
+{
+"path": "Backyard Football (USA) (Code Breaker).cht",
+"sha": "9d98e088d6ea01c0ff0eb8b07d5a3b01421f42e2"
+},
+{
+"path": "Baldur's Gate - Dark Alliance (USA, Europe) (Code Breaker).cht",
+"sha": "f4e2e882516ed31399ec083992a5e4218b91f813"
+},
+{
+"path": "Banjo-Kazooie - Grunty's Revenge (USA, Europe) (Code Breaker).cht",
+"sha": "fdf1de1653e1424c7f3f42631174d6214266eea5"
+},
+{
+"path": "Baseball Advance (USA) (Code Breaker).cht",
+"sha": "d1efbdcd813cf4d03920c3ff340d951bc23b433f"
+},
+{
+"path": "Batman - Rise of Sin Tzu (USA) (Code Breaker).cht",
+"sha": "49cd86d3f077e8bd64d6db77428649e7b915da54"
+},
+{
+"path": "Batman - Vengeance (USA, Europe) (Code Breaker).cht",
+"sha": "be2ac0768fcfc76abf11767954ffe4aef0065be7"
+},
+{
+"path": "BattleBots - Beyond the BattleBox (USA, Europe) (Code Breaker).cht",
+"sha": "d6e5d3a6384edddfea6c3fa08bd5cb6a267eec0f"
+},
+{
+"path": "BattleBots - Design _ Destroy (USA) (Code Breaker).cht",
+"sha": "872e34fd4cd03fc3036af419c22d484ba14efe76"
+},
+{
+"path": "Beyblade G-Revolution (USA, Europe) (Code Breaker).cht",
+"sha": "df788214a4557de637866d549a36ddbf99ad1e16"
+},
+{
+"path": "Beyblade V-Force - Ultimate Blader Jam (USA, Europe) (Code Breaker).cht",
+"sha": "64af5acb43e97a2938348f1826f3469e90950d55"
+},
+{
+"path": "Blackthorne (USA, Europe) (Code Breaker).cht",
+"sha": "a1bbc42a55bc3c1d9713199aaa4377d7b6c42d82"
+},
+{
+"path": "Blender Bros. (USA) (Code Breaker).cht",
+"sha": "858ed9f160c6a333f440d5a282edf6e1b7cde7e4"
+},
+{
+"path": "Boktai - The Sun Is in Your Hand (USA, Europe) (Code Breaker).cht",
+"sha": "8e7ef66eea4a67fe1216b79f96ce51af94c8a3b6"
+},
+{
+"path": "Bomberman Max 2 - Blue Advance (USA, Europe) (Code Breaker).cht",
+"sha": "7a2f55571637e0c6bb561fcda08e63122e2a5117"
+},
+{
+"path": "Bomberman Max 2 - Red Advance (USA, Europe) (Code Breaker).cht",
+"sha": "97aab4813076cff8b1b256880c07289938fb4950"
+},
+{
+"path": "Bomberman Tournament (USA, Europe) (Code Breaker).cht",
+"sha": "546d2950f0fb8f46336953d6dabca5ea5cc2db2b"
+},
+{
+"path": "Boxing Fever (USA, Europe) (Code Breaker).cht",
+"sha": "046efc2343a365392f6271a30a7efb04a3a6dc22"
+},
+{
+"path": "Breath of Fire (USA).cht",
+"sha": "7269d5e03cdd76c876ef0c96e5b83acbb2bcbaae"
+},
+{
+"path": "Breath of Fire II (USA, Europe) (Code Breaker).cht",
+"sha": "d70e8d6844e189f297a29c456453874d09881b19"
+},
+{
+"path": "Britney's Dance Beat (USA, Europe) (Code Breaker).cht",
+"sha": "b292787d765f5b1f220697e5f66c0393cd21c191"
+},
+{
+"path": "Bruce Lee - Return of the Legend (USA, Europe) (Code Breaker).cht",
+"sha": "c7ff500c24f1a622ba2b859f416d2d474c89eeb3"
+},
+{
+"path": "Bubble Bobble - Old _ New (World) (Code Breaker).cht",
+"sha": "864dcfd3053773e75bae247719b8baa82598680a"
+},
+{
+"path": "Buffy the Vampire Slayer - Wrath of the Darkhul King (USA, Europe) (Code Breaker).cht",
+"sha": "a2ea9c193531793f1a9211c09ba659d17b5c7c07"
+},
+{
+"path": "Butt-Ugly Martians - B.K.M. Battles (USA, Europe) (Code Breaker).cht",
+"sha": "ded5d02f1882a9d63434ff83a0d347765670b342"
+},
+{
+"path": "CIMA - The Enemy (USA) (Code Breaker).cht",
+"sha": "7d52dd5b1ba784b7f66b33b15ea575a950b583bd"
+},
+{
+"path": "CT Special Forces (USA, Europe) (Code Breaker).cht",
+"sha": "b0d551a8d5c761346ff34a39eae3683925c1ec9a"
+},
+{
+"path": "Caesars Palace Advance - Millennium Gold Edition (USA, Europe) (Code Breaker).cht",
+"sha": "36d23be899dd83ad648f5ca5e93a74cb567c3c37"
+},
+{
+"path": "Capcom Classics Mini Mix (USA) (Code Breaker).cht",
+"sha": "e0926398fa4990eb9fd7e1dd680babcd3ff81a06"
+},
+{
+"path": "Cars (World) (Code Breaker).cht",
+"sha": "ab9ce6981af413b481c40eafb26094b4c0389eaa"
+},
+{
+"path": "Castlevania (Europe) (Code Breaker).cht",
+"sha": "e4b22a5bfe177af1762f9891562754a4c5f3faa9"
+},
+{
+"path": "Castlevania - Aria of Sorrow (USA, Europe) (Code Breaker).cht",
+"sha": "79c60492bce0d26d819c19f060570d6690d53d3b"
+},
+{
+"path": "Castlevania - Circle of the Moon (USA) (Code Breaker).cht",
+"sha": "0703115f49ee3d56c0624a49ea666d9a64352e3f"
+},
+{
+"path": "Castlevania - Harmony of Dissonance (USA, Europe) (Code Breaker).cht",
+"sha": "3398d75d5bc940e2f6f54627fc879d60cf619cf1"
+},
+{
+"path": "Catwoman (USA, Europe) (Code Breaker).cht",
+"sha": "434d6103988cbe1ce364acc4053d85d79e5dc30c"
+},
+{
+"path": "Charlie and the Chocolate Factory (USA, Europe)(Code Breaker).cht",
+"sha": "e2c36a4720fc096df28d5501050bf0da53243ec6"
+},
+{
+"path": "Chessmaster (USA, Europe) (Code Breaker).cht",
+"sha": "37e81f0b03980ced598f391694371f20f2f73364"
+},
+{
+"path": "Chocobo Land - A Game of Dice (Japan) (Code Breaker).cht",
+"sha": "c1b101696493ec7b6deb25ff3e42800d6155f623"
+},
+{
+"path": "ChuChu Rocket! (World) (Code Breaker).cht",
+"sha": "1c44c54d44f91a5774a85968c2528a8b0aaafab5"
+},
+{
+"path": "Classic NES Series - Donkey Kong (USA, Europe) (Code Breaker).cht",
+"sha": "2da534fcdae4391d8571ca702edcd2d75bbcbc45"
+},
+{
+"path": "Classic NES Series - Super Mario Bros. (USA, Europe) (Code Breaker).cht",
+"sha": "1126e23955563facdd26a73455254e5627fd8599"
+},
+{
+"path": "Classic NES Series - The Legend of Zelda (USA, Europe) (Code Breaker).cht",
+"sha": "3fbc3947f6f8dac7a3149be1c623b41a26204e2c"
+},
+{
+"path": "Classic NES Series - Zelda II - The Adventure of Link (USA, Europe) (Code Breaker).cht",
+"sha": "96abfb4c541118261811d4d2580a37aac6fcd0f7"
+},
+{
+"path": "Codename - Kids Next Door - Operation S.O.D.A. (USA) (Code Breaker).cht",
+"sha": "234ec66dabede750090c1eec8322133074a7b967"
+},
+{
+"path": "Colin McRae Rally 2.0 (USA, Europe) (Code Breaker).cht",
+"sha": "09fae57493dd8b3166f65a2ebb91cd714371e913"
+},
+{
+"path": "Columns Crown (World) (Code Breaker).cht",
+"sha": "b92ed37f36d23bdf956fb0c72ca7378c1a7c83f1"
+},
+{
+"path": "Contra Advance - The Alien Wars EX (USA, Europe) (Code Breaker).cht",
+"sha": "38d750f287dfd7e7fe58910daae8703c8346d1ad"
+},
+{
+"path": "Crash Bandicoot - The Huge Adventure (USA) (Code Breaker).cht",
+"sha": "a56bc0b182379d270379886fe4471923876ac2ca"
+},
+{
+"path": "Crash Bandicoot 2 - N-Tranced (USA, Europe) (Code Breaker).cht",
+"sha": "f4b814a15b304ace0fbdd692861a252ee754b40e"
+},
+{
+"path": "Crash Bandicoot Purple - Ripto's Rampage (USA) (Code Breaker).cht",
+"sha": "8d5af303f261267a741f874a39ea707fa16d3f1a"
+},
+{
+"path": "Crazy Chase (USA, Europe) (Code Breaker).cht",
+"sha": "f1b284306fc84116d7ab2d860c39c2be1fbc7d73"
+},
+{
+"path": "Crazy Taxi - Catch a Ride (USA, Europe) (Code Breaker).cht",
+"sha": "5f7b45d9e39984fb95e602dbdfcb61531f0dbf26"
+},
+{
+"path": "Cruis'n Velocity (USA, Europe) (Code Breaker).cht",
+"sha": "484fe7cfa9b54a7217fdf394699b9ad902fde8b1"
+},
+{
+"path": "Cubix - Robots for Everyone - Clash 'N Bash (USA) (Code Breaker).cht",
+"sha": "d0310a8d196478017b18a2856d8206061821bd0e"
+},
+{
+"path": "DK - King of Swing (USA, Europe) (Code Breaker).cht",
+"sha": "6f5181d1a9c92701d8463bbee49d8daea639dfd4"
+},
+{
+"path": "Daredevil (USA, Europe) (Code Breaker).cht",
+"sha": "d54cbd753c751f6995c7a3e1270759dc76295976"
+},
+{
+"path": "Dark Arena (USA, Europe) (Code Breaker).cht",
+"sha": "0f97314a1fc82d30504e0eb6ce5db71b084dc587"
+},
+{
+"path": "Dave Mirra Freestyle BMX 2 (USA, Europe) (Code Breaker).cht",
+"sha": "c2c1978262f4d73252edd47566c152417bfd3e6a"
+},
+{
+"path": "Dave Mirra Freestyle BMX 3 (USA, Europe) (Code Breaker).cht",
+"sha": "c0f4b5dfdd49ab51eaf49135a44c14f2583feb5b"
+},
+{
+"path": "Davis Cup (USA, Europe) (Code Breaker).cht",
+"sha": "54703a377a10d512fe23c9769e1bd34af10e2bcd"
+},
+{
+"path": "Defender of the Crown (USA, Europe) (Code Breaker).cht",
+"sha": "ac5cc8cd2604d2e3d5ceb4d1f6ee1fa56915482e"
+},
+{
+"path": "Denki Blocks! (World) (Code Breaker).cht",
+"sha": "8a4d5e37ba1af60cc03a0cc0692b381d00eb2fbf"
+},
+{
+"path": "Desert Strike Advance (USA) (Code Breaker).cht",
+"sha": "4cd9471e4cba2502ea5c3c3c1fefe371b070fd58"
+},
+{
+"path": "Dexter's Laboratory - Deesaster Strikes! (USA, Europe) (Code Breaker).cht",
+"sha": "14dd227a924fd517b0e2b7cbb038e42431e52da9"
+},
+{
+"path": "Digimon - Battle Spirit (USA, Europe) (Code Breaker).cht",
+"sha": "3638161d58266a838b9f143d335fd0b3878e929d"
+},
+{
+"path": "Digimon - Battle Spirit 2 (USA, Europe) (Code Breaker).cht",
+"sha": "9ef3fcc2e6ec7872a91846e4a603e4ff98465c96"
+},
+{
+"path": "Dinotopia - The Timestone Pirates (USA, Europe) (Code Breaker).cht",
+"sha": "cd8dac0313e39c7d29935162b80c302da3d31195"
+},
+{
+"path": "Disney Princess (USA, Europe) (Code Breaker).cht",
+"sha": "b193a7da797e43c827b194c4dc1e83abc068ca5f"
+},
+{
+"path": "Disney Sports - Basketball (World) (Code Breaker).cht",
+"sha": "94ba5e777c8cfa993ac77e9a537531da076acc6e"
+},
+{
+"path": "Disney Sports - Football (USA) (Code Breaker).cht",
+"sha": "7a59ff6e7025a988195eee2162e7e2e36b5d7522"
+},
+{
+"path": "Disney Sports - Motocross (World) (Code Breaker).cht",
+"sha": "30ab8f86db8a22f0ecc273ed31f3bba3b6b11a7c"
+},
+{
+"path": "Disney Sports - Skateboarding (World) (Code Breaker).cht",
+"sha": "ffc214cedfd0469ff58e7db316f2303b51c4c431"
+},
+{
+"path": "Disney Sports - Soccer (USA, Japan) (Code Breaker).cht",
+"sha": "b35ee017817811151ce28ad106f61b42a2f4bfc5"
+},
+{
+"path": "Disney's Party (USA, Europe) (Code Breaker).cht",
+"sha": "8de6bccbab2cf549ea5b339b9957735cb327b85d"
+},
+{
+"path": "Dokapon Q - Monster Hunter! (Japan) (Code Breaker).cht",
+"sha": "df042026f451e2e11fb4c086027014d4b1a835a2"
+},
+{
+"path": "Donald Duck Advance (World) (Code Breaker).cht",
+"sha": "010d510e58886ca45c5e6288c999966280e6f18c"
+},
+{
+"path": "Donkey Kong Country (USA, Europe) (Code Breaker).cht",
+"sha": "4dd965bc8d915e38a7ab14303489524b85457eed"
+},
+{
+"path": "Donkey Kong Country 2 (USA, Europe) (Code Breaker).cht",
+"sha": "7ebcf3309d2ff1826abc86885327831b374ff71d"
+},
+{
+"path": "Donkey Kong Country 3 (USA, Europe) (Code Breaker).cht",
+"sha": "935eecc129022b725c8a0df1685946fbcceb7cb8"
+},
+{
+"path": "Doom (USA, Europe) (Code Breaker).cht",
+"sha": "6227c6957b01295d4f042cf13645c8b1cda21281"
+},
+{
+"path": "Dora the Explorer - The Search for the Pirate Pig's Treasure (USA) (Code Breaker).cht",
+"sha": "d524f19bb6b4b1654848c0b024f097cbaa52f97c"
+},
+{
+"path": "Double Dragon Advance (USA, Japan) (Code Breaker).cht",
+"sha": "1515e7e9d9c42328333f9b45c030591c8e24888a"
+},
+{
+"path": "Downforce (Europe) (Code Breaker).cht",
+"sha": "1e9f6682ead5d0b5910ae3786f3dc221a76cb866"
+},
+{
+"path": "Dragon Ball - Advanced Adventure (USA).cht",
+"sha": "b1b11dcefd995cdc47e9b82fde00eb962b8cfbd5"
+},
+{
+"path": "Dragon Ball - Advanced Adventure (World) (Code Breaker).cht",
+"sha": "d6aa5b2ae29353cf931e1420f018455949034c94"
+},
+{
+"path": "Dragon Ball GT - Transformation (USA) (Code Breaker).cht",
+"sha": "399c070610252847b26da100de89a27103cb019c"
+},
+{
+"path": "Dragon Ball Z - Buu's Fury (USA) (Code Breaker).cht",
+"sha": "4c4ff52245f6b9c3b6af9877923596e8fdbe21a9"
+},
+{
+"path": "Dragon Ball Z - Taiketsu (USA, Europe) (Code Breaker).cht",
+"sha": "ce7ea0edde771220ad0dce8f15dce247c1edc7fd"
+},
+{
+"path": "Dragon Ball Z - The Legacy of Goku (USA, Europe) (Code Breaker).cht",
+"sha": "4be442cbfd0627092d99953df574cc58ca2cc130"
+},
+{
+"path": "Dragon Ball Z - The Legacy of Goku II (USA, Europe) (Code Breaker).cht",
+"sha": "acc1a307d5cf9e7c2b1ed5be87f3dba0618300b3"
+},
+{
+"path": "Dragon Quest Monsters - Caravan Heart (Japan) (Code Breaker).cht",
+"sha": "e278e32aa4aa59d354c1ea21b43418cd60b1b0ce"
+},
+{
+"path": "Dragon Tales - Dragon Adventures (USA) (Code Breaker).cht",
+"sha": "5e5337b19021a43204ad7f5b2d112c490e8f5a00"
+},
+{
+"path": "Drill Dozer (USA) (Code Breaker).cht",
+"sha": "9767e6ebd6cb137a095ad87d0b5b578f5ae33b3e"
+},
+{
+"path": "Driven (USA, Europe) (Code Breaker).cht",
+"sha": "d7a50db794ad224b6a1a525cf5eabcf972c24fca"
+},
+{
+"path": "Drome Racers (USA, Europe) (Code Breaker).cht",
+"sha": "88cef4e2b591b43c09b989acc60208ee06220eaa"
+},
+{
+"path": "Dual Blades (USA, Japan) (Code Breaker).cht",
+"sha": "148acf754cb3df877c144fab550584be5952d9b3"
+},
+{
+"path": "Duel Masters - Kaijudo Showdown (USA, Europe) (Code Breaker).cht",
+"sha": "b281b4df68afe2fb0405766fb34f58c6be158e26"
+},
+{
+"path": "Duel Masters - Sempai Legends (USA, Europe) (Code Breaker).cht",
+"sha": "651c3c69da733e420d733ead0fdb2fdd356a1e65"
+},
+{
+"path": "Duel Masters - Shadow of the Code (USA).cht",
+"sha": "3dc1c94dbe0c9717bb17f2e0e773ce894b185b75"
+},
+{
+"path": "Dungeons _ Dragons - Eye of the Beholder (USA, Europe) (Code Breaker).cht",
+"sha": "5497aae402534fdfaa267fd9a4b0a9213706ecfa"
+},
+{
+"path": "Dynasty Warriors Advance (USA, Europe) (Code Breaker) (diff).cht",
+"sha": "6dd16885995253d2782fa96b085ddd22d366d226"
+},
+{
+"path": "Dynasty Warriors Advance (USA, Europe) (Code Breaker).cht",
+"sha": "64c06e1cd5df7a5b4d9aceafb61b7e2587a23090"
+},
+{
+"path": "E.T. - The Extra-Terrestrial (USA, Europe) (Code Breaker).cht",
+"sha": "7779bc2ca9bea7ae0a440e8fdfa4997e072f1a81"
+},
+{
+"path": "ESPN Great Outdoor Games - Bass 2002 (USA) (Code Breaker).cht",
+"sha": "25081645ead4d802382eb0077d7d38fd72376378"
+},
+{
+"path": "ESPN Winter X-Games Snowboarding 2002 (USA, Japan) (Code Breaker).cht",
+"sha": "6dfb49f5668737622af0e474e6238a74ff944f8e"
+},
+{
+"path": "Earthworm Jim (USA, Europe) (Code Breaker).cht",
+"sha": "ae99309b5e15349b67b1f9b03e43860a656fa475"
+},
+{
+"path": "Egg Mania (USA) (Code Breaker).cht",
+"sha": "ee1ac2a15e30a75db75c02efab05b4c58201e9e6"
+},
+{
+"path": "Elf - The Movie (USA, Europe) (Code Breaker).cht",
+"sha": "f997e85d3d7cfb5ab67e9d5c3d543626a18fcb3e"
+},
+{
+"path": "Eragon (USA, Europe) (Code Breaker).cht",
+"sha": "6330bd9cb01e52bf8f56b2e554432ff1f5ec25f4"
+},
+{
+"path": "F-14 Tomcat (USA, Europe) (Code Breaker).cht",
+"sha": "012d53ad277b750dc1029407458e6647e6945128"
+},
+{
+"path": "F-Zero - GP Legend (USA, Europe) (Code Breaker).cht",
+"sha": "9e81de64ddd2c84644e3957a66b0d6a010c10f8d"
+},
+{
+"path": "F-Zero - Maximum Velocity (USA, Europe) (Code Breaker).cht",
+"sha": "0724b81343cbac4dd8bdc3c1093fb473f34182cf"
+},
+{
+"path": "F1 2002 (USA, Europe) (Code Breaker).cht",
+"sha": "de721d40355deb8b5116df87f191914c1be37def"
+},
+{
+"path": "FIFA Soccer 2004 (USA, Europe) (Code Breaker).cht",
+"sha": "ba8791c76260cce65b2635d030c1a59c8c6628af"
+},
+{
+"path": "Fairly OddParents!, The - Breakin' da Rules (USA) (Code Breaker).cht",
+"sha": "af4cccb8421ce7e74505216b0f2ae227c6df616e"
+},
+{
+"path": "Fairly OddParents!, The - Enter the Cleft (USA) (Code Breaker).cht",
+"sha": "e085a96591838109114c139a84c3abfc33fddc6e"
+},
+{
+"path": "Famicom Mini 21 - Super Mario Bros. 2 (Japan) (Code Breaker).cht",
+"sha": "ed0f28df18ec3eaeee1ebed8c924497ad113b79e"
+},
+{
+"path": "Final Fantasy I & II - Dawn of Souls (USA, Australia).cht",
+"sha": "2eb59de86379a055c9bd17ba80d60fcdf50728e7"
+},
+{
+"path": "Final Fantasy IV Advance (World) (Code Breaker).cht",
+"sha": "223012cf377b5a41e82e871b7180b4af0c00ed57"
+},
+{
+"path": "Final Fantasy Tactics Advance (Code Breaker).cht",
+"sha": "143aa7823df666b965ac86c0fb77a2d73558e4ce"
+},
+{
+"path": "Final Fantasy V Advance (World) (Code Breaker).cht",
+"sha": "60a70de68ea5e71e5f1d7309bb45ae99485e6834"
+},
+{
+"path": "Final Fantasy VI Advance (USA, Europe) (Code Breaker).cht",
+"sha": "4ed5abbdd8128947447cc97c697c8ef2ba1387bb"
+},
+{
+"path": "Final Fight One (World) (Code Breaker).cht",
+"sha": "7e71c87b1d0b6f25c1529da7dc1c7443e0fd5c5d"
+},
+{
+"path": "Finding Nemo (World) (Code Breaker).cht",
+"sha": "560eebc5189931c89d8d20e79de7daed6c893dd2"
+},
+{
+"path": "Fire Emblem - The Sacred Stones (USA, Australia) (CodeBreaker).cht",
+"sha": "47598e6081c9123adb55c3ac7c39d49ce7c296ba"
+},
+{
+"path": "Fire Pro Wrestling 2 (USA) (Code Breaker).cht",
+"sha": "e7d23ee9a9e783315bb51ee76f759371870a408b"
+},
+{
+"path": "Flintstones, The - Big Trouble in Bedrock (USA, Europe) (Code Breaker).cht",
+"sha": "be8073a35118140419d893dc302205bd819254b2"
+},
+{
+"path": "Fortress (USA, Europe) (Code Breaker).cht",
+"sha": "0740b93a4d3ed35a8df86953c756884033f97ca3"
+},
+{
+"path": "Freekstyle (USA, Europe) (Code Breaker).cht",
+"sha": "ebdeffb08bfaaedab8102003e8eb30c1c2dfcd23"
+},
+{
+"path": "Frogger Advance - The Great Quest (USA, Europe) (Code Breaker).cht",
+"sha": "306de4c9b833ba813fc7a07973359fa298006090"
+},
+{
+"path": "Frogger's Adventures - Temple of the Frog (USA, Europe) (Code Breaker).cht",
+"sha": "aa995148b582a86b30e3e2ff3d5d5b37ecf9ab07"
+},
+{
+"path": "Frogger's Adventures 2 - The Lost Wand (USA, Europe) (Code Breaker).cht",
+"sha": "5343b1b9669a3c29a70426a83b56fde87cca4ba1"
+},
+{
+"path": "Frogger's Journey - The Forgotten Relic (USA) (Code Breaker).cht",
+"sha": "0883816e5aafc269a675a030fe36dd884f5ef027"
+},
+{
+"path": "GT Advance - Championship Racing (USA, Europe) (Code Breaker).cht",
+"sha": "cba849adb290942dc31a30278e231a87d85540c6"
+},
+{
+"path": "GT Advance 2 - Rally Racing (USA, Europe) (Code Breaker).cht",
+"sha": "202e043b7d1e6bd24f08703957d371e1735fcc19"
+},
+{
+"path": "GT Advance 3 - Pro Concept Racing (USA, Europe) (Code Breaker).cht",
+"sha": "0e3c36f010a93c308e7e7fd94c04c1aa791b9186"
+},
+{
+"path": "Gadget Racers (USA, Europe) (Code Breaker).cht",
+"sha": "1d369020b286d1d1308539ee9c894ba777ceff40"
+},
+{
+"path": "Galidor - Defenders of the Outer Dimension (USA) (Code Breaker).cht",
+"sha": "544f16a79c03526c04f8a799b60b4985040306b4"
+},
+{
+"path": "Game _ Watch Gallery 4 (USA) (Code Breaker).cht",
+"sha": "c1f858e627d16ff7c155943b3f24cf18375424b0"
+},
+{
+"path": "Garfield and His Nine Lives (USA, Europe) (Code Breaker).cht",
+"sha": "da9a61a727abf4cf3cec89679eb4b704203e057d"
+},
+{
+"path": "Gauntlet - Dark Legacy (USA) (Code Breaker).cht",
+"sha": "35578e8f2a2c3019460649ec1c9c2b9ce5aa7278"
+},
+{
+"path": "Gegege no Kitarou - Kikiippatsu! Youkai Rettou (Japan) (Code Breaker).cht",
+"sha": "63de40044920017a1ce4f348ed52cbac09f40c4e"
+},
+{
+"path": "Gekido Advance - Kintaro's Revenge (USA, Europe) (Code Breaker).cht",
+"sha": "239d2d8d989a93c00d4b68c69ca33b31cb5cf60c"
+},
+{
+"path": "Gem Smashers (USA) (Code Breaker).cht",
+"sha": "756b3df5f849807e336f8def8ad5055fe288024a"
+},
+{
+"path": "Golden Sun (USA, Europe).cht",
+"sha": "f1a296ed77835646c332c304f78b35fbec0bbda8"
+},
+{
+"path": "Golden Sun - The Lost Age (USA, Europe).cht",
+"sha": "999dc2fb48387916ea96664ab8dc247a32699e55"
+},
+{
+"path": "Gradius Galaxies (USA) (Code Breaker).cht",
+"sha": "aa6d6fcee30f3d3ce79eb71fa619f5e394169d7f"
+},
+{
+"path": "Grand Theft Auto Advance (USA, Europe) (Code Breaker).cht",
+"sha": "accd265ddfbb7fcf079b2a7d5417106199707680"
+},
+{
+"path": "Guilty Gear X - Advance Edition (World) (Code Breaker).cht",
+"sha": "f7924096187e356299fc16959f9a80b87f5bb9c6"
+},
+{
+"path": "Hamtaro - Ham-Ham Heartbreak (USA, Europe) (Code Breaker).cht",
+"sha": "79c07e1f11ed185c810687c44a0f76d4060a9448"
+},
+{
+"path": "Harry Potter - Quidditch World Cup (World) (Code Breaker).cht",
+"sha": "d1a283fa057cb00be6455830b5d6f6a4296f2e51"
+},
+{
+"path": "Harry Potter and the Chamber of Secrets (USA, Europe) (Code Breaker).cht",
+"sha": "100c4a3a272c7a5095cc7472587f1e4eb8117956"
+},
+{
+"path": "Harry Potter and the Prisoner of Azkaban (USA, Europe) (Code Breaker).cht",
+"sha": "3a57db75a1cde08308351be1692fbc0146a82049"
+},
+{
+"path": "Harry Potter and the Sorcerer's Stone (USA, Europe) (Code Breaker).cht",
+"sha": "379836f41ba1533db1023a26dc56e84e576a669c"
+},
+{
+"path": "Harvest Moon - Friends of Mineral Town (USA, Europe) (Code Breaker).cht",
+"sha": "a8a6241237e4f2f58d6955428b70dc2dba6f3a80"
+},
+{
+"path": "Harvest Moon - More Friends of Mineral Town (USA) (Code Breaker).cht",
+"sha": "60d16ef35975d32e3b67ee3f738dbaf042b05a0c"
+},
+{
+"path": "Hey Arnold! - The Movie (USA, Europe) (Code Breaker).cht",
+"sha": "414fb8ae215dc16f6978cf764285b6478e4b32b2"
+},
+{
+"path": "High Heat Major League Baseball 2003 (USA, Japan).cht",
+"sha": "52e9e39353d5c41fb96e007fb0c81fd3a468175d"
+},
+{
+"path": "Hobbit, The (USA, Europe) (Code Breaker).cht",
+"sha": "5091e212d98412832ea42bd166d1ad82567e2501"
+},
+{
+"path": "Hot Potato! (USA, Europe) (Code Breaker).cht",
+"sha": "728e5fb0f00af63e4d63c0a908ee73e15e4f04d8"
+},
+{
+"path": "Hot Wheels - Burnin' Rubber (USA, Europe) (Code Breaker).cht",
+"sha": "664402811957383f09db4dcb19ab5e317651f601"
+},
+{
+"path": "Ice Age (World) (Code Breaker).cht",
+"sha": "fe4d575f3f9379299c7d546693dd7178b75f6434"
+},
+{
+"path": "Incredible Hulk, The (USA, Europe) (Code Breaker).cht",
+"sha": "3e5db49baa2b4244a07e09c57807ecc8a2f5582a"
+},
+{
+"path": "Incredibles, The (USA, Europe) (Code Breaker).cht",
+"sha": "9bd50997b90808c8588ddb27d46fe02d3f62d7b1"
+},
+{
+"path": "Inspector Gadget - Advance Mission (USA, Europe) (Code Breaker).cht",
+"sha": "c02bb6f80ba18c445cc37f6d02c60d8abb6e67c1"
+},
+{
+"path": "Invader (Europe) (Code Breaker).cht",
+"sha": "8f699808dd68f94243dfa6e1e71d66d46f0e20ae"
+},
+{
+"path": "Iridion 3D (USA, Europe) (Code Breaker) (diff).cht",
+"sha": "3ab92712cb7ff1e722f858508d10de5c152b9e02"
+},
+{
+"path": "Iridion 3D (USA, Europe) (Code Breaker).cht",
+"sha": "17582996b57423ba456450c7ed6362130eed9785"
+},
+{
+"path": "Iridion II (USA) (Code Breaker).cht",
+"sha": "f46e13dc6ff4e5443379658824e080aa540b438f"
+},
+{
+"path": "Jackie Chan Adventures - Legend of the Darkhand (USA, Europe) (Code Breaker).cht",
+"sha": "aa1dcfbc50c5542728709405163ec3d9cf15d696"
+},
+{
+"path": "Jazz Jackrabbit (USA, Europe) (Code Breaker).cht",
+"sha": "c80b7697dd83413ef010848e8180ecdab3956dad"
+},
+{
+"path": "Jet Grind Radio (USA) (Code Breaker).cht",
+"sha": "d4875a979157a7f95354da761b55b051293245a9"
+},
+{
+"path": "Jimmy Neutron Boy Genius (USA, Europe) (Code Breaker).cht",
+"sha": "98130b8d01c04a920b443aa6900a68ceeef5a8a0"
+},
+{
+"path": "Jonny Moseley Mad Trix (USA) (Code Breaker).cht",
+"sha": "0dc733643a3c57620293fb267e9f92a8e8be8656"
+},
+{
+"path": "Jurassic Park III - Island Attack (USA) (Code Breaker).cht",
+"sha": "b3b26223ec3419ab7e09fcb168cd8ad90ea52a47"
+},
+{
+"path": "Jurassic Park III - Park Builder (USA, Europe) (Code Breaker).cht",
+"sha": "3c12e371f5f2658c1dad01d49a3db173b01ff31c"
+},
+{
+"path": "Jurassic Park III - The DNA Factor (USA, Europe) (Code Breaker).cht",
+"sha": "d33eb656a314a6d61499b4c5ca9c596107d2d5a9"
+},
+{
+"path": "Justice League - Injustice for All (USA, Europe) (Code Breaker).cht",
+"sha": "f578dbdd866abb5b09d4b274f4074d7d68ede3b6"
+},
+{
+"path": "Kao the Kangaroo (USA, Europe) (Code Breaker).cht",
+"sha": "67a46536861f5c4c20fcbe9ce41b63ef01b8acbc"
+},
+{
+"path": "Karnaaj Rally (USA, Europe) (Code Breaker).cht",
+"sha": "162ad34e74cc2df2f835e89bf3bcc21e3e70eb3e"
+},
+{
+"path": "Kaze no Klonoa G2 - Dream Champ Tournament (Japan) (Code Breaker).cht",
+"sha": "f1460313ec8635f276e48d690a3f4685b2b17634"
+},
+{
+"path": "Kill Switch (USA, Europe) (Code Breaker).cht",
+"sha": "4047d54070e3af063953de23316fbd1ba48e4f55"
+},
+{
+"path": "Kim Possible - Revenge of Monkey Fist (USA) (Code Breaker).cht",
+"sha": "1e4883defb784f07b9187b6d13de7808a06d856f"
+},
+{
+"path": "Kim Possible 2 - Drakken's Demise (USA, Europe) (Code Breaker).cht",
+"sha": "e099d51e5791ed9eb793dea9c2841e3ab261dcb9"
+},
+{
+"path": "King of Fighters EX, The - NeoBlood (World) (Code Breaker).cht",
+"sha": "fa4b72815540780be90f11806862947685dd6bc3"
+},
+{
+"path": "King of Fighters EX2, The - Howling Blood (World) (Code Breaker) (diff).cht",
+"sha": "9ff90ea7d5708b9bdbfcfb3efaa80e83e91bdcaa"
+},
+{
+"path": "King of Fighters EX2, The - Howling Blood (World) (Code Breaker).cht",
+"sha": "a682e9568a77ccdecd3932fc2b6b90c9c0d0e174"
+},
+{
+"path": "Kingdom Hearts - Chain of Memories (World) (Code Breaker).cht",
+"sha": "762f96d5ddfc05c0a6df07a7a750e62151231cfb"
+},
+{
+"path": "Kirby - Nightmare in Dream Land (USA, Europe) (Code Breaker).cht",
+"sha": "05c3357975da23ee2fcec528cd72736ac16e5203"
+},
+{
+"path": "Kirby _ the Amazing Mirror (USA, Europe) (Code Breaker).cht",
+"sha": "f74cfc6760f47bd9ddc84f62dd52a06d65032db8"
+},
+{
+"path": "Klonoa - Empire of Dreams (USA, Europe) (Code Breaker).cht",
+"sha": "e06723c420316f8cf95762349149e79df6496a63"
+},
+{
+"path": "Klonoa 2 - Dream Champ Tournament (USA) (Code Breaker).cht",
+"sha": "1bcd9331ec241fad0c657dc70ebbfd4cfa521b70"
+},
+{
+"path": "Klonoa Heroes - Densetsu no Star Medal (Japan) (Code Breaker).cht",
+"sha": "0dd2b65d70fee22da857fb1b7362402551ba1804"
+},
+{
+"path": "Knights' Kingdom (USA, Europe) (Code Breaker).cht",
+"sha": "94ae67e9af6132e2b692aa4062af196bdcd653d2"
+},
+{
+"path": "Konami Collector's Series - Arcade Advanced (USA) (Code Breaker).cht",
+"sha": "9cf961047824009421962c492e0759ae1cc93ef4"
+},
+{
+"path": "Konami Krazy Racers (USA, Europe) (Code Breaker).cht",
+"sha": "22efe610b0ce2bf189737047c3b3f4b3785c1547"
+},
+{
+"path": "Kuru Kuru Kururin (Europe) (Code Breaker).cht",
+"sha": "5e7176a53451eec77d30e1c7de48505c663d6c3b"
+},
+{
+"path": "LEGO Bionicle (USA, Europe) (Code Breaker).cht",
+"sha": "0498c73c0fcf8e1bdcc5de38c8278a257c3e338e"
+},
+{
+"path": "LEGO Island - Xtreme Stunts (USA, Europe) (Code Breaker).cht",
+"sha": "4c4cad321520b6951f89e3bdd3dfbee3ce952ded"
+},
+{
+"path": "LEGO Island 2 - The Brickster's Revenge (USA, Europe) (Code Breaker).cht",
+"sha": "b0550e7ccf702c4df1ed41299cd588417c9d1fb0"
+},
+{
+"path": "LEGO Star Wars - The Video Game (World) (Code Breaker).cht",
+"sha": "f295c39d6b5ab0c1541362722d7cd61598cc410e"
+},
+{
+"path": "LEGO Star Wars II - The Original Trilogy (USA, Europe) (Code Breaker).cht",
+"sha": "8ae2f7b7a4f450c9eb2bcd9aa0b1aca9651d1702"
+},
+{
+"path": "Lady Sia (USA, Europe) (Code Breaker).cht",
+"sha": "4cd74fb284ea2b4233088fa06c249418f4a2b393"
+},
+{
+"path": "Land Before Time, The - Into the Mysterious Beyond (USA, Europe) (Code Breaker).cht",
+"sha": "c8e23ab448f9dc44f5566e85248e790a6aea99dd"
+},
+{
+"path": "Legend of Spyro, The - A New Beginning (USA, Europe) (Code Breaker).cht",
+"sha": "a3e6ff1365a60eb145790c2699c249fcf5c72abd"
+},
+{
+"path": "Legend of Zelda, The - A Link to the Past _ Four Swords (USA, Europe) (Code Breaker).cht",
+"sha": "5d1b4bfe171ab0b4dd2d6842cb03bbf9032daff7"
+},
+{
+"path": "Legend of Zelda, The - The Minish Cap (USA) (Demo) (Code Breaker).cht",
+"sha": "bab6257906175eaef2b4a900956dc5b99bbbd17b"
+},
+{
+"path": "Legend of Zelda, The - The Minish Cap (USA, Europe) (Code Breaker).cht",
+"sha": "2fd18818cad3592eb7fb82ca9d92ae1c02a9e762"
+},
+{
+"path": "Legends of Wrestling II (USA, Europe) (Code Breaker).cht",
+"sha": "d622b480e8cbf9c2a4a380de445cba735dff1fdd"
+},
+{
+"path": "Lilo _ Stitch (World) (Code Breaker).cht",
+"sha": "a1798c190545829548731bb86d9b598c5a6c40fd"
+},
+{
+"path": "Lilo _ Stitch 2 - Haemsterviel Havoc (USA) (Code Breaker).cht",
+"sha": "fa6ff2c2ed30e143d276f0e2a6b4fba84996b526"
+},
+{
+"path": "Lion King 1 1-2, The (USA) (Code Breaker).cht",
+"sha": "f35c8f63202590a49ea2f539ca35b345a6229e39"
+},
+{
+"path": "Little League Baseball 2002 (USA) (Code Breaker).cht",
+"sha": "bd331652afed7694b5a2b3a2f9d84f700ee928e6"
+},
+{
+"path": "Lode Runner (Japan) (Code Breaker).cht",
+"sha": "56edf8e13a8ecbac631158204eabad24ff741031"
+},
+{
+"path": "Lord of the Rings, The - The Return of the King (USA, Europe) (Code Breaker).cht",
+"sha": "a37683aca45be7d0a9d9b966fd20fbd04b0ae157"
+},
+{
+"path": "Lord of the Rings, The - The Third Age (USA, Europe) (Code Breaker).cht",
+"sha": "adcf358d56df2496876fedf556d28ed5f30f256e"
+},
+{
+"path": "Lord of the Rings, The - The Two Towers (USA, Europe) (Code Breaker).cht",
+"sha": "7d4e62b1369b30f409bde898ce412ff84d0bbbc7"
+},
+{
+"path": "Lunar Legend (USA).cht",
+"sha": "be63b6386e791b445ade59db834fe0d8b124b3f8"
+},
+{
+"path": "MLB SlugFest 20-04 (USA) (Code Breaker).cht",
+"sha": "97f3460666647049c6f8794b0a3ac13ed2825d2c"
+},
+{
+"path": "MX 2002 featuring Ricky Carmichael (USA, Europe) (Code Breaker).cht",
+"sha": "d686bddcad0a4eac8e4dce1d2c37f206b4649359"
+},
+{
+"path": "Madden NFL 07 (USA) (Code Breaker).cht",
+"sha": "d18585989f3a0c286b38c41dac9dbf06e3cba2b8"
+},
+{
+"path": "Madden NFL 2002 (USA) (Code Breaker).cht",
+"sha": "0deef2fe1be82d78da0ceed53128c98b9e22fefe"
+},
+{
+"path": "Madden NFL 2003 (USA) (Code Breaker).cht",
+"sha": "7a86bab70edb3ab6cd97c0b5f2c46dbe7f23c5cd"
+},
+{
+"path": "Magical Quest 2 Starring Mickey _ Minnie (USA, Europe) (Code Breaker).cht",
+"sha": "9436f2431063d493610a9ed7ddf18d2f3796eff6"
+},
+{
+"path": "Magical Quest Starring Mickey _ Minnie (USA, Europe) (Code Breaker).cht",
+"sha": "381724f267cf0ff01b603b5575fe61108271559a"
+},
+{
+"path": "Mario Golf - Advance Tour (Europe) (Code Breaker).cht",
+"sha": "f6e02b9c5ab1e45a9a7a1cad6a5e0e7f1349ec63"
+},
+{
+"path": "Mario Kart - Super Circuit (USA, Europe) (Code Breaker).cht",
+"sha": "011c3314c9d71c7ae075c661222ef89b553a19d4"
+},
+{
+"path": "Mario Pinball Land (USA, Australia) (Code Breaker).cht",
+"sha": "05381b314e74104fdc94dc7cd1a8456df702c424"
+},
+{
+"path": "Mario Tennis Advance (Japan) (Code Breaker).cht",
+"sha": "26e9957a008c35b36cc0008454a13e3df5625b16"
+},
+{
+"path": "Mario _ Luigi - Superstar Saga (USA, Europe) (Code Breaker).cht",
+"sha": "ff9061acafa1e21e4cbf574b71d244a11b1725b9"
+},
+{
+"path": "Mario _ Luigi - Superstar Saga (USA, Europe) (Gameshark).cht",
+"sha": "8d5a594a77e18f5d8ed8fcffffd804f4327a7ad1"
+},
+{
+"path": "Mario vs. Donkey Kong (World) (Code Breaker).cht",
+"sha": "107aabefef7f23c6f196590c4c54022a6fa43c64"
+},
+{
+"path": "Mary-Kate and Ashley - Girls Night Out (USA, Europe) (Code Breaker).cht",
+"sha": "77b1b79daafc868cebb7b76f3b57b89eb91e1e89"
+},
+{
+"path": "Mary-Kate and Ashley Sweet 16 - Licensed to Drive (USA, Europe) (Code Breaker).cht",
+"sha": "962f2ed7be71523c6f274ce160c7d03443fb86b3"
+},
+{
+"path": "Masters of the Universe He-Man - Power of Grayskull (USA) (Code Breaker).cht",
+"sha": "f4e1dc8396b864fba95a9ad82682abf90acdcae0"
+},
+{
+"path": "Mat Hoffman's Pro BMX (USA, Europe) (Code Breaker).cht",
+"sha": "1abcb95b1cc51dcb3d9d349aa3c8536613f3b184"
+},
+{
+"path": "Max Payne (USA) (Code Breaker).cht",
+"sha": "be00a327743a5f1761f8a258b40b0516f5ea9bb5"
+},
+{
+"path": "Mazes of Fate (USA) (Code Breaker).cht",
+"sha": "145fd78ff2546d9a4ac2498a89b0ca9d0ef4c80f"
+},
+{
+"path": "Mech Platoon (USA, Europe) (Code Breaker).cht",
+"sha": "05694ce5d1c8b1d6c76cbb08e29d059f8601f984"
+},
+{
+"path": "Medabots - Metabee (USA, Europe) (Code Breaker).cht",
+"sha": "b415667658c9d48da9ab7f3719a8ff5c428bc447"
+},
+{
+"path": "Medabots - Rokusho (USA, Europe) (Code Breaker).cht",
+"sha": "7a764c580c818149bc352b7dac73e1e8b0e7baa5"
+},
+{
+"path": "Medabots AX - Metabee Ver. (USA, Europe) (Code Breaker).cht",
+"sha": "351415f31c045122f1e7abd68153f99c8bfd5525"
+},
+{
+"path": "Medabots AX - Rokusho Ver. (USA, Europe) (Code Breaker).cht",
+"sha": "2bb44d03e680847eef8e7296c4c953f90ae1eeab"
+},
+{
+"path": "Medal of Honor - Infiltrator (USA, Europe) (Code Breaker).cht",
+"sha": "a6a7215af83f4042d58c96697c55bd890f7b4b1d"
+},
+{
+"path": "Medal of Honor - Underground (USA, Europe) (Code Breaker).cht",
+"sha": "7c57607734b89d7df7cb1d600425343c328cae3f"
+},
+{
+"path": "Medarot G - Kuwagata (Japan) (Code Breaker).cht",
+"sha": "72f8158907742fd2b28002911d0a66f93b16e49f"
+},
+{
+"path": "Mega Man Battle Network (Code Breaker).cht",
+"sha": "c5ac8d124380432764318cef49daaf39a5a0e3c0"
+},
+{
+"path": "Mega Man Battle Network 2 (USA, Europe) (Code Breaker).cht",
+"sha": "bff0cec71682465d25cc90b978636f53f20252b9"
+},
+{
+"path": "Mega Man Battle Network 3 - Blue (Europe) (Code Breaker).cht",
+"sha": "111bcdbee00ccfd3cbcb528cf836cfd4817f079f"
+},
+{
+"path": "Mega Man Battle Network 3 - White (Europe) (Code Breaker).cht",
+"sha": "2caaf8133d631da6d9b7213208dac75f43f019bb"
+},
+{
+"path": "Mega Man Battle Network 4 - Blue Moon (USA).cht",
+"sha": "4f54bf748d8d018dd64843faadcf017bb2a9799b"
+},
+{
+"path": "Mega Man Battle Network 4 - Red Sun (USA).cht",
+"sha": "9fab2dff6fc145f0b8d45abc7131e63af5e9ff42"
+},
+{
+"path": "Mega Man Battle Network 5 - Team Colonel (USA).cht",
+"sha": "b6aeb54921833ebc47561df767366bd6856b8b83"
+},
+{
+"path": "Mega Man Battle Network 5 - Team Protoman (USA).cht",
+"sha": "b9d88d6b723eeb8316e78af82df70ba444eedb4c"
+},
+{
+"path": "Mega Man Battle Network 6 - Cybeast Falzar (USA).cht",
+"sha": "c90e6e625037f5437ffdf6e1a9766fdc1d77bfbe"
+},
+{
+"path": "Mega Man Battle Network 6 - Cybeast Gregar (USA).cht",
+"sha": "f89704904cbd91a93c89da4667dff641d1c195fd"
+},
+{
+"path": "Mega Man Zero (USA, Europe) (Code Breaker).cht",
+"sha": "ebff554030da5106ba69541d9f826532816fd170"
+},
+{
+"path": "Mega Man Zero 2 (USA, Europe) (Code Breaker).cht",
+"sha": "d88879de57bbc22757bb17e55fed163252fb6ad0"
+},
+{
+"path": "Mega Man Zero 3 (USA, Europe) (Code Breaker).cht",
+"sha": "04d226661f10ec41b89a3372c51e36b0998fbbb9"
+},
+{
+"path": "Mega Man Zero 4 (USA, Europe) (Code Breaker).cht",
+"sha": "c59af2407160587fde40d4d9b3de0db8765ea0b6"
+},
+{
+"path": "Men in Black - The Series (UAS, Europe) (Code Breaker).cht",
+"sha": "5f490ceecc21fa392326e26359703c64f5e48071"
+},
+{
+"path": "Metal Slug Advance (World) (Code Breaker).cht",
+"sha": "c5d9ee91c2a7b3a00f9a4c6b78a13396b780644c"
+},
+{
+"path": "Metalgun Slinger (Japan) (Code Breaker).cht",
+"sha": "783ee0c454a6904ec2b6f635f580ba10226a53b8"
+},
+{
+"path": "Metroid - Zero Mission (World) (Code Breaker).cht",
+"sha": "ed51a1d40347d256338a88c7e5343a879d43bdba"
+},
+{
+"path": "Metroid Fusion (World) (Code Breaker).cht",
+"sha": "1bcdcc6ca22c4de21f4bac15093d6ab929aa1568"
+},
+{
+"path": "Midnight Club - Street Racing (USA, Europe) (Code Breaker).cht",
+"sha": "e90483e5885ee29af3d1adcebb1d3086eb4ef704"
+},
+{
+"path": "Mobile Suit Gundam Seed - Battle Assault (USA) (Code Breaker).cht",
+"sha": "e8e85d1a83e244e43b3c8a9a859bc883cb2a88f4"
+},
+{
+"path": "Monster Force (USA, Europe) (Code Breaker).cht",
+"sha": "53fd91fbbd2b4c32bc13c9f32358009730a9293f"
+},
+{
+"path": "Monster House (USA, Europe) (Code Breaker).cht",
+"sha": "de9acd7391b30c2515003aa23a173090ac387871"
+},
+{
+"path": "Monster Jam - Maximum Destruction (USA, Europe) (Code Breaker).cht",
+"sha": "45a9147eaa1049975bceb98097d60de0df68e343"
+},
+{
+"path": "Monster Rancher Advance (USA) (Code Breaker).cht",
+"sha": "3d0e2f9186df03ee8bca678cbde65b798c669e00"
+},
+{
+"path": "Monster Truck Madness (USA, Europe) (Code Breaker).cht",
+"sha": "6b7963b360f024aaed95e4587bafa208fd408bd2"
+},
+{
+"path": "Monster! Bass Fishing (USA, Europe) (Code Breaker).cht",
+"sha": "c4d82b0277ef35a657cf7aa00a4a3f3e1b79e802"
+},
+{
+"path": "Monsters, Inc. (World) (Code Breaker).cht",
+"sha": "32637ccd9f697d6f83589f405ee67f6ceabdaaf7"
+},
+{
+"path": "Mortal Kombat - Tournament Edition (USA) (Code Breaker).cht",
+"sha": "db0840e527fd509a96d5c99bd2246022e4b4fc63"
+},
+{
+"path": "Mortal Kombat Advance (USA, Europe) (Code Breaker).cht",
+"sha": "de0ac5db450492969fde997db7c8eca22c87d986"
+},
+{
+"path": "Mother 3 (Japan).cht",
+"sha": "1668dc14017960b41d03298b92f186ce1aefd535"
+},
+{
+"path": "Moto GP (World) (Code Breaker).cht",
+"sha": "03f818ae429e85db7986516aeb4605a7fe3b687e"
+},
+{
+"path": "Motocross Maniacs Advance (USA, Japan) (Code Breaker).cht",
+"sha": "ce843facebf23318d06302a94e0a007b0532ee89"
+},
+{
+"path": "Muppet Pinball Mayhem (USA, Europe) (Code Breaker).cht",
+"sha": "9a822579bf5f0db94fa68ab9b0c55137fc89f9f0"
+},
+{
+"path": "Muppets, The - On with the Show! (USA, Europe) (Code Breaker).cht",
+"sha": "b9a0075c236b74712c61a40990df8aff49c301e3"
+},
+{
+"path": "NASCAR Heat 2002 (USA) (Code Breaker).cht",
+"sha": "ec748367f81a9e4b3688c5faf1b118876434c884"
+},
+{
+"path": "NBA Jam 2002 (USA, Europe) (Code Breaker).cht",
+"sha": "d0b20942c525c3218d267710d3e7f892fc7e2f4f"
+},
+{
+"path": "NES Classics - Castlevania (Europe) (Code Breaker).cht",
+"sha": "468643292b607d8e248056cfb10597181c0145b1"
+},
+{
+"path": "NFL Blitz 20-02 (USA) (Code Breaker).cht",
+"sha": "f5466fbf4fa8ea67c8976f6c5b9913496699efcb"
+},
+{
+"path": "NFL Blitz 20-03 (USA) (Code Breaker).cht",
+"sha": "c620dbc55926c0753b4ad9767d0551efdbad24fb"
+},
+{
+"path": "NHL 2002 (USA) (Code Breaker).cht",
+"sha": "9532634e5b465f67f5368e9f447f79d5b4ca88de"
+},
+{
+"path": "NHL Hitz 20-03 (USA) (Code Breaker).cht",
+"sha": "647c468b9fffa521acb7496712feb52132384e92"
+},
+{
+"path": "Naruto - Ninjutsu Zenkai! Saikyou Ninja Daikesshuu (Japan) (Code Breaker).cht",
+"sha": "d1d13543a6c7fa8d8de6e457d04811949ff82e7f"
+},
+{
+"path": "Need for Speed - Underground (USA, Europe) (Code Breaker).cht",
+"sha": "d63822cfe80d105d54412bd3710c0f886a98a34d"
+},
+{
+"path": "Need for Speed - Underground 2 (USA, Europe) (Code Breaker).cht",
+"sha": "23e3f0940f0e0722491199f1064939b8a6b37d6f"
+},
+{
+"path": "Nicktoons Racing (USA, Europe) (Code Breaker).cht",
+"sha": "cba03d406a742ba6cba2a40d3eec98687558796c"
+},
+{
+"path": "Ninja Five-0 (USA) (Code Breaker).cht",
+"sha": "3e7c5c188d56aa89df000fa75a5a88812eb713c7"
+},
+{
+"path": "No Rules - Get Phat (USA, Europe) (Code Breaker).cht",
+"sha": "66a65453021b44ec19253a1c6868d481138f562f"
+},
+{
+"path": "Oddworld - Munch's Oddysee (USA, Europe) (Code Breaker).cht",
+"sha": "5bd062805989cbbb01bfba2aab15694c39d65410"
+},
+{
+"path": "Onimusha Tactics (World) (Code Breaker).cht",
+"sha": "5a3b124b2ed11069a2eab47cff5be9e5ab22e7ca"
+},
+{
+"path": "Operation Armored Liberty (USA) (Code Breaker).cht",
+"sha": "a5e4b474b4b184aacfde8c9286fa56c1ee4bc2a1"
+},
+{
+"path": "Pac-Man World (USA) (Codebreaker).cht",
+"sha": "45339e03c91e5bf87fc06abf73fa8cc250e52049"
+},
+{
+"path": "Peter Pan - Return to Neverland (USA, Europe) (Code Breaker).cht",
+"sha": "5a88822b978ca136eb4c8c53058c57dfb02be660"
+},
+{
+"path": "Peter Pan - The Motion Picture Event (USA, Europe) (Code Breaker).cht",
+"sha": "4b1296bd2eb31f5e51c9d3d4de07503403e970cb"
+},
+{
+"path": "Phalanx (World) (Code Breaker).cht",
+"sha": "a74ab89c855d62fca68177bb9e3be312645b7e7a"
+},
+{
+"path": "Phantasy Star Collection (USA, Europe) (Code Breaker).cht",
+"sha": "8b9cb709a7a5c5588fff46e1a1531c22f4c35b13"
+},
+{
+"path": "Piglet's Big Game (USA, Europe) (Code Breaker).cht",
+"sha": "1d298815fe2d275606151daafbf57857394fe6fa"
+},
+{
+"path": "Pinball Tycoon (USA, Europe) (Code Breaker).cht",
+"sha": "bc2d39c263cb676f6f43675788dad0ab169398e4"
+},
+{
+"path": "Pink Panther - Pinkadelic Pursuit (USA, Europe) (Code Breaker).cht",
+"sha": "41060c6e74eae470ec68d29a5ddda6d8c6ca1433"
+},
+{
+"path": "Pinobee - Wings of Adventure (USA, Europe) (Code Breaker).cht",
+"sha": "1ab64b19e9d0991b2f850119f8abc5bc25fcde92"
+},
+{
+"path": "Pinobee _ Phoebee (Japan) (Code Breaker).cht",
+"sha": "b1599e23ce72934b5056e84e5dd2936e13af0665"
+},
+{
+"path": "Pirates of the Caribbean - Dead Man's Chest (USA, Europe) (Code Breaker).cht",
+"sha": "12cb784e103d2f709bc1a2938d31bb99f1a701cb"
+},
+{
+"path": "Pirates of the Caribbean - The Curse of the Black Pearl (USA, Europe) (Code Breaker).cht",
+"sha": "becd7d1e623243fb3090ee13e11af201a90b4757"
+},
+{
+"path": "Pitfall - The Lost Expedition (USA, Europe) (Code Breaker).cht",
+"sha": "2b942521131ebb5357401d6089602dcf1c5a70bf"
+},
+{
+"path": "Pitfall - The Mayan Adventure (USA, Europe) (Code Breaker).cht",
+"sha": "cae97388ee10287787e54500a316b37cfc9b3910"
+},
+{
+"path": "Planet of the Apes (USA, Europe) (Code Breaker).cht",
+"sha": "c2ac97338290367b98fd8e8937e7aaf5e9483a9c"
+},
+{
+"path": "Pocky _ Rocky with Becky (USA) (Code Breaker).cht",
+"sha": "adac5c8695636258689de24c3275f6e62b7c910a"
+},
+{
+"path": "Pocky _ Rocky with Becky (USA).cht",
+"sha": "5e96e360e52755e0f500b992de86987f8a81c76d"
+},
+{
+"path": "Pokemon (Unknown Version) (Unknown) (Code Breaker).cht",
+"sha": "fff93bf310f595a20d7465a75a82d50cf68ce72f"
+},
+{
+"path": "Pokemon - Emerald Version (USA, Europe) (Code Breaker).cht",
+"sha": "354ae4aa839952c752ae9756ce8874a63b825231"
+},
+{
+"path": "Pokemon - Feuerrote Edition (G).cht",
+"sha": "9ec78f938015019fad50d7f356cbfe68f8205ddb"
+},
+{
+"path": "Pokemon - FireRed Version (USA, Europe) (Rev 1).cht",
+"sha": "f0432b436fcd742f21bc4887f8a6725c8b5bd159"
+},
+{
+"path": "Pokemon - Leaf Green Version (V1.1)(USA)(Code Breaker).cht",
+"sha": "7e65b1c1bee8d0003f043b562754657bf7599aa6"
+},
+{
+"path": "Pokemon - Rubin-Edition (G) (V1.1) [!].cht",
+"sha": "5a6d0af6b0168d000085cdcd27a547a61a537337"
+},
+{
+"path": "Pokemon - Ruby Version (Code Breaker)(USA).cht",
+"sha": "549e75612c31ef6a665c0eb1af2bf68a42c9ffd5"
+},
+{
+"path": "Pokemon - Saphir-Edition (G) (V1.1) [!].cht",
+"sha": "d4b1f0252f7e898a6c1d35dae2ada6ec00f57b79"
+},
+{
+"path": "Pokemon - Sapphire Version (USA)(Code Breaker).cht",
+"sha": "429134fbc77209a4583c7c8927bc329584fff95c"
+},
+{
+"path": "Pokemon - Smaragd-Edition (G).cht",
+"sha": "8af20450bd027de66a886002bd6547a48eefb1a8"
+},
+{
+"path": "Pokemon Mystery Dungeon - Red Rescue Team (USA, Europe) (Code Breaker).cht",
+"sha": "6cc8bb7b582355e1f9007223db75c95c62e6510c"
+},
+{
+"path": "Pokemon Pinball - Ruby _ Sapphire (World) (Code Breaker).cht",
+"sha": "a3c0c5502a56dcdcb6bd549f41214751ee2b00be"
+},
+{
+"path": "Power Rangers - Dino Thunder (USA, Europe) (Code Breaker).cht",
+"sha": "050b5441ad4760db576ea21fc89d3d97cccf3724"
+},
+{
+"path": "Power Rangers - Ninja Storm (USA, Europe) (Code Breaker).cht",
+"sha": "4887841f7207319fbd5593a6d4063fc6896e0fa7"
+},
+{
+"path": "Power Rangers - Time Force (USA, Europe) (Code Breaker).cht",
+"sha": "e58b24309011d622c17a1161f09f8ef1cb6aea0c"
+},
+{
+"path": "Power Rangers - Wild Force (USA, Europe) (Code Breaker).cht",
+"sha": "cce4bea9c76749e0cf9e137653b7c982630828fa"
+},
+{
+"path": "Powerpuff Girls, The - Him and Seek (USA, Europe) (Code Breaker).cht",
+"sha": "a602340b1373dc18716679c29eb37d9475b77810"
+},
+{
+"path": "Powerpuff Girls, The - Mojo Jojo A-Go-Go (USA, Europe) (Code Breaker).cht",
+"sha": "406eaafe7934d420c4af69fd1a9ff5fb9b8c87fa"
+},
+{
+"path": "Prehistorik Man (USA, Europe) (Code Breaker).cht",
+"sha": "0c29e11078c4f2be959e21d3a7a36238fc8b4dfe"
+},
+{
+"path": "Prince of Persia - The Sands of Time (USA, Europe) (Code Breaker).cht",
+"sha": "766b889a2f043780ba1969b71f699caaf713a363"
+},
+{
+"path": "Punch King - Arcade Boxing (USA, Europe) (Code Breaker).cht",
+"sha": "0a70d9d34650f0ba05fe72c4ca8ff1f829c1a5b6"
+},
+{
+"path": "Puyo Pop (USA, Europe) (Code Breaker).cht",
+"sha": "1dc1a129b387dcc58c975f8782888725f17948c1"
+},
+{
+"path": "R-Type III - The Third Lightning (USA, Europe) (Code Breaker).cht",
+"sha": "48c260489065905de244111118bbb239a39fee2e"
+},
+{
+"path": "Rampage - Puzzle Attack (USA, Europe) (Code Breaker).cht",
+"sha": "839fa5766c9bcb20b8870a366ec32c77a45f0789"
+},
+{
+"path": "Rave Master - Special Attack Force! (USA) (Code Breaker).cht",
+"sha": "72b20fc4a25e70cbcbc555f845f76463ae6aef38"
+},
+{
+"path": "Rayman 3 (USA) (Code Breaker).cht",
+"sha": "35d54ae5fad4dee9d1e8e8966f4b2a36d626b910"
+},
+{
+"path": "Rayman Advance (USA, Europe) (Code Breaker).cht",
+"sha": "a35a1893348bf069c0575d39a7a5aff35791b649"
+},
+{
+"path": "Razor Freestyle Scooter (USA) (Code Breaker).cht",
+"sha": "000b411503bf0fc5cb8d07cc5c66941a2cebb4e9"
+},
+{
+"path": "Ready 2 Rumble Boxing - Round 2 (USA, Europe) (Code Breaker).cht",
+"sha": "eeaefcc784570b580bc5c3275ac3df0513109605"
+},
+{
+"path": "Reign of Fire (USA, Europe) (Code Breaker).cht",
+"sha": "ebf1fa0b659c2b18daeccb1107f27ab81391c89b"
+},
+{
+"path": "Rescue Heroes - Billy Blazes! (USA) (Code Breaker).cht",
+"sha": "1348f99caa8cba38a1f48e2cfbd0ead150c81878"
+},
+{
+"path": "Revenge of Shinobi, The (USA, Europe) (Code Breaker).cht",
+"sha": "b2fff707a011135c7109f6e3231db731b4b9cdb3"
+},
+{
+"path": "Riviera - The Promised Land (USA) (Code Breaker).cht",
+"sha": "20ca262d70cca68b8aa93f3f18909c93a81b3260"
+},
+{
+"path": "Road Trip - Shifting Gears (USA) (Code Breaker).cht",
+"sha": "ff3a9510879c77dbfcf8bcc68569f0db5d75b934"
+},
+{
+"path": "Robopon 2 - Cross Version (USA) (Code Breaker).cht",
+"sha": "c22e5f3f54deadbd0408365bea22ffca9e987f65"
+},
+{
+"path": "Robopon 2 - Ring Version (USA) (Code Breaker).cht",
+"sha": "7df3283e7ed04f9e012f1bc2c80edd0693435c3d"
+},
+{
+"path": "Rock n' Roll Racing (USA, Europe) (Code Breaker).cht",
+"sha": "93721131c094452e0b8cabf2e464a596315c01e6"
+},
+{
+"path": "Rocket Power - Beach Bandits (USA, Europe) (Code Breaker).cht",
+"sha": "fe89bc6fcb629590f38e974d4d6e34eb27d9ae29"
+},
+{
+"path": "Rocket Power - Dream Scheme (USA, Europe) (Code Breaker).cht",
+"sha": "ef9a623e25f41103e15da79b679df5975294f145"
+},
+{
+"path": "Rocket Power - Zero Gravity Zone (USA) (Code Breaker).cht",
+"sha": "3c854694610f3935d90309babdaa781d9fc246f5"
+},
+{
+"path": "Rugrats - Castle Capers (USA, Europe) (Code Breaker).cht",
+"sha": "4dadfe76ddc678a83fe19ef766389555dc971174"
+},
+{
+"path": "Rugrats - Go Wild (USA, Europe) (Code Breaker).cht",
+"sha": "69c34509571a23da8c2bf56782c230cc98d8c0ee"
+},
+{
+"path": "Rugrats - I Gotta Go Party (USA, Europe) (Code Breaker).cht",
+"sha": "7c4cc1ae83cea58f57d8a88ea642304f1d29bf54"
+},
+{
+"path": "SD Gundam Force (USA, Japan) (Code Breaker).cht",
+"sha": "9276ae437886769a62d3b7f7897e13dcb21fe226"
+},
+{
+"path": "SSX 3 (USA, Europe) (Code Breaker).cht",
+"sha": "8c87c82dbc32526e0998851b45f229099be14dce"
+},
+{
+"path": "Sabre Wulf (USA, Europe) (Code Breaker).cht",
+"sha": "6613cb039977328cf14cdcca8e6ac3219b32e41f"
+},
+{
+"path": "Sabrina - The Teenage Witch - Potion Commotion (USA, Europe) (Code Breaker).cht",
+"sha": "0f986af95785d81bacf95122512a70fe7b879a67"
+},
+{
+"path": "Salt Lake 2002 (USA, Europe) (Code Breaker).cht",
+"sha": "a56032c7fa3c2ea027f4d20ab555902c7b91c6be"
+},
+{
+"path": "Samurai Jack - The Amulet of Time (USA, Europe) (Code Breaker).cht",
+"sha": "feb71d1898cea9a6dbf7c4356731593c1f23eb2b"
+},
+{
+"path": "Scooby-Doo (USA, Europe) (Code Breaker).cht",
+"sha": "e80b0f7be05433807c9909c16ec58492e5ee9b5c"
+},
+{
+"path": "Scooby-Doo 2 - Monsters Unleashed (USA, Europe) (Code Breaker).cht",
+"sha": "f6db3e768ac64439fb7ecc633db34f982d79bf01"
+},
+{
+"path": "Scooby-Doo and the Cyber Chase (USA, Europe) (Code Breaker).cht",
+"sha": "a9301784a74f0595472f3d91f88d160a7d19d24a"
+},
+{
+"path": "Scooby-Doo! - Mystery Mayhem (USA, Europe) (Code Breaker).cht",
+"sha": "7723f630f2fd008d30d8038ef5033afd8384d1f6"
+},
+{
+"path": "Scorpion King, The - Sword of Osiris (USA, Europe) (Code Breaker).cht",
+"sha": "9730f27c4ce48d9986cf0625d38da477ec8e920b"
+},
+{
+"path": "Secret Agent Barbie - Royal Jewels Mission (USA, Europe) (Code Breaker).cht",
+"sha": "845cbb05a786fedb354d56231dc7962e684549ad"
+},
+{
+"path": "Sega Rally Championship (World) (Code Breaker).cht",
+"sha": "8a9e38d206ffcab7f872b0f930a85d1fa12f0a56"
+},
+{
+"path": "Shaman King - Legacy of the Spirits - Soaring Hawk (USA) (Code Breaker).cht",
+"sha": "f7bbd1b12c83f6891293d5d25ade9a3d224ae2df"
+},
+{
+"path": "Shaman King - Legacy of the Spirits - Sprinting Wolf (USA) (Code Breaker).cht",
+"sha": "3b3ca820c2701b21dd9160b8eda993b25069cf7e"
+},
+{
+"path": "Shaman King - Master of Spirits (USA, Europe) (Code Breaker).cht",
+"sha": "6895ddfe8e9b3758078b40b4fb018a811bdfb645"
+},
+{
+"path": "Shaman King - Master of Spirits 2 (USA, Europe) (Code Breaker).cht",
+"sha": "501143e049b4b86733e93853804c3835198bb900"
+},
+{
+"path": "Shaun Palmer's Pro Snowboarder (USA, Europe) (Code Breaker).cht",
+"sha": "27b26cfde6a18b873a82639d68588b81a9b1217c"
+},
+{
+"path": "Sheep (Europe) (Code Breaker).cht",
+"sha": "aa2b137a2123f7d3dd7687f4a11c1c12267969c2"
+},
+{
+"path": "Shining Force - Resurrection of the Dark Dragon (USA, Europe) (Code Breaker).cht",
+"sha": "5b7834ee0eb7236583fb90f69e6643a90ac49c98"
+},
+{
+"path": "Shining Soul II (World) (Code Breaker).cht",
+"sha": "bf7048e97c46da488816c580eb0e6fd53aa415b8"
+},
+{
+"path": "Shrek - Reekin' Havoc (USA, Europe) (Code Breaker).cht",
+"sha": "e3f4e6732e5d34e0436513090618e69a67e1203a"
+},
+{
+"path": "Shrek - Swamp Kart Speedway (USA, Europe) (Code Breaker).cht",
+"sha": "98458e189a48bea80bd970c297fc8dd964d2c58c"
+},
+{
+"path": "Shrek 2 - Beg for Mercy (USA, Europe) (Code Breaker).cht",
+"sha": "88350a536e0a1e6f4e54d561a9d1423734087eb7"
+},
+{
+"path": "Sigma Star Saga (USA, Europe) (Code Breaker).cht",
+"sha": "6c4dce3d75c6155b6a8a0c6c8559e2fb50e47171"
+},
+{
+"path": "Silent Scope (World) (Code Breaker).cht",
+"sha": "c5b19419679fe042ad26892e83e06c344a05ac65"
+},
+{
+"path": "SimCity 2000 (USA, Europe) (Code Breaker).cht",
+"sha": "59870010c0fe29102be58bc7d15810bd960f8c22"
+},
+{
+"path": "Simpsons, The - Road Rage (USA, Europe) (Code Breaker).cht",
+"sha": "7579b458e1ca818c237878d47ed9a41ec433280a"
+},
+{
+"path": "Sims 2, The - Pets (USA, Europe) (Code Breaker).cht",
+"sha": "917a0ccef12e05b9d1c492c11dacf0dd5b611214"
+},
+{
+"path": "Sims, The - Bustin' Out (USA, Europe) (Code Breaker).cht",
+"sha": "93a4e5ac2b153da8e59e63ca5def2c2b73e6452f"
+},
+{
+"path": "Smuggler's Run (USA, Europe) (Code Breaker).cht",
+"sha": "c162f87f8a71e50a7de28900a76c0704199b0dde"
+},
+{
+"path": "Snood (USA, Europe) (Code Breaker).cht",
+"sha": "afdea91f22237e464049c1be9c347a79bfbdde67"
+},
+{
+"path": "Sonic Advance (World) (Code Breaker).cht",
+"sha": "1f959f254170976c487f334a5856610de19a0cd8"
+},
+{
+"path": "Sonic Advance 2 (World) (Code Breaker).cht",
+"sha": "204e4d40106c77ec9c1c1b874801f0c71f559411"
+},
+{
+"path": "Sonic Advance 3 (World) (Code Breaker).cht",
+"sha": "7571110312f2f1f9044e611689b8470a91d58e6b"
+},
+{
+"path": "Sonic Battle (World) (Code Breaker).cht",
+"sha": "39e690ba0bc8965520c8937b3699b8955139b989"
+},
+{
+"path": "Sonic Pinball Party (World) (Code Breaker).cht",
+"sha": "a51b61069a689a82da632b48c25bd54a2a9e3838"
+},
+{
+"path": "Sonic The Hedgehog - Genesis (USA) (Code Breaker).cht",
+"sha": "9f08379489e48129c416ba260addfb63c11d4701"
+},
+{
+"path": "Space Channel 5 - Ulala's Cosmic Attack (USA, Europe) (Code Breaker).cht",
+"sha": "5b9f7076a7d4de8f4583d1c275a9d8ae62d3236a"
+},
+{
+"path": "Space Invaders (USA, Europe) (Code Breaker).cht",
+"sha": "b4cf41d587d6ae69c237898e7ec514daef688b1e"
+},
+{
+"path": "Spider-Man (USA, Europe) (Code Breaker).cht",
+"sha": "758ffe7e2412ba27fd4f79ca81cbdce012967c7d"
+},
+{
+"path": "Spider-Man - Mysterio's Menace (USA, Europe) (Code Breaker).cht",
+"sha": "9ebff38aadba035f47127baae1ddc544bc66e4f3"
+},
+{
+"path": "Spider-Man 2 (USA, Europe) (Code Breaker).cht",
+"sha": "50f412117ceef00aeed7090d6213b03c3d813e6c"
+},
+{
+"path": "Spider-Man 3 (USA) Game Shark.cht",
+"sha": "94a757fdafdfe78f8925a6a2dd39f339ca766c8d"
+},
+{
+"path": "Spirit - Stallion of the Cimarron - Search for Homeland (USA, Europe) (Code Breaker).cht",
+"sha": "8f97e2c84e10b70f5ab512d7e8a4aac3a6b180c0"
+},
+{
+"path": "Spirits _ Spells (USA) (Code Breaker).cht",
+"sha": "98afd3213c77580a88174259ad8acace21d306bf"
+},
+{
+"path": "SpongeBob SquarePants - Battle for Bikini Bottom (USA, Europe) (Code Breaker).cht",
+"sha": "359441da7aa0689b4cd73ccef0054728bb38d65b"
+},
+{
+"path": "SpongeBob SquarePants - Creature from the Krusty Krab (USA, Europe) (Code Breaker).cht",
+"sha": "413d854f5078e7f87a58feda347d125cc36a0ce2"
+},
+{
+"path": "SpongeBob SquarePants - Revenge of the Flying Dutchman (USA) (Code Breaker).cht",
+"sha": "69ff2071f33b1d5c879f4e7248e75f327d75d8c0"
+},
+{
+"path": "SpongeBob SquarePants - SuperSponge (USA, Europe) (Code Breaker).cht",
+"sha": "e52ae6f5b91d64f48f79366d8810500c0f3b8e4c"
+},
+{
+"path": "SpongeBob SquarePants Movie, The (USA, Europe) (Code Breaker).cht",
+"sha": "00dac73b03e7c701d5e456a661d4e1ba89cfd59b"
+},
+{
+"path": "Sports Illustrated for Kids - Baseball (USA) (Code Breaker).cht",
+"sha": "dccdc52baa8f031be0ab4b50f6210c456863510d"
+},
+{
+"path": "Sports Illustrated for Kids - Football (USA) (Code Breaker).cht",
+"sha": "747d8bbba560a2003702cc7b4d4db5d9f220f9f2"
+},
+{
+"path": "Spy Hunter (USA, Europe) (Code Breaker).cht",
+"sha": "2d548c69309915ef77be5669b082af1e47da76ee"
+},
+{
+"path": "Spyro - Attack of the Rhynocs (USA) (Code Breaker).cht",
+"sha": "fe3f5d96153fa0631cc6f2380a50ebbd88e2abd5"
+},
+{
+"path": "Spyro - Season of Ice (USA, Europe) (Code Breaker).cht",
+"sha": "e70fad82fb6ddf0eb8e41a03d88f1c3929e243d2"
+},
+{
+"path": "Spyro 2 - Season of Flame (USA, Europe) (Code Breaker).cht",
+"sha": "f874373f0f0b369620a9d5d16fb5204730239e0c"
+},
+{
+"path": "Star Wars - Episode III - Revenge of the Sith (USA, Europe) (Code Breaker).cht",
+"sha": "97467a6b72079fa7e75e8b1d218e55747be8d70f"
+},
+{
+"path": "Star Wars - Flight of the Falcon (USA, Europe) (Code Breaker).cht",
+"sha": "eaf06a2815e56031fe96e4415c6bdddc540c89a6"
+},
+{
+"path": "Star Wars - Jedi Power Battles (USA, Europe) (Code Breaker).cht",
+"sha": "23da30a16868dff39d9db2ff9d24b1d085a65be9"
+},
+{
+"path": "Star Wars - The New Droid Army (USA, Europe) (Code Breaker).cht",
+"sha": "c1014f528630b26b466a614a3de521c25679e9e8"
+},
+{
+"path": "Star Wars Trilogy - Apprentice of the Force (USA, Europe) (Code Breaker).cht",
+"sha": "d791e3a283ff485d51037d6aa451193de9873d3a"
+},
+{
+"path": "Star X (USA, Europe) (Code Breaker).cht",
+"sha": "d2683beab88b5960d306fed69fbae96da64c7e8b"
+},
+{
+"path": "Street Fighter Alpha 3 (USA, Europe) (Code Breaker).cht",
+"sha": "fd8dbc5bec57af291671f6a59d1c930061d0a274"
+},
+{
+"path": "Street Jam Basketball (USA, Europe) (Code Breaker).cht",
+"sha": "408bc88a07347bbbd9a0af4afd289a05c8537cef"
+},
+{
+"path": "Stuart Little 2 (USA, Europe) (Code Breaker).cht",
+"sha": "6711c8637072b21b15557525e13277a6446d1dd3"
+},
+{
+"path": "Summon Night - Swordcraft Story (USA) (Code Breaker).cht",
+"sha": "5eba3f0bef1800c1e47a3611061239d67c7682b6"
+},
+{
+"path": "Summon Night - Swordcraft Story 2 (USA) (Code Breaker).cht",
+"sha": "0170279bf01af431701a217bc22258b0762007e6"
+},
+{
+"path": "Super Dodge Ball Advance (USA, Europe) (Code Breaker).cht",
+"sha": "df3b5f3b75a0006e56cc909aa11717a0bb80c12c"
+},
+{
+"path": "Super Duper Sumos (USA) (Code Breaker).cht",
+"sha": "ad4c45ad1ffad44145c5fe07d9ade034ce4f36c0"
+},
+{
+"path": "Super Ghouls'n Ghosts (USA, Europe) (Code Breaker).cht",
+"sha": "fe428a6ec04094ce978d6212f9cb0a0200895520"
+},
+{
+"path": "Super Hornet FA 18F (USA, Europe) (Code Breaker).cht",
+"sha": "76b19e7f81530cae5e5950ce4692d9f46628727a"
+},
+{
+"path": "Super Mario Advance (USA, Europe) (Code Breaker).cht",
+"sha": "1c43ca70b10e621880373fdb70fb01e3fccb6715"
+},
+{
+"path": "Super Mario Advance 2 - Super Mario World (USA, Europe) (Code Breaker).cht",
+"sha": "3e52a489d7b2f6054347c7bf9f1a3c9dfa41b393"
+},
+{
+"path": "Super Mario Advance 3 - Yoshi's Island (USA, Europe) (Code Breaker).cht",
+"sha": "88e3f40585dd20fd40a115aa051661d7ab9bd529"
+},
+{
+"path": "Super Mario Advance 4 - Super Mario Bros. 3 (USA, Europe) (Code Breaker).cht",
+"sha": "295941631de4b11f8978c2467bd54cba32a3a93f"
+},
+{
+"path": "Super Monkey Ball Jr. (USA, Europe) (Code Breaker).cht",
+"sha": "9056da006747aae3ab1c056b1b12346cd94ba8b3"
+},
+{
+"path": "Super Street Fighter II Turbo - Revival (USA) (Code Breaker).cht",
+"sha": "e3c733ec54b49bdc831a674e265f29dcc1b129ff"
+},
+{
+"path": "Sword of Mana (USA, Europe) (Code Breaker).cht",
+"sha": "8a05bda07e8cfa24e46cf2e7a7193042a35f00c4"
+},
+{
+"path": "Tales of Phantasia (World) (Code Breaker).cht",
+"sha": "6a57ebda5bd1fb1a5a5199133d23b0c836a56163"
+},
+{
+"path": "Tang Tang (USA, Europe) (Code Breaker).cht",
+"sha": "23ff13395796b85ef44f6c28587a7ac70c1f9f2d"
+},
+{
+"path": "Tarzan - Return to the Jungle (USA, Europe) (Code Breaker).cht",
+"sha": "f49a847936f1b64569ea226f0d4d24bee8dc3e4a"
+},
+{
+"path": "Teen Titans 2 (USA) (Code Breaker).cht",
+"sha": "a7f192571268d534fde1c0b3d5c7a9ca49f84c15"
+},
+{
+"path": "Teenage Mutant Ninja Turtles (USA, Europe) (Code Breaker).cht",
+"sha": "77d51be66f4328bd0f806e32f7bcfee6497d7ee6"
+},
+{
+"path": "Teenage Mutant Ninja Turtles 2 - Battle Nexus (USA, Europe) (Code Breaker).cht",
+"sha": "faa2b60638b447aff1f717ceee46d6b491ef356c"
+},
+{
+"path": "Tekken Advance (World) (Code Breaker).cht",
+"sha": "191b8d27ac6461bffdc2268d022928c48d2d86b7"
+},
+{
+"path": "Tennis no Ouji-sama - Aim at the Victory! (Japan) (Code Breaker).cht",
+"sha": "11b007aad57c56b27fbe8298394143d8c26ce996"
+},
+{
+"path": "Terminator 3 - Rise of the Machines (USA, Europe) (Code Breaker).cht",
+"sha": "8dca07e67318136c54d5300e76e1dc429df7b8af"
+},
+{
+"path": "That's So Raven 2 - Supernatural Style (USA) (Code Breaker).cht",
+"sha": "1853e52adb28fbd09e7bd6609c851161aee52483"
+},
+{
+"path": "Three Stooges, The (USA) (Code Breaker).cht",
+"sha": "47cde5aaf94398af23087d1aa94e46029d6ab84f"
+},
+{
+"path": "Tom Clancy's Splinter Cell (USA, Europe) (Code Breaker).cht",
+"sha": "30e277f7a9d8ce59634e050f7f93112a6fed33bd"
+},
+{
+"path": "Tom and Jerry - The Magic Ring (USA, Europe) (Code Breaker).cht",
+"sha": "4c2e1348c8339ff1e9221ced0c63672d149c8007"
+},
+{
+"path": "Tom and Jerry in Infurnal Escape (USA, Europe) (Code Breaker).cht",
+"sha": "61b7fca82904c2605c4346f8da98d61e21235bdd"
+},
+{
+"path": "Tony Hawk's Pro Skater 2 (USA, Europe) (Code Breaker).cht",
+"sha": "5edad3a72819ad131204507079731831067a3840"
+},
+{
+"path": "Tony Hawk's Underground (USA, Europe) (Code Breaker).cht",
+"sha": "ea1b8bf0672024fe793b95c7c8e5bc734d702434"
+},
+{
+"path": "Tony Hawk's Underground 2 (USA, Europe) (Code Breaker).cht",
+"sha": "9e280fa1eed6168066a5a8a9f447da6600dc9f14"
+},
+{
+"path": "Tony Hawks Pro Skater 3 (USA, Europe) (Code Breaker).cht",
+"sha": "43a0b56acf89d19d7109a98342e8dd974fc18394"
+},
+{
+"path": "Top Gear GT Championship (USA, Europe) (Code Breaker).cht",
+"sha": "02413ec008e9d2bde99399a0cb1f1afa82e9f8aa"
+},
+{
+"path": "Top Gun - Firestorm Advance (USA, Europe) (Code Breaker).cht",
+"sha": "fcc902e43c51dbc089cf478e17ed02f35bf4f04e"
+},
+{
+"path": "Tron 2.0 - Killer App (USA, Europe) (Code Breaker).cht",
+"sha": "a552e63427aba61b509382c8f6ab30285574d968"
+},
+{
+"path": "Turok Evolution (USA, Europe) (Code Breaker).cht",
+"sha": "0c683eb8eab584b26ff4614721ff0df1220afae1"
+},
+{
+"path": "Tweety and the Magic Gems (USA, Europe) (Code Breaker).cht",
+"sha": "c802847efbf1ebb16a79d95c661a5fff023db136"
+},
+{
+"path": "Ultimate Muscle - The Kinnikuman Legacy - The Path of the Superhero (USA) (Code Breaker).cht",
+"sha": "19196d93cc5fb79f354d3fae08a81fbc17ed6a7c"
+},
+{
+"path": "Van Helsing (USA, Europe) (Code Breaker).cht",
+"sha": "c378a3f616e697d494f64d4e586909389c34263d"
+},
+{
+"path": "Virtua Tennis (USA, Europe) (Code Breaker).cht",
+"sha": "3bd0a16a883560785aec134da3d25c575884e51d"
+},
+{
+"path": "Virtual Kasparov (USA, Europe) (Code Breaker).cht",
+"sha": "0d32d338b8ea192c739db6eee77541fefe884cab"
+},
+{
+"path": "WWE - Road to WrestleMania X8 (USA, Europe) (Code Breaker).cht",
+"sha": "9d968e97aa35976b3bfbba0566e6b9e96fac98c4"
+},
+{
+"path": "WWF - Road to WrestleMania (USA, Europe) (Code Breaker).cht",
+"sha": "08467198ef81c44338ddc6a07719fadef536a084"
+},
+{
+"path": "Wade Hixton's Counter Punch (USA, Europe) (Code Breaker).cht",
+"sha": "0051132b77d3f13573c4fb516bb6df7e21fea4c4"
+},
+{
+"path": "Wario Land 4 (USA, Europe) (Code Breaker).cht",
+"sha": "69eb663597b90251fa614dc223694d8e5e9a9c61"
+},
+{
+"path": "WarioWare, Inc. - Mega Microgame$! (USA) (Code Breaker).cht",
+"sha": "2e94daad1a4ba30b6bc6841f0e1c5d7f39dff686"
+},
+{
+"path": "Wild Thornberrys, The - Chimp Chase (USA, Europe) (Code Breaker).cht",
+"sha": "edd170cd4e68badbd34ae6c0029ebacc840149c7"
+},
+{
+"path": "Wing Commander - Prophecy (USA, Europe) (Code Breaker).cht",
+"sha": "37fb9e07596ea83e2e21d4de986d493264034c7c"
+},
+{
+"path": "Wolfenstein 3D (USA, Europe) (Code Breaker).cht",
+"sha": "2ab7b3171e82e70e17d6d5a3c0fc0bab2e2ae488"
+},
+{
+"path": "Woody Woodpecker in Crazy Castle 5 (World) (Code Breaker).cht",
+"sha": "ce1d3944c65a226aca7c28a057a9a4685d74880d"
+},
+{
+"path": "X-Men - Reign of Apocalypse (USA, Europe) (Code Breaker).cht",
+"sha": "6f0fc670d20fa7798f3fbe6495feb573751b10bb"
+},
+{
+"path": "Yggdra Union - We'll Never Fight Alone (USA, Europe) (Code Breaker).cht",
+"sha": "aa08a99aa1cee7086ea8d570be8679e4781326e8"
+},
+{
+"path": "Yu Yu Hakusho - Ghostfiles - Spirit Detective (USA, Europe) (Code Breaker).cht",
+"sha": "19d7d41913f35606cde9af5ba97f06a8443b2af8"
+},
+{
+"path": "Yu Yu Hakusho - Ghostfiles - Tournament Tactics (USA, Europe) (Code Breaker).cht",
+"sha": "69976914b39cebab0668848dadeb451397df462d"
+},
+{
+"path": "Yu-Gi-Oh! - 7 Trials to Glory - World Championship Tournament 2005 (USA) (Code Breaker).cht",
+"sha": "3106f30b3d7869248d807d804cfd0706eacfb706"
+},
+{
+"path": "Yu-Gi-Oh! - Destiny Board Traveler (USA, Europe) (Code Breaker).cht",
+"sha": "f02f9878e4b4656f0764284b846bc73785a7ccb0"
+},
+{
+"path": "Yu-Gi-Oh! - Dungeon Dice Monsters (World) (Code Breaker).cht",
+"sha": "70e76b6f1ddd490d2ae57473558bcbf3db04bcf2"
+},
+{
+"path": "Yu-Gi-Oh! - Reshef of Destruction (USA, Europe) (Code Breaker).cht",
+"sha": "cdde3ba874f75fd212d3b3b7f8cf42bc18b7d254"
+},
+{
+"path": "Yu-Gi-Oh! - The Eternal Duelist Soul (USA).cht",
+"sha": "bf02c2ec88a491743028e11454e5bceb413cede5"
+},
+{
+"path": "Yu-Gi-Oh! - The Sacred Cards (USA, Europe) (Code Breaker).cht",
+"sha": "d0ef88e7e691503118d45109b2d4097a97bf864d"
+},
+{
+"path": "Yu-Gi-Oh! - World Championship Tournament 2004 (USA, Europe) (Code Breaker).cht",
+"sha": "df126e93266a92742b1d2e394bec5e326fc2fd4f"
+},
+{
+"path": "Yu-Gi-Oh! - Worldwide Edition - Stairway to the Destined Duel (USA, Europe) (Code Breaker).cht",
+"sha": "83d44cd5b3b009d546a9ab149767b3496b8c59a2"
+},
+{
+"path": "Yu-Gi-Oh! Ultimate Masters - World Championship Tournament 2006.cht",
+"sha": "afa60f0990d8b2fb123a00271f3040facb76f719"
+},
+{
+"path": "Zatchbell! - Electric Arena (USA) (Code Breaker).cht",
+"sha": "679fad660178fd00e1a56f79c14755af8ae99d25"
+},
+{
+"path": "Zoids Legacy (USA) (Code Breaker).cht",
+"sha": "95ce5a1078a489e56d1bef9fd4d8c3d06b7422b8"
+},
+{
+"path": "Zone of the Enders - The Fist of Mars (USA, Europe) (Code Breaker).cht",
+"sha": "93385f5edb5534e2427622d9e6d0d85362fd41f7"
+},
+{
+"path": "ZooCube (World) (Code Breaker).cht",
+"sha": "53141ad4e1e9546c002988fa8e43973f80bc892b"
+},
+{
+"path": "xXx (USA, Europe) (Code Breaker).cht",
+"sha": "a0cc570b313d6937fb1d9e4a11ae8ea4dc0d931e"
+}
+]
+}

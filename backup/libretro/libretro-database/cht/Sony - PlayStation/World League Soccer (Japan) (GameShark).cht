@@ -1,0 +1,10 @@
+cheats = 2 
+
+cheat0_desc = "Away Team Score Modifier"
+cheat0_code = "800EF874+????"
+cheat0_enable = false 
+
+cheat1_desc = "Home Team Score Modifier"
+cheat1_code = "800EF878+????"
+cheat1_enable = false 
+

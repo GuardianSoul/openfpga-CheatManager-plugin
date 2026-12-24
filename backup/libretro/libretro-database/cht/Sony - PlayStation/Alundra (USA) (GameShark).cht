@@ -1,0 +1,498 @@
+cheats = 124 
+
+cheat0_desc = "Joker Command"
+cheat0_code = "D01DD7E8+????"
+cheat0_enable = false 
+
+cheat1_desc = "Infinite Health With Max Health"
+cheat1_code = "801AC4AC+0032+801AC4B0+0032"
+cheat1_enable = false 
+
+cheat2_desc = "Moon Jump"
+cheat2_code = "D01DD7E8+0040+801AC552+0003"
+cheat2_enable = false 
+
+cheat3_desc = "Invincible"
+cheat3_code = "801AC664+004E"
+cheat3_enable = false 
+
+cheat4_desc = "Infinite Money (Gilder)"
+cheat4_code = "801DD5C4+270F"
+cheat4_enable = false 
+
+cheat5_desc = "Have All Keys"
+cheat5_code = "801DD6C4+0063+801DD6F4+0001+801DD6FC+0001"
+cheat5_enable = false 
+
+cheat6_desc = "Infinite Magic"
+cheat6_code = "801DD5C0+0004+801DD5C2+0004"
+cheat6_enable = false 
+
+cheat7_desc = "Have The Bow"
+cheat7_code = "801DD5E8+0001"
+cheat7_enable = false 
+
+cheat8_desc = "Have The Spirit Wand"
+cheat8_code = "801DD5EC+0001"
+cheat8_enable = false 
+
+cheat9_desc = "Have The Legendary Sword"
+cheat9_code = "801DD5F0+0001"
+cheat9_enable = false 
+
+cheat10_desc = "Have The Iron Flail"
+cheat10_code = "801DD5F4+0001"
+cheat10_enable = false 
+
+cheat11_desc = "Have The Steel Flail"
+cheat11_code = "801DD5F8+0001"
+cheat11_enable = false 
+
+cheat12_desc = "Have The Ice Wand"
+cheat12_code = "801DD608+0001"
+cheat12_enable = false 
+
+cheat13_desc = "Have The Fire Wand"
+cheat13_code = "801DD610+0001"
+cheat13_enable = false 
+
+cheat14_desc = "Have 99 Gilded Falcons"
+cheat14_code = "801DD5CA+0063"
+cheat14_enable = false 
+
+cheat15_desc = "Have Bomb"
+cheat15_code = "801DD65C+0001"
+cheat15_enable = false 
+
+cheat16_desc = "Infinite Herbs"
+cheat16_code = "801DD660+0009"
+cheat16_enable = false 
+
+cheat17_desc = "Have Strength Elixir"
+cheat17_code = "801DD664+0001"
+cheat17_enable = false 
+
+cheat18_desc = "Have Magic Elixir"
+cheat18_code = "801DD668+0001"
+cheat18_enable = false 
+
+cheat19_desc = "Have Wonder Essence"
+cheat19_code = "801DD66C+0001"
+cheat19_enable = false 
+
+cheat20_desc = "Have Aqua Cape"
+cheat20_code = "801DD670+0001"
+cheat20_enable = false 
+
+cheat21_desc = "Have Earth Scroll"
+cheat21_code = "801DD67C+0001"
+cheat21_enable = false 
+
+cheat22_desc = "Have Earth Book"
+cheat22_code = "801DD680+0001"
+cheat22_enable = false 
+
+cheat23_desc = "Have Water Scroll"
+cheat23_code = "801DD684+0001"
+cheat23_enable = false 
+
+cheat24_desc = "Have Water Book"
+cheat24_code = "801DD688+0001"
+cheat24_enable = false 
+
+cheat25_desc = "Have Fire Scroll"
+cheat25_code = "801DD68C+0001"
+cheat25_enable = false 
+
+cheat26_desc = "Have Fire Book"
+cheat26_code = "801DD690+0001"
+cheat26_enable = false 
+
+cheat27_desc = "Have Wind Scroll"
+cheat27_code = "801DD694+0001"
+cheat27_enable = false 
+
+cheat28_desc = "Have Wind Book"
+cheat28_code = "801DD698+0001"
+cheat28_enable = false 
+
+cheat29_desc = "Have Olga's Ring"
+cheat29_code = "801DD69C+0001"
+cheat29_enable = false 
+
+cheat30_desc = "Have Oak's Ring"
+cheat30_code = "801DD6A0+0001"
+cheat30_enable = false 
+
+cheat31_desc = "Have Silver Armlet"
+cheat31_code = "801DD6A4+0001"
+cheat31_enable = false 
+
+cheat32_desc = "Have Nava's Charm"
+cheat32_code = "801DD6A8+0001"
+cheat32_enable = false 
+
+cheat33_desc = "Have Recover Ring"
+cheat33_code = "801DD6AC+0001"
+cheat33_enable = false 
+
+cheat34_desc = "Have Refresher"
+cheat34_code = "801DD6B0+0001"
+cheat34_enable = false 
+
+cheat35_desc = "Have Secret Pass"
+cheat35_code = "801DD6B4+0001"
+cheat35_enable = false 
+
+cheat36_desc = "Have Power Glove"
+cheat36_code = "801DD6BC+0001"
+cheat36_enable = false 
+
+cheat37_desc = "Have Elevator Key"
+cheat37_code = "801DD6C0+0001"
+cheat37_enable = false 
+
+cheat38_desc = "Have Ruby Crest"
+cheat38_code = "801DD6C8+0001"
+cheat38_enable = false 
+
+cheat39_desc = "Have Sapphire Crest"
+cheat39_code = "801DD6CC+0001"
+cheat39_enable = false 
+
+cheat40_desc = "Have Topaz Crest"
+cheat40_code = "801DD6D0+0001"
+cheat40_enable = false 
+
+cheat41_desc = "Have Agate Crest"
+cheat41_code = "801DD6D4+0001"
+cheat41_enable = false 
+
+cheat42_desc = "Have Garnet Crest"
+cheat42_code = "801DD6D8+0001"
+cheat42_enable = false 
+
+cheat43_desc = "Have Emerald Crest"
+cheat43_code = "801DD6DC+0001"
+cheat43_enable = false 
+
+cheat44_desc = "Have Bouquet"
+cheat44_code = "801DD6F8+0001"
+cheat44_enable = false 
+
+cheat45_desc = "Have Leather Armor"
+cheat45_code = "801DD618+0001"
+cheat45_enable = false 
+
+cheat46_desc = "Have Ancient Armor"
+cheat46_code = "801DD61C+0001"
+cheat46_enable = false 
+
+cheat47_desc = "Have Silver Armor"
+cheat47_code = "801DD620+0001"
+cheat47_enable = false 
+
+cheat48_desc = "Have Long Boots"
+cheat48_code = "801DD638+0001"
+cheat48_enable = false 
+
+cheat49_desc = "Have Merman Boots"
+cheat49_code = "801DD63C+0001"
+cheat49_enable = false 
+
+cheat50_desc = "Have Charm Boots"
+cheat50_code = "801DD640+0001"
+cheat50_enable = false 
+
+cheat51_desc = "Have Spring Bean"
+cheat51_code = "801DD64C+0001"
+cheat51_enable = false 
+
+cheat52_desc = "Have Sand Cape"
+cheat52_code = "801DD650+0001"
+cheat52_enable = false 
+
+cheat53_desc = "Have Broken Armor"
+cheat53_code = "801DD654+0001"
+cheat53_enable = false 
+
+cheat54_desc = "Mega Jump"
+cheat54_code = "D01DD7E8+0040+801AC5B6+0400"
+cheat54_enable = false 
+
+cheat55_desc = "Tigger Jump (WACKY CODE)"
+cheat55_code = "801DD7E8+0000"
+cheat55_enable = false 
+
+cheat56_desc = "Can't Jump"
+cheat56_code = "801DD7E8+0040"
+cheat56_enable = false 
+
+cheat57_desc = "Slow Motion"
+cheat57_code = "800CB2EC+0B5F"
+cheat57_enable = false 
+
+cheat58_desc = "Opens Three Doors at Imp Temple"
+cheat58_code = "801DD16C+0400+801DD16E+0011"
+cheat58_enable = false 
+
+cheat59_desc = "6/8 Warp Gates Open"
+cheat59_code = "801DD186+00FF"
+cheat59_enable = false 
+
+cheat60_desc = "Skip FMV/Intro Screens"
+cheat60_code = "D00255CC+9FD3+800255CE+2400"
+cheat60_enable = false 
+
+cheat61_desc = "Switchable Moon Jump (Press R2+X To Turn On, L2+X To Turn Off)"
+cheat61_code = "D01DD7E8+0041+802FFFFE+0000+D01DD7E8+0048+802FFFFE+0001+D02FFFFE+0001+D01DD7E8+0040+801AC552+0003"
+cheat61_enable = false 
+
+cheat62_desc = "Always Skip the Intro Movie"
+cheat62_code = "80152C18+FFFF"
+cheat62_enable = false 
+
+cheat63_desc = "Get all keys"
+cheat63_code = "801DD6C4+0063"
+cheat63_enable = false 
+
+cheat64_desc = "Get charm boots"
+cheat64_code = "801DD640+0001+801DD6F4+0001+801DD6FC+0001"
+cheat64_enable = false 
+
+cheat65_desc = "Have Book Of Elna"
+cheat65_code = "301DD730+0001"
+cheat65_enable = false 
+
+cheat66_desc = "Have Book Of Runes"
+cheat66_code = "301DD72C+0001"
+cheat66_enable = false 
+
+cheat67_desc = "Have Curious Key"
+cheat67_code = "301DD734+0001"
+cheat67_enable = false 
+
+cheat68_desc = "Have Diamond Crest"
+cheat68_code = "301DD6E0+0001"
+cheat68_enable = false 
+
+cheat69_desc = "Have Fiend Blade"
+cheat69_code = "301DD5DC+0001"
+cheat69_enable = false 
+
+cheat70_desc = "Have Holy Sword"
+cheat70_code = "301DD5E0+0001"
+cheat70_enable = false 
+
+cheat71_desc = "Have Hunter's Bow"
+cheat71_code = "301DD5E4+0001"
+cheat71_enable = false 
+
+cheat72_desc = "Have Jess' Letter"
+cheat72_code = "301DD700+0001"
+cheat72_enable = false 
+
+cheat73_desc = "Have Sluice Key"
+cheat73_code = "301DD6F4+0001"
+cheat73_enable = false 
+
+cheat74_desc = "Have Small Key"
+cheat74_code = "301DD6FC+0001"
+cheat74_enable = false 
+
+cheat75_desc = "Have Strength Tonic"
+cheat75_code = "301DD674+0001"
+cheat75_enable = false 
+
+cheat76_desc = "Have Sword"
+cheat76_code = "301DD5D8+0001"
+cheat76_enable = false 
+
+cheat77_desc = "Have Tree Gem"
+cheat77_code = "301DD704+0001"
+cheat77_enable = false 
+
+cheat78_desc = "Have Zolist's Stone"
+cheat78_code = "301DD708+0001"
+cheat78_enable = false 
+
+cheat79_desc = "Infinite Gilded Falcons"
+cheat79_code = "801EAB84+00C7"
+cheat79_enable = false 
+
+cheat80_desc = "Infinite Keys"
+cheat80_code = "801EAC7C+00C7"
+cheat80_enable = false 
+
+cheat81_desc = "Infinite Money"
+cheat81_code = "801EAB7C+270F"
+cheat81_enable = false 
+
+cheat82_desc = "One Hit Kills"
+cheat82_code = "8003A66C+0001+8003A66E+3402"
+cheat82_enable = false 
+
+cheat83_desc = "Possess Aqua Cape"
+cheat83_code = "801EAC28+0001"
+cheat83_enable = false 
+
+cheat84_desc = "Possess Bomb"
+cheat84_code = "801EAC14+0001"
+cheat84_enable = false 
+
+cheat85_desc = "Possess Earth Book"
+cheat85_code = "801EAC38+0001"
+cheat85_enable = false 
+
+cheat86_desc = "Possess Earth Scroll"
+cheat86_code = "801EAC34+0001"
+cheat86_enable = false 
+
+cheat87_desc = "Possess Fiend Blade"
+cheat87_code = "801EAB94+0001"
+cheat87_enable = false 
+
+cheat88_desc = "Possess Fire Book"
+cheat88_code = "801EAC48+0001"
+cheat88_enable = false 
+
+cheat89_desc = "Possess Fire Scroll"
+cheat89_code = "801EAC44+0001"
+cheat89_enable = false 
+
+cheat90_desc = "Possess Fire Wand"
+cheat90_code = "801EABC8+0001"
+cheat90_enable = false 
+
+cheat91_desc = "Possess Holy Sword"
+cheat91_code = "801EAB98+0001"
+cheat91_enable = false 
+
+cheat92_desc = "Possess Hunters Bow"
+cheat92_code = "801EAB9C+0001"
+cheat92_enable = false 
+
+cheat93_desc = "Possess Ice Wand"
+cheat93_code = "801EABC0+0001"
+cheat93_enable = false 
+
+cheat94_desc = "Possess Infinite Herbs"
+cheat94_code = "801EAC18+0009"
+cheat94_enable = false 
+
+cheat95_desc = "Possess Iron Flail"
+cheat95_code = "801EABAC+0001"
+cheat95_enable = false 
+
+cheat96_desc = "Possess Legend Sword"
+cheat96_code = "801EABA8+0001"
+cheat96_enable = false 
+
+cheat97_desc = "Possess Magic Elixir"
+cheat97_code = "801EAC20+0001"
+cheat97_enable = false 
+
+cheat98_desc = "Possess Navas Charm"
+cheat98_code = "801EAC60+0001"
+cheat98_enable = false 
+
+cheat99_desc = "Possess Oaks Ring"
+cheat99_code = "801EAC58+0001"
+cheat99_enable = false 
+
+cheat100_desc = "Possess Olgas Ring"
+cheat100_code = "801EAC54+0001"
+cheat100_enable = false 
+
+cheat101_desc = "Possess Power Glove"
+cheat101_code = "801EAC74+0001"
+cheat101_enable = false 
+
+cheat102_desc = "Possess Recovery Ring"
+cheat102_code = "801EAC64+0001"
+cheat102_enable = false 
+
+cheat103_desc = "Possess Refresher"
+cheat103_code = "801EAC68+0001"
+cheat103_enable = false 
+
+cheat104_desc = "Possess Sand Cape"
+cheat104_code = "801EAC08+0001"
+cheat104_enable = false 
+
+cheat105_desc = "Possess Silver Armlet"
+cheat105_code = "801EAC5C+0001"
+cheat105_enable = false 
+
+cheat106_desc = "Possess Spirit Wand"
+cheat106_code = "801EABA4+0001"
+cheat106_enable = false 
+
+cheat107_desc = "Possess Spring Bean"
+cheat107_code = "801EAC04+0001"
+cheat107_enable = false 
+
+cheat108_desc = "Possess Steel Flail"
+cheat108_code = "801EABB0+0001"
+cheat108_enable = false 
+
+cheat109_desc = "Possess Strength Elixir"
+cheat109_code = "801EAC1C+0001"
+cheat109_enable = false 
+
+cheat110_desc = "Possess Strength Tonic"
+cheat110_code = "801EAC2C+0001"
+cheat110_enable = false 
+
+cheat111_desc = "Possess Sword"
+cheat111_code = "801EAB90+0001"
+cheat111_enable = false 
+
+cheat112_desc = "Possess Water Book"
+cheat112_code = "801EAC40+0001"
+cheat112_enable = false 
+
+cheat113_desc = "Possess Water Scroll"
+cheat113_code = "801EAC3C+0001"
+cheat113_enable = false 
+
+cheat114_desc = "Possess Willow Bow"
+cheat114_code = "801EABA0+0001"
+cheat114_enable = false 
+
+cheat115_desc = "Possess Wind Book"
+cheat115_code = "801EAC50+0001"
+cheat115_enable = false 
+
+cheat116_desc = "Possess Wind Scroll"
+cheat116_code = "801EAC4C+0001"
+cheat116_enable = false 
+
+cheat117_desc = "Possess Wonder Esscence"
+cheat117_code = "801EAC24+0001"
+cheat117_enable = false 
+
+cheat118_desc = "Walk Through Walls (R1=On/L1=Off)"
+cheat118_code = "D01DD7E8+0008+80037EFA+2400+D01DD7E8+0008+80038136+2400+D01DD7E8+0008+8003813A+2400+D01DD7E8+0004+80037EF8+AE02+D01DD7E8+0004+80038136+AE17+D01DD7E8+0004+8003813A+AE1E"
+cheat118_enable = false 
+
+cheat119_desc = "[Unused Weapon] Have Unusable Flail 1"
+cheat119_code = "301DD5FC+0001"
+cheat119_enable = false 
+
+cheat120_desc = "[Unused Weapon] Have Unusable Flail 2"
+cheat120_code = "301DD600+0001"
+cheat120_enable = false 
+
+cheat121_desc = "[Unused Weapon] Have Unusable Wand"
+cheat121_code = "301DD60C+0001"
+cheat121_enable = false 
+
+cheat122_desc = "Mini Game - 1 Kill is Equal to 15"
+cheat122_code = "800813F8+000F"
+cheat122_enable = false 
+
+cheat123_desc = "Mini Game - Roulette Easy Win (Choose Blue)"
+cheat123_code = "D0066BA6+2442+80066BAC+0001+D0066BA6+2442+80066BAE+2404+D0066BA6+2442+80066E7E+2400"
+cheat123_enable = false 
+

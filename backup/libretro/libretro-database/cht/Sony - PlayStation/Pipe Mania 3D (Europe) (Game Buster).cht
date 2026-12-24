@@ -1,0 +1,10 @@
+cheats = 2 
+
+cheat0_desc = "RCJC Pad 1"
+cheat0_code = "D00F7CF2+????"
+cheat0_enable = false 
+
+cheat1_desc = "RCJC Pad 2"
+cheat1_code = "D00D2364+????"
+cheat1_enable = false 
+

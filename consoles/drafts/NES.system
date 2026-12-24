@@ -1,0 +1,13 @@
+# DRAFT for the Cheat Manager and the plugin: no core reads its cheats yet, so it is in no package. See docs/platforms.md.
+name  = NES
+tag   = NES
+file  = nes.bin
+id    = filename
+code  = 8+8
+
+# For the plugin Update Cheat Files (docs/plugin.md)
+games   = Assets/nes/common, Assets/pocketwide_nes/common
+read    = name nes
+lists   = libretro/libretro-database/master/cht/Nintendo - Nintendo Entertainment System
+licence = CC BY-SA 4.0
+convert = nes

@@ -1,0 +1,556 @@
+{
+"tree": [
+{
+"path": "3 in 1 DUO Demo CD (USA).cht",
+"sha": "bd39906b2b4adc9a826c7b0a182a58fb24a04591"
+},
+{
+"path": "4 in 1 Super CD (USA).cht",
+"sha": "ba2996ff6b0a44ad817ed81d503aff079520d311"
+},
+{
+"path": "Addams Family, The (USA).cht",
+"sha": "1fb1ba599104c641e385d0ab3d0d7ea201db5450"
+},
+{
+"path": "Ai Chou Aniki (Japan) (SADS, SAES).cht",
+"sha": "126e11bfcb1ef2da5488ad795ea03e4541659e29"
+},
+{
+"path": "Akumajou Dracula X - Chi no Rondo (Japan) (Rumbles).cht",
+"sha": "4f310e1f71c347adac1ca6927051ab3ae802a134"
+},
+{
+"path": "Akumajou Dracula X - Chi no Rondo (Japan).cht",
+"sha": "919ad0b50f3f38e8ed67ec1c936cad9151d70b6e"
+},
+{
+"path": "Ane-san (Japan).cht",
+"sha": "e293d539a887e66d359abcff1fa83f47c2fee0ac"
+},
+{
+"path": "Avenger (Japan).cht",
+"sha": "f417f614290631493925a32a137baabaa45b0957"
+},
+{
+"path": "Baby Jo - The Super Hero (Japan).cht",
+"sha": "161bc6222b5916baa190788822843e1c3f360fc1"
+},
+{
+"path": "Bakushou Yoshimoto Shinkigeki (Japan) (FABT).cht",
+"sha": "4fc1470a4628780f2c95c203d43ad3c1bc2952bd"
+},
+{
+"path": "Black Hole Assault (Japan).cht",
+"sha": "8de3174efe7032b299558a112d7b15197007e50b"
+},
+{
+"path": "Blood Gear (Japan).cht",
+"sha": "1339b9241ea91ce228227abd1a9d788243871be3"
+},
+{
+"path": "Bomberman - Panic Bomber (Japan) (FABT).cht",
+"sha": "1728c8c6d914bd1764407e424ee5730efabd6669"
+},
+{
+"path": "Bonk III - Bonk's Big Adventure (Japan).cht",
+"sha": "7a09d70f2e30291e1f2aab7c2e1e1901123489ad"
+},
+{
+"path": "Bonk III - Bonk's Big Adventure (USA).cht",
+"sha": "c397ae4b9650cc50105582d614302ae09c23bdbc"
+},
+{
+"path": "Brandish (Japan).cht",
+"sha": "b6dd6b0699c79f583886c86e6db9034fa343526b"
+},
+{
+"path": "Browning (Japan).cht",
+"sha": "a3865f0a0dc6be6ccd481ce74274dac84848f390"
+},
+{
+"path": "Burai - Yatsudama no Yuushi Densetsu (Japan).cht",
+"sha": "c71bd1c50efbb6af950fd6d24c716b186a68e9eb"
+},
+{
+"path": "Buster Bros. (Japan).cht",
+"sha": "60585b5c72f1adeb459322a50f7a060e278a5a77"
+},
+{
+"path": "Buster Bros. (USA).cht",
+"sha": "60585b5c72f1adeb459322a50f7a060e278a5a77"
+},
+{
+"path": "CD Denjin - Rockabilly Tengoku (Japan).cht",
+"sha": "e3b1b3c2f8a64e5d4a9d299b880bf00384ccdcd3"
+},
+{
+"path": "Chiki Chiki Boys (Japan).cht",
+"sha": "1dddb9741913320483a45b9a56084e4f5c24b542"
+},
+{
+"path": "Chou Aniki (Japan) (FAAT, FACT).cht",
+"sha": "d6924f0dc339adbc828c314fbf0c3a866fa6db0c"
+},
+{
+"path": "Chou Jikuu Yousai Macross 2036 (Japan).cht",
+"sha": "b1450672facf9628cb46607aedab9115fe348809"
+},
+{
+"path": "Cosmic Fantasy - Bouken Shounen Yuu (Japan) (Alt 1).cht",
+"sha": "737bf602bc8c8d718bc12d843ddb2c66a28b2c4e"
+},
+{
+"path": "Cosmic Fantasy 2 (USA).cht",
+"sha": "8b37cecff25dfe5faf8de16d4fa518590b7ed934"
+},
+{
+"path": "Cosmic Fantasy 3 - Bouken Shounen Rei (Japan).cht",
+"sha": "c152723698dfaa60f0a29086d347d04cb4b3260e"
+},
+{
+"path": "Daisenpuu Custom (Japan).cht",
+"sha": "aa2683390030f4d1e979e3d33a329f1ad3ff650c"
+},
+{
+"path": "Doraemon - Nobita no Dorabian Night (Japan).cht",
+"sha": "d7da207ba490f378fc740665287acd22a671eee6"
+},
+{
+"path": "Double Dragon II - The Revenge (Japan).cht",
+"sha": "c76b1226f9f28d1af38daaad90ed3003b3cac502"
+},
+{
+"path": "Down Load 2 (Japan).cht",
+"sha": "0f0843b720df0963570c31780ae0c0520a89e328"
+},
+{
+"path": "Downtown Nekketsu Koushinkyoku - Soreyuke Daiundoukai (Japan).cht",
+"sha": "a2bcb27bc6591373b982e96051b6dbb45bc50a09"
+},
+{
+"path": "Downtown Nekketsu Monogatari (Japan).cht",
+"sha": "e10a8d343fa7eff86e5f8ee7a70ef5f73ac42782"
+},
+{
+"path": "Dragon Half (Japan).cht",
+"sha": "ae5c3c35ad9e21aecbe9f55f773348f8a92f6fe4"
+},
+{
+"path": "Dragon Knight & Graffiti (Japan).cht",
+"sha": "40bd9c9d254bc5dc1dd1841968e4ed2ceecd3d8d"
+},
+{
+"path": "Dungeon Explorer II (Japan).cht",
+"sha": "2249d418e80f7e494ea3db207310973355fc211c"
+},
+{
+"path": "Dungeon Explorer II (USA).cht",
+"sha": "2249d418e80f7e494ea3db207310973355fc211c"
+},
+{
+"path": "Dynastic Hero, The (USA).cht",
+"sha": "dc3100aebc6c386a2c17720126cfd8a13f1f16ad"
+},
+{
+"path": "Efera & Jiliora - The Emblem from Darkness (Japan).cht",
+"sha": "fbf2abaf47af013ad3399bff8d2d078817c051c4"
+},
+{
+"path": "Exile (USA).cht",
+"sha": "98e87c88f75a973256de7c656134330486715b9b"
+},
+{
+"path": "Exile - Wicked Phenomenon (USA).cht",
+"sha": "9ea6005711dcb57500b6a827724f7fc2caa5a87c"
+},
+{
+"path": "Exile II - Janen no Jishou (Japan).cht",
+"sha": "1334ce12024ca62028f611d1a868c8bf9f528259"
+},
+{
+"path": "Fantastic Night Dreams - Cotton (USA).cht",
+"sha": "f1d0db13de2974bffcbd26728354890c0cf2afe7"
+},
+{
+"path": "Farjius no Jakoutei - Neo Metal Fantasy (Japan).cht",
+"sha": "e5a00c294b8cfdb2936993260827bd628f7c1fa0"
+},
+{
+"path": "Faussete Amour (Japan).cht",
+"sha": "f5507e28c227f3977d92e01f25f6bb01346eb63d"
+},
+{
+"path": "Fiend Hunter (Japan).cht",
+"sha": "13e05c394ad167485ceb103dc7bc47143aa7f24b"
+},
+{
+"path": "Fighting Street (Japan) (Rev 4).cht",
+"sha": "d392d5b6ab868fd2efc2cfd8e8ebbeb7b6546ced"
+},
+{
+"path": "Fighting Street (Japan) (Rev 5).cht",
+"sha": "d392d5b6ab868fd2efc2cfd8e8ebbeb7b6546ced"
+},
+{
+"path": "Fighting Street (USA).cht",
+"sha": "d392d5b6ab868fd2efc2cfd8e8ebbeb7b6546ced"
+},
+{
+"path": "Final Zone II (Japan).cht",
+"sha": "2ca2f505286ef8aaa11383829abea84b6941ed24"
+},
+{
+"path": "Final Zone II (USA).cht",
+"sha": "2ca2f505286ef8aaa11383829abea84b6941ed24"
+},
+{
+"path": "Flash Hiders (Japan).cht",
+"sha": "750b7a883ef52db474cbd72c3ea1be7469a57aaa"
+},
+{
+"path": "Flash Hiders Taikenban (SCD) (Japan).cht",
+"sha": "e2a1550bc9af811b3b89618ba8ffe2d3de78567f"
+},
+{
+"path": "Forgotten Worlds (Japan).cht",
+"sha": "b472afc0baf9552680009cc5b6ffe13c30fe405b"
+},
+{
+"path": "Forgotten Worlds (USA) (En,Ja).cht",
+"sha": "3f11fc658df66672cd408aea04f08e9b18f5a8fd"
+},
+{
+"path": "Gain Ground SX (Japan).cht",
+"sha": "17a6db797ca564e299495f608af2673dbe95ea43"
+},
+{
+"path": "Galaxy Deka Gayvan (Japan).cht",
+"sha": "f78918ba042c14406ac1e6661329448ee1338980"
+},
+{
+"path": "Garou Densetsu 2 - Aratanaru Tatakai (Japan) (FABT, FACT, FAET, FAFT).cht",
+"sha": "7063d7913e5785ca242b8a137e75cc6f94c663f8"
+},
+{
+"path": "Garou Densetsu Special (Japan) (FABT).cht",
+"sha": "4e986d970a6e2938ab4656f453367141397cdc94"
+},
+{
+"path": "Gate of Thunder (Japan) (FACT, FADT).cht",
+"sha": "0434a7eb42a49599a46b36ce390da4ef97e31b75"
+},
+{
+"path": "Genocide (Japan).cht",
+"sha": "ebc7522c7063d8674c113b7b83b67c6cfd513f2a"
+},
+{
+"path": "Ginga Fukei Densetsu Sapphire (Japan).cht",
+"sha": "5ac3c22f41e8e87435e98d68e6712c43cf2eb908"
+},
+{
+"path": "God Panic - Shijou Saikyou no Gundan (Japan).cht",
+"sha": "a9f71c3425cb2b04ef74bdf2fab872ef8dea38f0"
+},
+{
+"path": "Godzilla (USA).cht",
+"sha": "fc2bb2afb5470536b1cc69f882f3475f7d26c51f"
+},
+{
+"path": "Godzilla Bakutou Retsuden (Japan).cht",
+"sha": "fc2bb2afb5470536b1cc69f882f3475f7d26c51f"
+},
+{
+"path": "Goetzendiener (Japan).cht",
+"sha": "0cd3e6863fdb3405c0d3806b4119f9b6e91349a9"
+},
+{
+"path": "Golden Axe (Japan) (Alt).cht",
+"sha": "1b3a4c4234431b208969de5a2c194af368295ab0"
+},
+{
+"path": "Gradius II - Gofer no Yabou (Japan).cht",
+"sha": "e23f5758c2854279bfc82c1af2e4f028dcb69377"
+},
+{
+"path": "Hawk F-123 (Japan).cht",
+"sha": "9bda53f9771ea10f8a5d6ef7ff2301f7831440f3"
+},
+{
+"path": "Hellfire S - The Another Story (Japan).cht",
+"sha": "d328b1ac79610f0881c7f9f2fccc699664744fac"
+},
+{
+"path": "Hyper Dyne - SideArms Special (Japan) (Alt).cht",
+"sha": "d7fea3f31c095777203fd0f2a544154cab2cba64"
+},
+{
+"path": "In Magical Adventure - Fray CD - Xak Gaiden (Japan).cht",
+"sha": "4dc7cf1cd67be342fa582574db20ce0e2cb6a794"
+},
+{
+"path": "Jack Nicklaus Turbo Golf (USA).cht",
+"sha": "f408af3c0c5c6226b16710c148bee7e2223ced7b"
+},
+{
+"path": "Jim Power in Mutant Planet (Japan).cht",
+"sha": "69c34388f648ba5ac1dc184e1a9903482766a32d"
+},
+{
+"path": "Kabuki Ittouryoudan (Japan) (FABT).cht",
+"sha": "dce5b21c0fef639b63045933f87f63d8aef7d1c9"
+},
+{
+"path": "Kaizou Choujin Shubibinman 3 - Ikai no Princess (Japan).cht",
+"sha": "44ccb9ca489b947a0d8aa123b0ad4253f0af5847"
+},
+{
+"path": "Kakutou Haou Densetsu - Algunos (Japan).cht",
+"sha": "cb0904998d517f0aef1903d288ddc991a588fe46"
+},
+{
+"path": "Kaze Kiri - Ninja Action (Japan).cht",
+"sha": "05d553d87cc9c8e85dd6e7d09c48224637f72922"
+},
+{
+"path": "Kiaidan 00 (Japan).cht",
+"sha": "4dc758e6ae9348b04f6b55148d064547c2517f50"
+},
+{
+"path": "L-Dis (Japan).cht",
+"sha": "a9f004bcfb2d3ade219079fe1c8b7739a5834ec0"
+},
+{
+"path": "Last Alert (USA).cht",
+"sha": "0c4fa5aa7fa891c7f25814cf8b174591190f8cde"
+},
+{
+"path": "Legend of Xanadu - Kaze no Densetsu Xanadu (Japan).cht",
+"sha": "49c1a173a0d07c8aae7cc4be7fdc7a1370c5f113"
+},
+{
+"path": "Legend of Xanadu - Kaze no Densetsu Xanadu II (Japan).cht",
+"sha": "abdc2879f350e28e408f6dc05af8bfd066f53fe6"
+},
+{
+"path": "Legion (Japan) (Rev 4) (Alt).cht",
+"sha": "b7076b8d5487201b9d824aea3dea80005b8cd87a"
+},
+{
+"path": "Lords of Thunder (USA).cht",
+"sha": "5e28baadaaa580985b08e858e7e31c416cf7a656"
+},
+{
+"path": "Martial Champion (Japan).cht",
+"sha": "ce7d193a708eacc8a94c9439504c09c568412254"
+},
+{
+"path": "Meteor Blaster DX (USA).cht",
+"sha": "d852e02e711fac5b4b339cf6e5d369d1c2c336f2"
+},
+{
+"path": "Monster Lair (USA).cht",
+"sha": "cb1cf7d534c4ece2ef14787679713e579d7765b1"
+},
+{
+"path": "Mugen Senshi Valis - The Legend of a Fantasm Soldier (Japan).cht",
+"sha": "b23267522690231faa7629adac9fcde199423581"
+},
+{
+"path": "Mystic Formula (Japan).cht",
+"sha": "296285f59854677d2b74e4b1cc907abe1da424c5"
+},
+{
+"path": "Neo Nectaris (Japan).cht",
+"sha": "976c81fd5e031de3c4f608dd08a636cf1723bf3c"
+},
+{
+"path": "Pachio-kun - Warau Uchuu (Japan).cht",
+"sha": "69b93ae4910631bd0618da368ab48aecee718513"
+},
+{
+"path": "PopfulMail (Japan).cht",
+"sha": "d864d94bd0d2343e11f3874caebc84c434c9c6b4"
+},
+{
+"path": "Prince of Persia (USA).cht",
+"sha": "0e4c564243b8c1d4d30750755232235c37293ec2"
+},
+{
+"path": "Princess Minerva (Japan).cht",
+"sha": "c437cf6a21951e06adb7b4b0947ea99a8681ab4c"
+},
+{
+"path": "Psychic Storm (Japan).cht",
+"sha": "4bf097243fec06d25caba9c12a1d23291c034608"
+},
+{
+"path": "R-Type Complete CD (Japan).cht",
+"sha": "eaa91067c2f27317b023d256f827a6766912bcbd"
+},
+{
+"path": "Rally Championship (Japan) (FABT).cht",
+"sha": "f0311e2e76b83d6a5b2c24e5ed72d068c47460a6"
+},
+{
+"path": "Ranma 1-2 (Japan).cht",
+"sha": "35820c63e98b7533cca6620561c7a1867e7fa7df"
+},
+{
+"path": "Rayxanber II (Japan).cht",
+"sha": "00d06bdb52375edc5b253f7513f14af74a1d3eca"
+},
+{
+"path": "Red Alert (Japan).cht",
+"sha": "b1a9f4d39e4e89f9c9c4626632554a540156a268"
+},
+{
+"path": "Riot Zone (USA).cht",
+"sha": "1ca8d0ccd4a5e1ba6dd2f2ace589fad762962ea0"
+},
+{
+"path": "Seirei Senshi Spriggan (Japan).cht",
+"sha": "c65cf749e99b51f7a9e992d74e9eaa02b4079c3d"
+},
+{
+"path": "Shadow of the Beast (USA).cht",
+"sha": "b24f68653beb5322e27f823d5f1dc9fcf0f92bea"
+},
+{
+"path": "Shape Shifter (USA).cht",
+"sha": "57f64fd3c4285a38d78b8cceb736227a39f47484"
+},
+{
+"path": "Shin Megami Tensei (Japan) (Rev 1).cht",
+"sha": "1d0f1d32b8345679c09ee9bb6f7e97dc7a23b06a"
+},
+{
+"path": "Shin Megami Tensei (Japan) (Rev 2).cht",
+"sha": "1d0f1d32b8345679c09ee9bb6f7e97dc7a23b06a"
+},
+{
+"path": "Space Fantasy Zone (Prototype) (Japan).cht",
+"sha": "7c73fce94edd9ede7a08d3c2a129bd40f1bb5257"
+},
+{
+"path": "Space Fantasy Zone [Prototype][Backup] (Japan).cht",
+"sha": "03a2651e123db9a92a104f609654a61bf9502cb5"
+},
+{
+"path": "Splash Lake (USA).cht",
+"sha": "81e626667da6ba6120ba5dcee38c3fae7c9feaa7"
+},
+{
+"path": "Spriggan Mark 2 - Re Terraform Project (Japan).cht",
+"sha": "39b96919f8ff6d07064593a55735853f25ac7114"
+},
+{
+"path": "Star Parodier (Japan).cht",
+"sha": "dcebbd6309a7019e978cd5aa299908834bf0af02"
+},
+{
+"path": "Startling Odyssey II - Maryuu Sensou (Japan).cht",
+"sha": "189ae60a8cb93302bd107975e83104d4908d7a6b"
+},
+{
+"path": "Strider Hiryuu (Japan).cht",
+"sha": "810f0a070282203f65e47a4fb45abd20a3fb6a77"
+},
+{
+"path": "Summer Carnival '92 - Alzadick (Japan).cht",
+"sha": "c0a3e6857be2fa50cbf3026d9a2e3f2d365bb440"
+},
+{
+"path": "Summer Carnival '93 - NEXZR Special (Japan).cht",
+"sha": "0bbce58eb87b2a890ed08cf265d91313d2e70780"
+},
+{
+"path": "Super Darius (Japan) (Alt).cht",
+"sha": "be2810f0f27aac33a60c026e1ecc3c467bdec1fd"
+},
+{
+"path": "Super Darius II (Japan).cht",
+"sha": "065d1b96e37fe40b44e4de54a792201a72e53504"
+},
+{
+"path": "Super Raiden (Japan).cht",
+"sha": "1eaeb757886c0a92f86b1945d76a8d5c1f0cf689"
+},
+{
+"path": "SydMead's TerraForming (USA).cht",
+"sha": "f65661e2989e495f59b5a9ee896b1338c8ede986"
+},
+{
+"path": "Sylphia (Japan).cht",
+"sha": "aeb30d812dc1f545da81fd9a845be8f962393e5b"
+},
+{
+"path": "Tenchi o Kurau (Japan).cht",
+"sha": "3b8ae56c4efcbe048ccd2e28110e8b424ae2078e"
+},
+{
+"path": "Tengai Makyou - Deden no Den (Japan).cht",
+"sha": "858a5ea16cbf9bbf43244122ed5ee766ea987732"
+},
+{
+"path": "Travel Eple (Japan).cht",
+"sha": "d314a1ac240de4158bca2bee330216ebb5d808f1"
+},
+{
+"path": "Valis II (USA).cht",
+"sha": "94c37b64bc30e2952e4b2aef5ff56529bf454360"
+},
+{
+"path": "Valis III (USA).cht",
+"sha": "8ad0b6759c175b97c9fc5e3a3f9437d74cb6367e"
+},
+{
+"path": "Valis IV (Japan).cht",
+"sha": "367b9289051aba310f1e7b58cc0a9dcae1545f7d"
+},
+{
+"path": "Winds of Thunder (Japan).cht",
+"sha": "cd8031a247552ec3dc46e71bb0740cbb7fc2824e"
+},
+{
+"path": "Wonder Boy III - Monster Lair (Japan) (Rev 3).cht",
+"sha": "6b4d29b8325a43cf489fd04fda69cdf7b04c776c"
+},
+{
+"path": "Wonder Boy III - Monster Lair (Japan) (Rev 4).cht",
+"sha": "6b4d29b8325a43cf489fd04fda69cdf7b04c776c"
+},
+{
+"path": "World Heroes 2 (Japan).cht",
+"sha": "507f28923a9ca9c706ce55f2859411156e881848"
+},
+{
+"path": "Wrestling Universe - Fire Pro Joshi - Dome Choujo Taisen - Zenjo vs. JWP (Japan).cht",
+"sha": "2ed746a1bd5f3cfdcfcdad3e7c3f8fcfe5128c9b"
+},
+{
+"path": "Xak (Japan).cht",
+"sha": "83906002ed7954c76af7f4272c7aeb2026e0b848"
+},
+{
+"path": "Xak III - The Eternal Recurrence (Japan).cht",
+"sha": "4d18a6bb03cc5b82a3f788f1d545da751bfdd26e"
+},
+{
+"path": "Ys Book I & II (USA).cht",
+"sha": "9e274b7116534743dcf1eee6f41a2e4f454904f5"
+},
+{
+"path": "Ys III - Wanderers from Ys (USA).cht",
+"sha": "dc4404e82587d36e7b332b6aa36514c06ea99525"
+},
+{
+"path": "Yuu Yuu Hakusho - Yami Shoubu!! Ankoku Bujutsu-kai (Japan).cht",
+"sha": "50711ade2eec6f0f144e8ff9748d3fd16259daf2"
+},
+{
+"path": "Zero Wing (Japan).cht",
+"sha": "ddb3fb0e7a66d9b7e66d35a026203cfb508a8597"
+}
+]
+}

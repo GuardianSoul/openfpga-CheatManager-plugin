@@ -1,0 +1,744 @@
+{
+"tree": [
+{
+"path": "1942 (Japan).cht",
+"sha": "4f655c393639e0dc3844098b987008b07530bd92"
+},
+{
+"path": "3D Car Race (MSX Magazine 2003).cht",
+"sha": "424c84bfe0d82939b6db3d5f4420db3a92d5c2a6"
+},
+{
+"path": "Abu Simbel Profanation.cht",
+"sha": "9ad4ce177381d0d09e945603f1a2645f6f318e30"
+},
+{
+"path": "Aleste (Japan) (Demo).cht",
+"sha": "00ca7f48a0ba072f83a1e4235c6b096f678f993c"
+},
+{
+"path": "Aleste (Japan) (Disk).cht",
+"sha": "6bff7a1172287e6d8d47495132bfe8f934bb186e"
+},
+{
+"path": "Aleste (Japan).cht",
+"sha": "6f0506150565a322fb30c2999e1aa95a3b3e9147"
+},
+{
+"path": "Aleste 2 (Japan).cht",
+"sha": "2ba6a7f67127d2a2a823de03c60892109c05cdc9"
+},
+{
+"path": "Aleste Gaiden.cht",
+"sha": "a5ffb2c3268b999a88aec8e0e429737422d309c1"
+},
+{
+"path": "Andorogynus.cht",
+"sha": "e41247443456308052be7da5e99e05f95f0d1225"
+},
+{
+"path": "Arkanoid II - Revenge of Doh (Japan).cht",
+"sha": "967ebbe9f953a31c13790726cff2d7a1318c62fa"
+},
+{
+"path": "AshGuine - Densetsu no Seisenshi (Japan).cht",
+"sha": "fcf974d8e201c8760a9b8547aad2132bd341ba94"
+},
+{
+"path": "AshGuine Story II - Kokuu no Gajou (Japan).cht",
+"sha": "4e5d264d8efc7e1d0c01a100d7a669a54f53c265"
+},
+{
+"path": "AshGuine Story III - Fukushuu no Honoo (Japan).cht",
+"sha": "9a33e909f06e3629f3f91ed321494c6137c10a84"
+},
+{
+"path": "Astro Monsters.cht",
+"sha": "40a3cb3551813a28fa7489414cd03abb324988ca"
+},
+{
+"path": "Bacillus.cht",
+"sha": "0fd7cffb161853828c43f5ff727e05a1ae76bb34"
+},
+{
+"path": "Ball Out Special.cht",
+"sha": "955791af52c4f25c7243b641d441a74bc8493192"
+},
+{
+"path": "Bank Buster.cht",
+"sha": "b3e4ffbbaf951da82c81c95e82869b516b67f0d1"
+},
+{
+"path": "Barunba.cht",
+"sha": "f24c25f677c50717d80428ddabf7162e9a19a7c1"
+},
+{
+"path": "Bastard.cht",
+"sha": "7588ea0b41556455f9b57c7516c86a5810b02adf"
+},
+{
+"path": "Black Cyclon.cht",
+"sha": "98a006102a4b0e85941d792442f905bfe6110328"
+},
+{
+"path": "Black Jack Hentai.cht",
+"sha": "b8317dcb60232cf9d6402286ef7aeb04274fac0f"
+},
+{
+"path": "Blade Lords.cht",
+"sha": "2e094ec55f6a4c62b39a26ac472c4cab8306dc3f"
+},
+{
+"path": "Blue Warrior.cht",
+"sha": "0205d16ec87787f4344dd831138180981399cfb4"
+},
+{
+"path": "Bomb Jack (Promo).cht",
+"sha": "22485b622150b0e115af370c3981cd7403f2696e"
+},
+{
+"path": "Bomb Jack.cht",
+"sha": "d45217c1d6d7144ed6465e3ec28d2d24d27e0ca6"
+},
+{
+"path": "Bombaman (Demo).cht",
+"sha": "b4e4098e440ded3a8632f0dc7bd0c5bffe122f14"
+},
+{
+"path": "Bombaman.cht",
+"sha": "5a6ea2745a3b635185f2b2d27c7108b3f2ad930d"
+},
+{
+"path": "Bozo's Big Adventure.cht",
+"sha": "14001713141ef0c759184ac37e16652659b9d8c8"
+},
+{
+"path": "Breaker.cht",
+"sha": "fc2e7e06e4abeb39ae8f07179356712f7a7f1751"
+},
+{
+"path": "Bubble Bobble (Japan).cht",
+"sha": "ff86d855fc6637a7a0233363a8d92e69023371cd"
+},
+{
+"path": "Castle of Blackburn.cht",
+"sha": "e26731ee7c3f2bf1d0572d85a4e0ed58ceb6624e"
+},
+{
+"path": "Chap-kun's Ball-Toss Game (MSX Magazine 2003).cht",
+"sha": "5ff347ddd31bed456c7e0b2f0dfae6ed7e1df6b0"
+},
+{
+"path": "Chopper II.cht",
+"sha": "cb0d15aec3b3d21fdeb2574423185d070a5e924a"
+},
+{
+"path": "Chuka Taisen.cht",
+"sha": "0990a4aa667174f7ce2561efea53d0279dff824a"
+},
+{
+"path": "Contra (Japan).cht",
+"sha": "27a9e4737d224553d68953a35c36aaa1aeb1377e"
+},
+{
+"path": "Cosmic Sheriff.cht",
+"sha": "2c4c6c3f7cdad8b43b204d73f95e83bd48b32c3e"
+},
+{
+"path": "Crimson (Japan) (Disk).cht",
+"sha": "e75cf7c1db652a79caa059288c2a057236ebf572"
+},
+{
+"path": "Crimson (Japan).cht",
+"sha": "edc5c004d760fcda54116292a9c5a93c63ca2896"
+},
+{
+"path": "D-Dash.cht",
+"sha": "2e70cfeb9a2a9bed395db4cc6ec28ac6bdfede87"
+},
+{
+"path": "D.A.S.S..cht",
+"sha": "9332fbf4c95e647a1ed9c4d4a500d11afea5c572"
+},
+{
+"path": "Daiva Story 5 - The Cup of Soma.cht",
+"sha": "abfaf00e529675389008d46e72719e7be971e9ec"
+},
+{
+"path": "Darwin 4078 (Japan).cht",
+"sha": "7d1cb617e92805708405d7118da356d05923270a"
+},
+{
+"path": "Deep Forest (Japan).cht",
+"sha": "5d3aa6bc4e27d542fbec99942f6e661e4c27c3ee"
+},
+{
+"path": "Demon of the Dark Castle.cht",
+"sha": "6b40c5634eb6cdf2ed069d29671265c5c7e293c6"
+},
+{
+"path": "Dizzy (Promo 1).cht",
+"sha": "4cb4442334fe41ef2d65cd0f47b0685bc8519b19"
+},
+{
+"path": "Dizzy (Promo 2).cht",
+"sha": "451897d1859d8373592339bc876933529f8d5f65"
+},
+{
+"path": "Dizzy.cht",
+"sha": "9586ba5263b81a41aefdc51a1005807a6370b681"
+},
+{
+"path": "Dragon Buster (Japan).cht",
+"sha": "ef36749c661661cf6c516e2f245628551feb87e9"
+},
+{
+"path": "Dragon Knight.cht",
+"sha": "6fb2b026d7ec84ce84fadf3fcbab8c3245016b81"
+},
+{
+"path": "Dragon Quest (Japan).cht",
+"sha": "26a32346000a123825c93c6c103bad6181b0851f"
+},
+{
+"path": "Dragon Quest II (Japan).cht",
+"sha": "c2e252773140c3b464ac3b7e43e09fb442b0481f"
+},
+{
+"path": "Dragon Slayer IV - Drasle Family (Japan).cht",
+"sha": "73e73992c25cb665591d9d941b17357491496f13"
+},
+{
+"path": "Dragon Slayer VI - The Legend of Heroes.cht",
+"sha": "997e1187fb42400606cb55591711b162b6c819a1"
+},
+{
+"path": "Druid (Japan).cht",
+"sha": "a32d8bcc1a5f541d59b7b5192da8cf091a316f85"
+},
+{
+"path": "Eggerland 2.cht",
+"sha": "b1937a44fca7323d34b8134453fa3cfa93b8460c"
+},
+{
+"path": "Eidolon, The (Europe).cht",
+"sha": "6b0e47910ae85906a5655a24f89ae77a1761fa2f"
+},
+{
+"path": "Eindeloos.cht",
+"sha": "8ef377164d56ec5f742eec7020440434a7592454"
+},
+{
+"path": "Exterlien.cht",
+"sha": "e9de897af22e70dc0a6f869d9c742f9c3162118c"
+},
+{
+"path": "Exterminator.cht",
+"sha": "369ed8ea35db3dca7734ca5d0a70552760b44dcf"
+},
+{
+"path": "F1 Douchuuki - F1 Travel Journal.cht",
+"sha": "47e14a6e7850a785dd17691102c4a28cfc643c8a"
+},
+{
+"path": "F1-Spirit.cht",
+"sha": "d01bfda9a202bf12ecbc5057812c8cb992f24c52"
+},
+{
+"path": "Famicle Parodic (Japan).cht",
+"sha": "3838908149405717ac666fd008ec6505075225e5"
+},
+{
+"path": "Famicle Parodic 2.cht",
+"sha": "7acf689c95f2ddecbf55de9c927667ecb69f42d6"
+},
+{
+"path": "Family Boxing.cht",
+"sha": "1c08443af71b4fcea91871da2f7fa114718d5308"
+},
+{
+"path": "Fantasy Zone 2.cht",
+"sha": "194560a4c996dd6c86b10b714f0fca278b4f427b"
+},
+{
+"path": "Feedback.cht",
+"sha": "6f453e56ca0f688f595ecc7f13e671eeb7c0be71"
+},
+{
+"path": "Final Fantasy.cht",
+"sha": "9ace7b3aa91c0d6cff55a52e56a6e2ed8f680d9f"
+},
+{
+"path": "Firebird.cht",
+"sha": "92b21c15e0bebbad6eca2d30a7e8efb81cd97365"
+},
+{
+"path": "Frantic.cht",
+"sha": "253b66c86173052eaea6b6d85c162871b4a1bb9c"
+},
+{
+"path": "Fray in Magical Adventure.cht",
+"sha": "e8582a6caba564d75793447a5abedbc92648cde9"
+},
+{
+"path": "Ganbare Goemon! - Karakuri Douchuu (Japan).cht",
+"sha": "e6e3bee913b423e8b1ecde964fa103c40e0b1d1d"
+},
+{
+"path": "Garbage Man (Promo).cht",
+"sha": "d83caf5e90691eef64bd3635b35a7f08034749d3"
+},
+{
+"path": "Garbage Man.cht",
+"sha": "1b05b20f3ce180b1386f8cf645e39a3cc0406c90"
+},
+{
+"path": "Garyuu Ou (Japan).cht",
+"sha": "f46a0dd50a840c286b2ce97640f34b7a8dbd6ba6"
+},
+{
+"path": "Gekitotsu Pennant Race.cht",
+"sha": "28b768a2ccce9893e54f5b8469090bb68c758a70"
+},
+{
+"path": "Girly Block (Japan).cht",
+"sha": "d269c0fe04a753daa7c64479ee3c8a2a948c6f2d"
+},
+{
+"path": "Golvellius 2.cht",
+"sha": "cc6602c8e44b5a84804c700877600ea3b714a5f3"
+},
+{
+"path": "Goody.cht",
+"sha": "989556aa1b3d7a45be6f3796c88b11f988abcd58"
+},
+{
+"path": "Gradius - Nemesis (SCC).cht",
+"sha": "1252d10a197321426db4084e7b3dbec9c0ac9e2a"
+},
+{
+"path": "Gradius 3 - Nemesis 3.cht",
+"sha": "a99cb44d5b8b8afb11433f555b68c620b1760a84"
+},
+{
+"path": "Gryzor.cht",
+"sha": "9e2df0950d5fa414954cac53e3ce97d7d7067ea5"
+},
+{
+"path": "Guru Logic.cht",
+"sha": "18a9d933ba489570ed8ff330123f9632293c08d5"
+},
+{
+"path": "Herzog.cht",
+"sha": "bcbdd49acfc8720f4eddb7f082e0c299694a5075"
+},
+{
+"path": "Higemaru Makai Shima - Nanatsu no Shima Daibouken (Japan).cht",
+"sha": "75479d96eddb562f94b2403cb806aacd9a9f6a92"
+},
+{
+"path": "Hole in One Special (Japan).cht",
+"sha": "6c41da0bcab3a1dc2922e61726098a1318cf2a04"
+},
+{
+"path": "Hydefos.cht",
+"sha": "1d55c8d0ba37b67e78477d166e3ce1843853c56f"
+},
+{
+"path": "Hydlide (Japan).cht",
+"sha": "388e1c88dea2cb4880961462c907e82f5c44058f"
+},
+{
+"path": "Ikari Warriors.cht",
+"sha": "22b69c4a233c58c8996ddadb7266f1d1f3d726c1"
+},
+{
+"path": "Illusion City.cht",
+"sha": "b96a6e237f306a73cf5970a20707e1ecc485bc21"
+},
+{
+"path": "Inindo - Way of the Ninja.cht",
+"sha": "cabd73d0945cf3e2c568b7fff5ffb3c50629a7c5"
+},
+{
+"path": "Kiki Kaikai (Japan).cht",
+"sha": "dce6a104f101e8cb6cb77a6e1bd3db3baaf4e702"
+},
+{
+"path": "King Kong 2.cht",
+"sha": "72c37a88cf5578a01ee1eeb49f6d8bdaa5205c12"
+},
+{
+"path": "Large Hill Jump (MSX Magazine 2003).cht",
+"sha": "eaf293c54b6ed552c63072829f6a28454ad47507"
+},
+{
+"path": "Laydock 2 - Last Attack.cht",
+"sha": "2f66c74f0bb126fdcb6ac82b0af66847dcd040e5"
+},
+{
+"path": "Laydock.cht",
+"sha": "645c8cbffa34cbd2db4160f4e6782e95076a0411"
+},
+{
+"path": "Leather Skirts.cht",
+"sha": "420ae90e68d8cfe3d210f7ff29bb7ca23aea145d"
+},
+{
+"path": "Legendly Nine Gems.cht",
+"sha": "950d4511fa788d083cd18064f1c84ea898f0068f"
+},
+{
+"path": "Lick and Mick Adventure.cht",
+"sha": "6e514a21b2596d9933b039f2b0c4bac462a5af40"
+},
+{
+"path": "Life Game (MSX Magazine 2003).cht",
+"sha": "22a94c7375701877768498c2b97e1d8c8549fc53"
+},
+{
+"path": "Lupin Sansei - Babylon no Ougon Densetsu (Japan).cht",
+"sha": "0a8a7b6563435385868f58433fb0eeef82cc2f26"
+},
+{
+"path": "Lupin Sansei - Cagliostro no Shiro (Japan).cht",
+"sha": "d2658414066c293d5b700d8f39efa8de74eb1ac5"
+},
+{
+"path": "MKID - Action Promo (Egypt Stage).cht",
+"sha": "e1aeb73714f6ef5f2617b7fd89942a9e7a16dfa4"
+},
+{
+"path": "MKID - Puzzle Promo (Egypt Stage).cht",
+"sha": "063761883207772dbe16a8a468f27a13c838f81a"
+},
+{
+"path": "Mad Rider (Japan).cht",
+"sha": "12a6af530ba00b365e28f062e29a8ffb3de6a216"
+},
+{
+"path": "Madoushi Lulba - Episode I.cht",
+"sha": "d439e7bd27e90641abcad55a9bfbfdb3f975f27d"
+},
+{
+"path": "Magnar.cht",
+"sha": "aec2dfee840165bf0ffec090f2e2052f14f688ff"
+},
+{
+"path": "Malaya no Hibou (Japan).cht",
+"sha": "5d80443eb3e4e14fe0422f06a5555b3d3b48a1b6"
+},
+{
+"path": "Metal Gear (Japan).cht",
+"sha": "161439bb97fed9b26def473fa4bccc13f0e4fd55"
+},
+{
+"path": "Metal Gear 2 - Solid Snake (Japan).cht",
+"sha": "2976b41a94070dbf8a12af0982e6827cbbcfd43f"
+},
+{
+"path": "Mirai (Japan).cht",
+"sha": "f767d1a48f1030a013495b82c2d582fcc51ddc0e"
+},
+{
+"path": "Modern Air Combat (MSX Magazine 2003).cht",
+"sha": "bb64cfa3517c629da3df09037d8339660a4d2784"
+},
+{
+"path": "Mon Mon Monster.cht",
+"sha": "11b6dbb92474c8986cddd6eddb3178f9a4bda86d"
+},
+{
+"path": "Mouse Games.cht",
+"sha": "5f60b003ec6d01df9518c2b8bc9341ec5ba10b8a"
+},
+{
+"path": "Mr. Ghost.cht",
+"sha": "f7b6fb64d3acf5e23ea4a8139c5c4bfb4df37486"
+},
+{
+"path": "Nosh.cht",
+"sha": "6afa7c588af76506991ca4a346631adfea1f6dc0"
+},
+{
+"path": "Nyancle Racing.cht",
+"sha": "834156c8aad27cf7d427a1d931e01aaa6c7061a0"
+},
+{
+"path": "Out Run (Japan).cht",
+"sha": "01220e0b4994e36f92809a48734b1108a5ed5bb1"
+},
+{
+"path": "Pac-Mania (Japan).cht",
+"sha": "1a480f5e0519f1bf7771797af826797d01257513"
+},
+{
+"path": "Pachi Pro Densetsu (Japan).cht",
+"sha": "d6c73cee2968588edcbab7c4912b757a99f0ef88"
+},
+{
+"path": "Panic Shoot.cht",
+"sha": "3d26c38dab1ab8ed3c25bf18ffca4859e4c35949"
+},
+{
+"path": "Peach Up #1 - Quiz.cht",
+"sha": "296d92e77f5111c6234d39b0b9f3f20cbdc8ca59"
+},
+{
+"path": "Penguin-kun Wars 2 (Japan).cht",
+"sha": "dd99a7b2ea852960b8eb0ac5774b8b6c3c9fce9e"
+},
+{
+"path": "Point Crisis.cht",
+"sha": "eb0fb55dfd10f30f246513b9575f0e5d20377738"
+},
+{
+"path": "Predator (Japan).cht",
+"sha": "7c845f363739437ce4a368ce42ffda67f9b15784"
+},
+{
+"path": "Princess Maker.cht",
+"sha": "17f01a8a3cbb796f6d5f5fdd965074190a69feb7"
+},
+{
+"path": "Project A2 - Shijousaidai no Hyouteki (Japan).cht",
+"sha": "49a7cf8d625da5152d475c6da61baf58791c0081"
+},
+{
+"path": "Psycho World.cht",
+"sha": "7dee4c8a834e3194be05bdfb56cf8738fb47044d"
+},
+{
+"path": "Pumpkin Adventure III - Hunt for the Unknown.cht",
+"sha": "3e996a9e0d3a516af97d895f421c195bae09869e"
+},
+{
+"path": "Quinpl (Japan) (Disk).cht",
+"sha": "787c1a79b03cf8d33e4a9e2fe17d70aff33d01ad"
+},
+{
+"path": "Quinpl (Japan).cht",
+"sha": "f9436b594368cb0da411f0de30eb84b5a6a4fecd"
+},
+{
+"path": "Rastan Saga (Japan).cht",
+"sha": "2b912479d546b3497f93fafc030cd4a4801379db"
+},
+{
+"path": "Replicart (Japan).cht",
+"sha": "c3626aa999a25871b4266a6c807b93779532ad43"
+},
+{
+"path": "Rescue the Planet (MSX Magazine 2003).cht",
+"sha": "32b9dca4080cea4abc41cd24320ca0fbf5719f2a"
+},
+{
+"path": "Return of Jelda (Japan).cht",
+"sha": "4f1579a67243e24fd1e6c4855189fcd46b4ab665"
+},
+{
+"path": "Rune Master.cht",
+"sha": "1a483e89b45b4ce2d30c7a984fd15c704a32fbb5"
+},
+{
+"path": "Rune Worth.cht",
+"sha": "5d4f1967ed6cb4ffe00233dd809ee11342e71ac6"
+},
+{
+"path": "SD Snatcher.cht",
+"sha": "896ce8bf7da0c2ec1109a3e558ba03f2d9ce272c"
+},
+{
+"path": "Sa-Zi-Ri.cht",
+"sha": "8af2d3d3f2bcda51682e5bd65ebd6407866eddda"
+},
+{
+"path": "Scramble Formation (Japan).cht",
+"sha": "1f6b440d8fa4b55729656877ee2add917a7187cc"
+},
+{
+"path": "Seikima II Special.cht",
+"sha": "8c70301b093b9ee8ab305226ad383f9def3fe4ac"
+},
+{
+"path": "Shoot the Flying Windows.cht",
+"sha": "694edba015af8737058407668283343c9d24c1e2"
+},
+{
+"path": "Silviana.cht",
+"sha": "b793d59abc725755a033bbaa6a57cefe0ee2faac"
+},
+{
+"path": "Sonyc.cht",
+"sha": "2e8dca439fdc9d4f3d663ebaa2f45c434aa0d065"
+},
+{
+"path": "Space Manbow (Japan) (Wii U Virtual Console).cht",
+"sha": "3e5d6adfee7272f2384585050de41142ddacb9e9"
+},
+{
+"path": "Strategic Mars (Japan).cht",
+"sha": "673c0fdc4208d516b61836952768fef41e3ed970"
+},
+{
+"path": "Street Neo Fighter II - The World Warrior.cht",
+"sha": "55a3d7754df9f864394020fec42f75962f7d040f"
+},
+{
+"path": "Super Cooks.cht",
+"sha": "206df03e4e7d9d37a4d74cfc2a63a8e78635e73c"
+},
+{
+"path": "Super Rambo Special (Japan).cht",
+"sha": "318ae9f15de7d907094bedb3d7cde21d77f3a3a6"
+},
+{
+"path": "Super Runner (Japan).cht",
+"sha": "37446db37df7a2a1b14ce906a4d3005761b55178"
+},
+{
+"path": "Super Tritorn (Japan).cht",
+"sha": "a8b6929d344bae84cd949e7537ed6edeb8d8af44"
+},
+{
+"path": "T.N.T..cht",
+"sha": "045597f1ac41b77fbe2f53ca345146d53c005447"
+},
+{
+"path": "Tanuki Wars (MSX Magazine 2003).cht",
+"sha": "6422275e32a8952ccf2531fe12e02e7830ebba9f"
+},
+{
+"path": "Teenage Mutant Hero Turtles.cht",
+"sha": "ad4727c6d6d5cafdfc406bd2398c756f7a37e539"
+},
+{
+"path": "Tengoku Yoitoko (Japan).cht",
+"sha": "609bfabb6d9bd62397d1ae3404b02a71f7be1d4b"
+},
+{
+"path": "Tennis (MSX Magazine 2003).cht",
+"sha": "f9641c4f0419d2edd4ab04d2eae8b3f5640dc028"
+},
+{
+"path": "Testament.cht",
+"sha": "aabc95bdaa4a27b8b88cd096208f3d2df7b610eb"
+},
+{
+"path": "Tetris (Japan).cht",
+"sha": "2bad99462bff5d6f8bba670c7ff0111f93f95a72"
+},
+{
+"path": "The Adventure of Randar III.cht",
+"sha": "eaee6f7742513cdc309540e40c0a6b65a64936ac"
+},
+{
+"path": "Treasure of Usas, The (Japan, Europe) (En).cht",
+"sha": "947c37f34799b7d94c74d300c62959eddc050dbf"
+},
+{
+"path": "Turtle Mania - Demo.cht",
+"sha": "c7ae2f5294b75da27cd51e7e8887e5300abd9c40"
+},
+{
+"path": "Ultra Beigoma (MSX Magazine 2003).cht",
+"sha": "3f417a56ba8554b1a87cde2bb9653a55fe329eda"
+},
+{
+"path": "Undeadline.cht",
+"sha": "605413d18767db7a75dd6912c1e768c1c6826689"
+},
+{
+"path": "Uoo-Kun's Kakurenbo Game (MSX Magazine 2003).cht",
+"sha": "24b8805e34efc8bf24cfa05e8fcbafb868f41b9f"
+},
+{
+"path": "VSCREEN Platform Game (Demo).cht",
+"sha": "d8dbae353c4fab2071af752699ff88d575829e26"
+},
+{
+"path": "Valis - The Fantasm Soldier II.cht",
+"sha": "610b112276bd728ec8a7c84b0fcddfd25f06d7dd"
+},
+{
+"path": "Vampire Killer (Japan, Europe) (En).cht",
+"sha": "1c5224b0f68ccfc2966927782cd361ecb4718900"
+},
+{
+"path": "War of the Dead.cht",
+"sha": "2379dc0ac02c09e8e4d892c54d93e5889df8f710"
+},
+{
+"path": "Wings of Arguis.cht",
+"sha": "3d74c7804e0a93d781ca4f3dc0b396f91dbd21c1"
+},
+{
+"path": "Woody Poco (Japan).cht",
+"sha": "2183c89d7a641d8136d3e3bb6d575773422f122d"
+},
+{
+"path": "XYZ - Zukkoke Yajikita Onmitsudoutyuu.cht",
+"sha": "cfddf763927003e3dc6b20d96d77edca570d0344"
+},
+{
+"path": "XZR - Idols of Apostate.cht",
+"sha": "ab352b641b9a42b1939bde095bc7a26e027c9a42"
+},
+{
+"path": "XZR II - Final Chapter.cht",
+"sha": "6ff88d0c1c54ed808d036211548943d40f8d8386"
+},
+{
+"path": "Xak - The Art of Visual Stage.cht",
+"sha": "a5b85b2ecddd1353d0df046df0b7cb511117203f"
+},
+{
+"path": "Xak II - Rising of the Red Moon.cht",
+"sha": "a29cc8f8da2cf1ce53da32d01be650c85c0eb5d2"
+},
+{
+"path": "Xevious - Fardraut Saga (Demo 1).cht",
+"sha": "ad61d6cbcf5ad41431721a9aaa784cd951a5f345"
+},
+{
+"path": "Xevious - Fardraut Saga (Demo 2).cht",
+"sha": "4ecfde4c1ac645cac62bcb129345ecb66a9dc467"
+},
+{
+"path": "Xevious - Fardraut Saga (Japan).cht",
+"sha": "8e9522bacb8a9d0340d383892e7fa9e14fa6b849"
+},
+{
+"path": "Yaksa (Japan).cht",
+"sha": "b116d6b711dda69716b1cf65e4b0361de45eeaaa"
+},
+{
+"path": "Youma Kourin - Ninja Dexter.cht",
+"sha": "db13be71993ee33336b08b7d1a3eac341a09c136"
+},
+{
+"path": "Ys I - Ancient Ys Vanished.cht",
+"sha": "da4adf6108ff7e77eec3ff72a9677e7ffd4bb8e1"
+},
+{
+"path": "Ys II - Ancient Ys Vanished - The Final Chapter.cht",
+"sha": "51930c829d2ddb3be4b0f745d61c9c82ad1855ac"
+},
+{
+"path": "Ys III - Wanderers from Ys.cht",
+"sha": "951e666750d1439cd738d43ae9421bd115d61c1c"
+},
+{
+"path": "Zanac Ex (Japan).cht",
+"sha": "be1c809f43762d333bcabaad35b35685cb4f14cd"
+},
+{
+"path": "Zombie Hunter (Japan).cht",
+"sha": "0c9c919a23776b1fad9ff77ed07d2dca287493b6"
+},
+{
+"path": "Zukkoke Yajikita Onmitsu Douchuu (Japan).cht",
+"sha": "43567f7482420f4f8b80fe02f2004567354ceaa4"
+}
+]
+}

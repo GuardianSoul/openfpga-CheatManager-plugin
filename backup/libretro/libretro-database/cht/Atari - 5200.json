@@ -1,0 +1,432 @@
+{
+"tree": [
+{
+"path": "Ae.cht",
+"sha": "1bc0a85ab945e17dea29e6a04e5f100e9bed11ac"
+},
+{
+"path": "Analog Classics.cht",
+"sha": "564bb116e32505e4ddc988e4808c65d1938ae59e"
+},
+{
+"path": "Asteroids (Rumbles).cht",
+"sha": "5d802be7089159cdfd777c009b0b7a5ff152aec1"
+},
+{
+"path": "Asteroids-Vectoredition(Rumbles).cht",
+"sha": "5acd3694df7544a4e8534e534e877660037560ce"
+},
+{
+"path": "Asteroids-Vectoredition.cht",
+"sha": "ba1d709a32c426324650191703f20fb7b3dce70a"
+},
+{
+"path": "Asteroids.cht",
+"sha": "ba1d709a32c426324650191703f20fb7b3dce70a"
+},
+{
+"path": "Astro Chase (USA) (Rumbles).cht",
+"sha": "79726ec4a0d8ea7e317e1db7b339a12c4c9e3698"
+},
+{
+"path": "Astro Chase (USA).cht",
+"sha": "710e3c5a2317a86e0f38734496601447f3c504da"
+},
+{
+"path": "Battlezone.cht",
+"sha": "d1926e04b1d3e3284672773efed9259c77ad4e4c"
+},
+{
+"path": "Beamrider (USA) (Rumbles).cht",
+"sha": "fcbcbca7b75734c11e31c4330ff5ead97177882e"
+},
+{
+"path": "Beamrider (USA).cht",
+"sha": "a2a07108cc56519a67d7aa70c2e71946ab4ebdb6"
+},
+{
+"path": "Beef_Drop Demo (Rumbles).cht",
+"sha": "ae9efa268c67ba1c5509251d72e251a0a4e3597c"
+},
+{
+"path": "Beef_Drop Demo.cht",
+"sha": "e47f8610a5a7193d6750be9bb8e8aedede04d6c2"
+},
+{
+"path": "BerZerk (USA).cht",
+"sha": "eed1e7cce28283ded632c0259bf26f971122fbb5"
+},
+{
+"path": "Blaster (Rumbles).cht",
+"sha": "b4a6281738858724e554e448380485d5fab662e3"
+},
+{
+"path": "Blaster.cht",
+"sha": "bdce182f5f3afff25c7d39082b96c3b0dd844080"
+},
+{
+"path": "Blue Print (USA).cht",
+"sha": "e3cb962e087d80b55b6d4452eea2fc14bd896816"
+},
+{
+"path": "Buck Rogers - Planet of Zoom (USA).cht",
+"sha": "9b657050c713373b7d4ea2f1f2139cb0059249f0"
+},
+{
+"path": "Buried Bucks.cht",
+"sha": "ca120c51d23ac721de6fe53ce19e270a149b00f9"
+},
+{
+"path": "Captain Beeble (Rumbles).cht",
+"sha": "5cfe42ae9c710e66eeb9c39da00f1151110df5cf"
+},
+{
+"path": "Captain Beeble.cht",
+"sha": "f881e663d2fdf8ba149a00897fc61da35e787269"
+},
+{
+"path": "Carol Shaw's River Raid (USA) (Rumbles).cht",
+"sha": "2f71a84cda8e5e305f41d6ec9e56f3b76b2e6bed"
+},
+{
+"path": "Carol Shaw's River Raid (USA).cht",
+"sha": "f16416e1ea69e4711a443a07aa6c56e03c6454d9"
+},
+{
+"path": "Castle Blast (USA).cht",
+"sha": "aca61ab20e0a6160a5f12f5f65112d9e66b007bf"
+},
+{
+"path": "Caverns Of Mars (Rumbles).cht",
+"sha": "ddaaefea35436b8946d72d74aab563100c5b365c"
+},
+{
+"path": "Caverns Of Mars.cht",
+"sha": "71c17a25b676e00150e1a849966821adefcfbfda"
+},
+{
+"path": "Centipede (USA).cht",
+"sha": "3de3a22e3f4fb798ac0571ebc1a2b1e1a9824a26"
+},
+{
+"path": "Choplifter! (USA).cht",
+"sha": "84a6ac79ef74c8dc822414fe79bdfbf4dcd2d669"
+},
+{
+"path": "Congo Bongo (USA).cht",
+"sha": "a2777bba9509d5c96725e7fa5fd937fc95b04b05"
+},
+{
+"path": "Countermeasure (USA).cht",
+"sha": "90a2a72f8b86e4f00561d7e0a0056ece04c58fa1"
+},
+{
+"path": "Crystal Castles.cht",
+"sha": "015baf7a039d07975103d8cebfec4f846f613b7f"
+},
+{
+"path": "Defender (USA) (Rumbles).cht",
+"sha": "dabcb8a11971fd2416634bfde42a08acf890d69e"
+},
+{
+"path": "Defender (USA).cht",
+"sha": "fb37e115edf910beaec22cebcc5375a89bfda772"
+},
+{
+"path": "Dig Dug (USA).cht",
+"sha": "0bbc2ac757f392c58c9b28ba0e4a3e71518f535e"
+},
+{
+"path": "Donkey Kong Jr.cht",
+"sha": "cff2d62666dfdfd25e66c995d62cf0c5e2f8fa7f"
+},
+{
+"path": "Donkey Kong.cht",
+"sha": "daa1fee8bdb2a4817bf7310aaf8712b8ebc5d155"
+},
+{
+"path": "Forbidden Forest - Slinky.cht",
+"sha": "d81a1433b9b13ea8c131aa94c58449a8d87cd256"
+},
+{
+"path": "Frisky Tom.cht",
+"sha": "ce562ac4e5455c463e326e28c8725e856c643abf"
+},
+{
+"path": "Frogger (USA) (Rumbles).cht",
+"sha": "eee768b78ece6a64589da639e5849ec761623872"
+},
+{
+"path": "Frogger (USA).cht",
+"sha": "35594d0024a0d92354f2c1f91c5b28b1154fd77e"
+},
+{
+"path": "Frogger II - Threeedeep! (USA) (Rumbles).cht",
+"sha": "4d3f775d386b3143c79c5b3b43692461547f9e8c"
+},
+{
+"path": "Frogger II - Threeedeep! (USA).cht",
+"sha": "aff27d9d02f81ca9cd1b7c478848953e90d5f0ce"
+},
+{
+"path": "Galaxian (USA).cht",
+"sha": "f5ae47af1fcbbdaa327c9179e1416ccac5cb6344"
+},
+{
+"path": "Gorf (USA).cht",
+"sha": "e2899eda67c15a266de9fc72a4a2887a0b7a71d8"
+},
+{
+"path": "Gremlins (USA) (Rumbles).cht",
+"sha": "ed334bd7b7be6c122f85bba3795369f4016ccb77"
+},
+{
+"path": "Gremlins (USA).cht",
+"sha": "eaa71e109815f9a4a6dad8e8353b43ac72d3ceda"
+},
+{
+"path": "Gyruss (USA).cht",
+"sha": "4203a3d4b0c1ce1482edd117dcf86c50c947536e"
+},
+{
+"path": "H.E.R.O. (USA) (Rumbles).cht",
+"sha": "f15af07931948ca7ca14b7a9165eeb68941f4373"
+},
+{
+"path": "H.E.R.O. (USA).cht",
+"sha": "dcf01f066963fab6a15e22f9a1a2a75003323737"
+},
+{
+"path": "James Bond 007 (USA).cht",
+"sha": "9002d02ce13c5d343ee0e01506a91808fb00cbf0"
+},
+{
+"path": "Joust (USA) (Rumbles).cht",
+"sha": "f21c935e324ce6dcce98ee67d4ecc71870a074da"
+},
+{
+"path": "Joust (USA).cht",
+"sha": "15dd3ef8a1ddb876c84c66551f5d6f621f626d02"
+},
+{
+"path": "Jr Pac-Man.cht",
+"sha": "d3adbca3eeecb01e853a030289a633eac5e980a7"
+},
+{
+"path": "Jumpman Junior.cht",
+"sha": "a059ea5dcedf94d96755f99e8ea9b5f1d09ec8fd"
+},
+{
+"path": "Jungle Hunt (USA).cht",
+"sha": "9bb215547abcbb205f70db550d490b6da29348ac"
+},
+{
+"path": "K-Razy Shoot-Out (USA).cht",
+"sha": "c49b68c8d473a2213943eba6804fb8dc9b94477d"
+},
+{
+"path": "Kaboom! (USA).cht",
+"sha": "74df5260bfd87b8416b7b79fa3590a4ea5518113"
+},
+{
+"path": "Kangaroo (USA) (Rumbles).cht",
+"sha": "c17315d07586a7c4d027e9e7f7208397026b2419"
+},
+{
+"path": "Kangaroo (USA).cht",
+"sha": "7f76069a373cf1523e7461e0d35432f02c3059d2"
+},
+{
+"path": "Keystone Kapers (USA) (Rumbles).cht",
+"sha": "016e7a620eaae5f201df68611ea1fa653d8f19ec"
+},
+{
+"path": "Keystone Kapers (USA).cht",
+"sha": "c1f7999bcf8d078de9fdddf2434120d9f1930528"
+},
+{
+"path": "Mario Bros. (USA).cht",
+"sha": "d0d069f8679b7222a43feff51550f13eb7659a58"
+},
+{
+"path": "Meebzork (Rumbles).cht",
+"sha": "582db0546e2a6f671138f82d74e001c60ca285d2"
+},
+{
+"path": "Meebzork.cht",
+"sha": "c505c8fc57ae29070dd04bbce44ca62c14d1d0e9"
+},
+{
+"path": "MegaMania (USA).cht",
+"sha": "55e70441a3c736db12d59bc2cf7567a99bd03a32"
+},
+{
+"path": "Meteorites (USA) (Rumbles).cht",
+"sha": "625542f335daf59f9bc0c81e0b5b8c4ac12007d1"
+},
+{
+"path": "Meteorites (USA).cht",
+"sha": "b06b90d68b4201d8d95fe82365a4d696d678fefa"
+},
+{
+"path": "Millipede.cht",
+"sha": "f941c75b03fb90d10f0ea309fccb48cda52e58aa"
+},
+{
+"path": "Miner 2049er Starring Bounty Bob (USA) (Rumbles).cht",
+"sha": "ebe3b675bdaf82fc1a3755b36be0d8104cc1785b"
+},
+{
+"path": "Miner 2049er Starring Bounty Bob (USA).cht",
+"sha": "f149014297b8314a7fca839a6ba423c40b095fd7"
+},
+{
+"path": "Montezuma's Revenge - Featuring Panama Joe (USA).cht",
+"sha": "1cf96885256b22cc08707f1faa0291fe543ef17f"
+},
+{
+"path": "Moon Patrol (USA).cht",
+"sha": "d7a2c97656a60107dfc0319e6ba18e02e48f4f15"
+},
+{
+"path": "Mountain King (USA).cht",
+"sha": "79a3fdcfbf833e2a9de0c71ffc09237bb0121d05"
+},
+{
+"path": "Mr. Do!'s Castle (USA).cht",
+"sha": "1e02af3e8df7ecb4451d71590e776983706c5df1"
+},
+{
+"path": "Ms. Pac-Man (USA).cht",
+"sha": "b51edc258b57e9b66016ff9d0ae5e84f5d617eac"
+},
+{
+"path": "Pac-Man (USA) (Rumbles).cht",
+"sha": "12d51d438fb49b44a1f1a27f8bec03b8102d37c6"
+},
+{
+"path": "Pac-Man (USA).cht",
+"sha": "5c13ad2bdc38928c3304f71bad5eb1c5ef6a8e32"
+},
+{
+"path": "Pengo (USA).cht",
+"sha": "ad3472395719bb19436fc207022758d4e33363be"
+},
+{
+"path": "Pitfall! (USA).cht",
+"sha": "9aa0ca1b0230f0681633fedcf23ac873ee704e20"
+},
+{
+"path": "Popeye (USA).cht",
+"sha": "740a52b9a649de09354bcd44fde30c42b7685675"
+},
+{
+"path": "Preppie.cht",
+"sha": "8c6c39ac5c406cd2b0227d6682de4a4ae36ed879"
+},
+{
+"path": "Q-bert (USA).cht",
+"sha": "53cb11535ae5fb8615f7fcb3b6c09d9d8ab9d192"
+},
+{
+"path": "QIX (USA).cht",
+"sha": "7ed13bdaf6fddc51df82ab18cb57309dc6961b0c"
+},
+{
+"path": "Quest for Quintana Roo (USA).cht",
+"sha": "215edfd675a9414cb98ea15fc01c590d01261a91"
+},
+{
+"path": "Robotron 2084 (USA).cht",
+"sha": "55520d815809434a9ac18581a62021e74ab7e057"
+},
+{
+"path": "Satans Hollow (Rumbles).cht",
+"sha": "658520e53e3029dad787c730602f33dfc05691a7"
+},
+{
+"path": "Satans Hollow.cht",
+"sha": "9dfde5449db3c82e9d7a7f9f1c5316b790ae7c27"
+},
+{
+"path": "Space Dungeon (USA).cht",
+"sha": "6d55f4718924c93e8fe21c34eb3e15aae8cbdd91"
+},
+{
+"path": "Space Invaders (USA).cht",
+"sha": "7e3c7a72e80cc1b0cea4e918b60e67e432452391"
+},
+{
+"path": "Spy Hunter.cht",
+"sha": "dc83c1b724fc2c4fd169982b76c092fe35129d6f"
+},
+{
+"path": "Star Trek - Strategic Operations Simulator (USA) (Rumbles).cht",
+"sha": "c678e0756e64c3355280e71165353e1eeef2588d"
+},
+{
+"path": "Star Trek - Strategic Operations Simulator (USA).cht",
+"sha": "63018b8dfca4c4b1525f240f4c7c23a0433d56ec"
+},
+{
+"path": "Star Wars - Return of the Jedi - Death Star Battle (USA).cht",
+"sha": "0f7744d43195cde27c36d32772a90526b0b70f5e"
+},
+{
+"path": "Star Wars - The Arcade Game (USA) (Rumbles).cht",
+"sha": "7f3c7bab02d58f234fce81f8e77e692e8456a41c"
+},
+{
+"path": "Star Wars - The Arcade Game (USA).cht",
+"sha": "e05ff0565a4498c458b3d06f555b6ce0c2a8b4eb"
+},
+{
+"path": "Stargate (Rumbles).cht",
+"sha": "590ecd0a844015e88b4530ef566b1765873db898"
+},
+{
+"path": "Stargate.cht",
+"sha": "a66e5a6dd3e8462eee6c5e0311086a7e8e0c6656"
+},
+{
+"path": "Super Cobra (USA).cht",
+"sha": "527212cf2b7566e695ba1ef6ad80b548eba99de2"
+},
+{
+"path": "Tapper.cht",
+"sha": "e306a6664b908503f694738cecd4396f6fc57d8e"
+},
+{
+"path": "Upn Down.cht",
+"sha": "1ce57d9a9adf572c5edbf341286f7a2c60715e84"
+},
+{
+"path": "Vanguard (USA).cht",
+"sha": "b1f734d85c071cdb809bfa1a07c86367aedfaac3"
+},
+{
+"path": "Wizard of Wor (USA).cht",
+"sha": "0c52c12ceacf492d5d3133d35614247a6123947c"
+},
+{
+"path": "Xagon.cht",
+"sha": "599e581a2671f9bda56e5c41b0f9f9112e13ec7d"
+},
+{
+"path": "Xevious.cht",
+"sha": "609f68fbbd5b62a1192f6702ba451540ccc95855"
+},
+{
+"path": "Zaxxon (USA).cht",
+"sha": "fc8b1481d8482ebef17693a05aae14e798839f64"
+},
+{
+"path": "Zenji (USA).cht",
+"sha": "258463f19552109537142b1d798b32d5bf51abb8"
+},
+{
+"path": "Zone Ranger (USA).cht",
+"sha": "6b68ced7f689f92af2c4e325b0f32d4e08648204"
+}
+]
+}

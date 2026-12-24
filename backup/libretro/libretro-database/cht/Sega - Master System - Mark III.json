@@ -1,0 +1,2900 @@
+{
+"tree": [
+{
+"path": "20 em 1 (Brazil) (Action Replay).cht",
+"sha": "9ee5af28de22f92c9684f9f3b12230c90c96be04"
+},
+{
+"path": "20 em 1 (Brazil).cht",
+"sha": "63874ed5991abb63b3f956bb736fd6b595b3d255"
+},
+{
+"path": "Ace of Aces (Europe) (Action Replay).cht",
+"sha": "abd2d9eb1e9c11ad84f1576feb6606171e849d79"
+},
+{
+"path": "Ace of Aces (Europe, Brazil).cht",
+"sha": "e5072d2dc3ead4a6cac8eb55f792493878b9c7ec"
+},
+{
+"path": "Action Fighter (Japan, Europe).cht",
+"sha": "a5771c97bb93c5063a5ea7f14ecdaafd465bba59"
+},
+{
+"path": "Action Fighter (Rumbles).cht",
+"sha": "09ec0abcf6089b94ce0d4b33fbda2759adc68cfb"
+},
+{
+"path": "Action Fighter (USA, Europe, Brazil) (Rev 1).cht",
+"sha": "9da0168982c076e91c34b0679f17092c70d87497"
+},
+{
+"path": "Action Fighter (World) (Action Replay).cht",
+"sha": "83ae84921572f1666650814c67cdc327df0015a0"
+},
+{
+"path": "Addams Family, The (Europe) (Action Replay).cht",
+"sha": "fefd03c946c8b4d8a7fd2f302917d270108f54d6"
+},
+{
+"path": "Addams Family, The (Europe).cht",
+"sha": "2481ecd7c7a4b4d93958f36217094a963be2b9d9"
+},
+{
+"path": "Aerial Assault (USA).cht",
+"sha": "2af3b662f286be15d1ac8020f81efcf858171061"
+},
+{
+"path": "Aerial Assault (USA, Europe) (Action Replay).cht",
+"sha": "4dec761a689990ce330ee9230bb6320c19195c85"
+},
+{
+"path": "After Burner (World) (Action Replay).cht",
+"sha": "a59e4ae4f882bb71469883369b9c070083069620"
+},
+{
+"path": "After Burner (World).cht",
+"sha": "ddb59de76a5775f3a74bb4a704c19a76b3c39044"
+},
+{
+"path": "Air Rescue (Europe, Brazil).cht",
+"sha": "70d6782aa77f64ad05d5f5aa8de9d2cb6d257f34"
+},
+{
+"path": "Air Rescue (World) (Action Replay).cht",
+"sha": "e587ce2d00b02e6dbedd2bc628f5ec84b7c2d8c1"
+},
+{
+"path": "Aladdin (Europe) (Action Replay).cht",
+"sha": "112382a0293b4d20fafd211ada2e31f3665b79e4"
+},
+{
+"path": "Aladdin (Europe, Brazil).cht",
+"sha": "86b1a6b816c1ba9ae4112884a45f5a8151a64ba7"
+},
+{
+"path": "Aleste (Japan).cht",
+"sha": "97f00325b60951069e34b472078d9e4490ea26d1"
+},
+{
+"path": "Alex Kidd - High-Tech World (USA, Europe) (Action Replay) (diff).cht",
+"sha": "cef16273e03be54d2522495c263a12bc704aa3dc"
+},
+{
+"path": "Alex Kidd - High-Tech World (USA, Europe) (Action Replay) (diff2).cht",
+"sha": "dc7ec74240e2800185db4a125986aff136795df7"
+},
+{
+"path": "Alex Kidd - High-Tech World (USA, Europe) (Action Replay).cht",
+"sha": "2e2bb5aeef8b2800f22c16156e8b15fcd0aad7dc"
+},
+{
+"path": "Alex Kidd - High-Tech World (USA, Europe, Brazil).cht",
+"sha": "a5667c454a3aaa404846848c38bc0d6788f55149"
+},
+{
+"path": "Alex Kidd - The Lost Stars (World) (Action Replay).cht",
+"sha": "df06a7d36eb356d15b327bed7a7922b346bb0044"
+},
+{
+"path": "Alex Kidd - The Lost Stars (World).cht",
+"sha": "e50fd2964a6b97dce93b9380416ad621d864a6b1"
+},
+{
+"path": "Alex Kidd BMX Trial (Japan) (Action Replay).cht",
+"sha": "329754c94f206c8e09999a53bb2afdc144419bc9"
+},
+{
+"path": "Alex Kidd BMX Trial (Japan).cht",
+"sha": "36bd620ad5ca771435c2a9d82602862c8a141cb0"
+},
+{
+"path": "Alex Kidd In Miracle World (Rumbles).cht",
+"sha": "97d546dfd31aef7feeebd86478142319caa60923"
+},
+{
+"path": "Alex Kidd In Shinobi World (Rumbles).cht",
+"sha": "e32ee1dd94900012afc738c7ce23e298d70b834d"
+},
+{
+"path": "Alex Kidd in Miracle World (USA, Europe) (Action Replay).cht",
+"sha": "3567fb095bc662ea800b8cf77c313a83c801740c"
+},
+{
+"path": "Alex Kidd in Miracle World (USA, Europe).cht",
+"sha": "96f0e88f7af92a3aff4b9a2561a841daf2c44bcf"
+},
+{
+"path": "Alex Kidd in Miracle World (USA, Europe, Brazil) (Rev 1).cht",
+"sha": "7b9e74f1c9ae7698ce103808ea0458447cd409c2"
+},
+{
+"path": "Alex Kidd in Shinobi World (USA, Europe) (Action Replay).cht",
+"sha": "138613323bc00347d55278d85aaf4f53704a185b"
+},
+{
+"path": "Alex Kidd in Shinobi World (USA, Europe, Brazil).cht",
+"sha": "e56c8f59299e20d3ac9963d5357110d28f8b296e"
+},
+{
+"path": "Alf (USA) (Action Replay).cht",
+"sha": "a4f001afc809c526e9ba5207a389aeed14d1f5be"
+},
+{
+"path": "Alf (USA).cht",
+"sha": "f625877fe3f02ec775843a315d711c8f3d58038b"
+},
+{
+"path": "Alien 3 (Europe) (Action Replay).cht",
+"sha": "4625075e27ae21cc9af62e09683de74d57d18206"
+},
+{
+"path": "Alien 3 (Europe, Brazil).cht",
+"sha": "a0dc601fad18327328da900f615745b3bb8a1713"
+},
+{
+"path": "Alien Storm (Europe) (Action Replay).cht",
+"sha": "920d2e87876d9f54324eb404da334347ee729f80"
+},
+{
+"path": "Alien Storm (Europe, Brazil).cht",
+"sha": "dfe561021458d6f69d5419f2f1e31a7cadad0eae"
+},
+{
+"path": "Alien Syndrome (USA, Europe, Brazil).cht",
+"sha": "ee3a6d36104508c30564274fc852c1cad018ebf4"
+},
+{
+"path": "Alien Syndrome (World) (Action Replay).cht",
+"sha": "c42e0aba10aaa39584d774d5dd35f32fe115b185"
+},
+{
+"path": "Altered Beast (USA, Europe) (Action Replay).cht",
+"sha": "7183671e7db64a86e5d784df5b936f462486d989"
+},
+{
+"path": "Altered Beast (USA, Europe, Brazil).cht",
+"sha": "d99c329c67ff8da238cbdc4d9166288ec3c27aa5"
+},
+{
+"path": "American Baseball (Europe, Brazil).cht",
+"sha": "4f2c2cabd52ad681ae6f8508d56113c12827dd2e"
+},
+{
+"path": "American Pro Football (Europe).cht",
+"sha": "4ba71496631da9c813cc361b3a723dc3b8ea4537"
+},
+{
+"path": "Andre Agassi Tennis (Europe) (Action Replay).cht",
+"sha": "d4a91470ce739a19bb114d4cce05ec44b23e160a"
+},
+{
+"path": "Andre Agassi Tennis (Europe, Brazil).cht",
+"sha": "b1f162c0514497116225d99e8a22ce4a7858bcc3"
+},
+{
+"path": "Anmitsu Hime (Japan).cht",
+"sha": "d26144cc290851318b64e5d841378edc92dea957"
+},
+{
+"path": "Arcade Smash Hits (Europe) (Action Replay).cht",
+"sha": "b4d9fcf2d266f6982fb373d41d9c545a20a2466e"
+},
+{
+"path": "Arcade Smash Hits (Europe).cht",
+"sha": "e6ccd0e715bad25f19f3ab7401ad32a567a3d912"
+},
+{
+"path": "Argos no Juujiken (Japan) (Action Replay).cht",
+"sha": "44b94a5ae5062bf2f4c32c1387d05841202b5183"
+},
+{
+"path": "Argos no Juujiken (Japan).cht",
+"sha": "3586365c31ed8712f3d24b5d2514273035511a4d"
+},
+{
+"path": "Ariel the Little Mermaid (Brazil).cht",
+"sha": "31a0c3f67bead974ee8a645f6f2d63b6e68026e2"
+},
+{
+"path": "Ashura (Japan).cht",
+"sha": "5039f71a4896793de9b36213809c61d1d923f605"
+},
+{
+"path": "Assault City (Joypad) (Europe).cht",
+"sha": "ae3923bac3c756463ea8380bf5d16f862703ca3e"
+},
+{
+"path": "Assault City (USA, Europe, Brazil) (Light Phaser).cht",
+"sha": "b7f8cd6b26616f5740d3f42091fd68c08057731f"
+},
+{
+"path": "Asterix (Europe) (Action Replay).cht",
+"sha": "cab7c8db962724e909988770ba100bbd14f12267"
+},
+{
+"path": "Asterix (Europe, Brazil) (En,Fr) (Rev 1).cht",
+"sha": "80029e2a03927ab9ce6ca4912a2d54165336cf57"
+},
+{
+"path": "Asterix (Europe, Brazil) (En,Fr).cht",
+"sha": "0185e6fcf3792d11445ef89989324bc17370c426"
+},
+{
+"path": "Asterix (Rumbles).cht",
+"sha": "f34b1013b67a4424be96490e8df69bef526fb8c3"
+},
+{
+"path": "Asterix and the Great Rescue (Europe) (Action Replay).cht",
+"sha": "fe1d1c8d5d84fb4f52d778ba4b1be4f61a1900b5"
+},
+{
+"path": "Asterix and the Great Rescue (Europe, Brazil) (En,Fr,De,Es,It).cht",
+"sha": "92660791aaf827f48a8ccb664066a123dc5c1c20"
+},
+{
+"path": "Asterix and the Secret Mission (Europe) (Action Replay).cht",
+"sha": "31d70ba3cc07dba864e75c3794404f5cf98fb876"
+},
+{
+"path": "Asterix and the Secret Mission (Europe, Brazil) (En,Fr,De).cht",
+"sha": "e3a8d1574f1e6e9749b5bc458b0c192c529f8e19"
+},
+{
+"path": "Astro Flash (Japan).cht",
+"sha": "992b67998dd92455405cbd19472b2464af1f08d0"
+},
+{
+"path": "Astro Warrior (Japan, USA, Brazil).cht",
+"sha": "b0c11c307f8e1a30edb95a3b80fe466b52a0c949"
+},
+{
+"path": "Astro Warrior (USA, Japan) (Action Replay).cht",
+"sha": "9ceb2bb60c8800b7d4bbf7c34d620cbbc09dbdb9"
+},
+{
+"path": "Astro Warrior _ Pit Pot (Europe) (Action Replay) (diff).cht",
+"sha": "803912baeabb858c196742b7789b164f0e23b01c"
+},
+{
+"path": "Astro Warrior _ Pit Pot (Europe) (Action Replay).cht",
+"sha": "5ecec4c8c87108a26a96c888978182c033a5a2fd"
+},
+{
+"path": "Astro Warrior _ Pit Pot (Europe).cht",
+"sha": "8970e26b2c4b48193a2d6fba175516c1dd9f329b"
+},
+{
+"path": "Aventuras da TV Colosso, As (Brazil).cht",
+"sha": "6c616c0f99311a7fe26ef302ab32a14bee2eeba9"
+},
+{
+"path": "Ayrton Senna's Super Monaco GP II (Europe, Brazil).cht",
+"sha": "71c3e9230d22302c9786543572fae63eb858699a"
+},
+{
+"path": "Aztec Adventure (World).cht",
+"sha": "b28e2a5ce4f8ce48fc6a4805c5cebb168e91b26a"
+},
+{
+"path": "Aztec Adventure - The Golden Road to Paradise (World) (Action Replay).cht",
+"sha": "f32d646d64effa060fa8cdbd40281266509f90eb"
+},
+{
+"path": "Aztec Adventure- The Golden Road To Paradise (Rumbles).cht",
+"sha": "8ba791019202ccb2409c23355fd5ddc84beaf043"
+},
+{
+"path": "Back to the Future Part II (Europe) (Action Replay).cht",
+"sha": "debec5c73025a60ba7ec6f838e9f4aa2823d6efc"
+},
+{
+"path": "Back to the Future Part II (Europe, Brazil).cht",
+"sha": "01d01de621fe4e4c7cf0c9fab71e3d54b07fa159"
+},
+{
+"path": "Back to the Future Part III (Europe).cht",
+"sha": "e6763c54f0cdf4172068c58a85b6131446c68741"
+},
+{
+"path": "Baku Baku (Brazil).cht",
+"sha": "111d8250b522ee2bc2303f33ff1319e37aeb1ccb"
+},
+{
+"path": "Baku Baku Animal (Brazil) (Action Replay).cht",
+"sha": "eb75cb1fb92b4f51e617ca0a2d93d619a7ae9889"
+},
+{
+"path": "Bank Panic (Europe) (Action Replay).cht",
+"sha": "2882d5aca596aa4af3819e6100ecac9afe638bdd"
+},
+{
+"path": "Bank Panic (Europe, Brazil).cht",
+"sha": "d2b3a3cbbe44ab607b13af1ecf4c3e7b07191c45"
+},
+{
+"path": "Basket Ball Nightmare (Europe) (Action Replay).cht",
+"sha": "d74c1f6bbab5f89e3bb4f95ed75fb6220597e9c5"
+},
+{
+"path": "Basketball Nightmare (Europe, Brazil).cht",
+"sha": "2e6b9d9620229a9b5d6c66816a380e8a416a7fc1"
+},
+{
+"path": "Batman Returns (Europe) (Action Replay).cht",
+"sha": "4cdc6c351fc7443cd426d4aad410f29f883b07b3"
+},
+{
+"path": "Batman Returns (Europe, Brazil).cht",
+"sha": "0a63b275ea78ce3ea6e71ac0be5630bf912900b8"
+},
+{
+"path": "Battle Out Run (Europe) (Action Replay).cht",
+"sha": "b237b4a5fbfd3909add2730b82e38ebe657c3097"
+},
+{
+"path": "Battle Out Run (Europe, Brazil).cht",
+"sha": "b26d98c145753e699b9c14f4bcb0f0d17faa835e"
+},
+{
+"path": "Battlemaniacs (Brazil) (Action Replay).cht",
+"sha": "1941840abf13fa019fac14dbe0af9aedd539353d"
+},
+{
+"path": "Battlemaniacs (Brazil).cht",
+"sha": "ba7a6bc562c8071aa788b571970a788a7063b028"
+},
+{
+"path": "Black Belt (Rumbles).cht",
+"sha": "45124487d34c6d6290995447488f407f958ad111"
+},
+{
+"path": "Black Belt (USA, Europe) (Action Replay) (diff).cht",
+"sha": "b44cfa39a2700940758bb1d6fba44998a6aa7c23"
+},
+{
+"path": "Black Belt (USA, Europe) (Action Replay).cht",
+"sha": "c5ad9c8e8abf962f389add36dda40400acbe16db"
+},
+{
+"path": "Black Belt (USA, Europe, Brazil).cht",
+"sha": "0ed00f8699506cd58952e0050d9c96922c6e9056"
+},
+{
+"path": "Blade Eagle (World) (Action Replay).cht",
+"sha": "1722f8b6b7d6f1c0e663f08993f89a72314f852a"
+},
+{
+"path": "Blade Eagle (World) (Beta).cht",
+"sha": "f4d9922d23eabdb5de19de53413e0de1f6ae10d4"
+},
+{
+"path": "Blade Eagle _ Blade Eagle 3-D (World).cht",
+"sha": "a789faa730d1b92257efdee75ad4bd3a2cb89e93"
+},
+{
+"path": "Bomber Raid (World) (Action Replay).cht",
+"sha": "1b58e5af467f9d638d867c54e330eee262ac2fa9"
+},
+{
+"path": "Bomber Raid (World).cht",
+"sha": "b42ca91c4a588ec83d3f997aa7f8a6e491cc0a36"
+},
+{
+"path": "Bonanza Bros (Rumbles).cht",
+"sha": "6fd3e6958bf2fd1b03ac2213b192415866ff301e"
+},
+{
+"path": "Bonanza Bros. (Europe) (Action Replay).cht",
+"sha": "5c62129a2f81361244be5b8f0de4a87cbace827f"
+},
+{
+"path": "Bonanza Bros. (Europe, Brazil).cht",
+"sha": "8dd1d39e163ed8fac711cbe3aed9480de9cc117f"
+},
+{
+"path": "Bonkers Wax Up! (Brazil) (Action Replay).cht",
+"sha": "01c4c408d461fe270d3bc03e7efd7d8b4052d6cb"
+},
+{
+"path": "Bonkers Wax Up! (Brazil).cht",
+"sha": "0d65fd5de87c7d0e188c342c949dfd675cb3272a"
+},
+{
+"path": "Bram Stoker's Dracula (Europe) (Action Replay).cht",
+"sha": "1bf8b7b3fa3af6215faf4e0ad1e76d98edc48d03"
+},
+{
+"path": "Bram Stoker's Dracula (Europe, Brazil).cht",
+"sha": "84e7f5586bdb0212622f6bec0045af404ee488cc"
+},
+{
+"path": "Bubble Bobble (Europe) (Action Replay) (diff).cht",
+"sha": "09a8ed85df8d2ffc425a2f2df1a72d2676d56730"
+},
+{
+"path": "Bubble Bobble (Europe) (Action Replay).cht",
+"sha": "a922bced827d9a647e79a697126c1b7abfab9e81"
+},
+{
+"path": "Bubble Bobble _ Dragon Maze (Europe, Brazil).cht",
+"sha": "4ba2974ec1dc1a8480909ea470b851cf8663f72f"
+},
+{
+"path": "Buggy Run (Europe) (Action Replay).cht",
+"sha": "3cc0602e940f58cde8b38d1498539485db189f2c"
+},
+{
+"path": "Buggy Run (Europe, Brazil).cht",
+"sha": "d9a2438eb3a53b8cfba96228e6289e668cf9c8a5"
+},
+{
+"path": "California Games (USA, Europe) (Action Replay).cht",
+"sha": "ef38d89acbd6d0531e5a90fb86f01f9740580b66"
+},
+{
+"path": "California Games (USA, Europe, Brazil).cht",
+"sha": "116c7c1a85f829f20d0d37ab5c9e14587e121f9f"
+},
+{
+"path": "California Games II (Europe).cht",
+"sha": "96157793fbdab050d20ac3cb78e6ad7467c21ea6"
+},
+{
+"path": "Captain Silver (Japan, Europe, Brazil).cht",
+"sha": "aa98b70da470e547eabd49aed573041bbd7dcaaa"
+},
+{
+"path": "Captain Silver (USA).cht",
+"sha": "79370635d4e43b40e57f82a28c44355563652d9e"
+},
+{
+"path": "Captain Silver (World) (Action Replay).cht",
+"sha": "1fc17aee5ee290b89ae2e32889204c443be02dd3"
+},
+{
+"path": "Casino Games (USA, Europe) (Action Replay).cht",
+"sha": "2006776172d5c535428b545b85ecbebaff1581df"
+},
+{
+"path": "Casino Games (USA, Europe).cht",
+"sha": "1ec733868e399e877e691808183e257ddf713f64"
+},
+{
+"path": "Castle of Illusion Starring Mickey Mouse (Europe, Brazil).cht",
+"sha": "8ee38429734ede35ba215fb3718fef416dbbdb7b"
+},
+{
+"path": "Castle of Illusion Starring Mickey Mouse (USA, Brazil).cht",
+"sha": "6d5182ac0f71ee924f146f0953be19bb866a8f3c"
+},
+{
+"path": "Castle of Illusion Starring Mickey Mouse (USA, Europe) (Action Replay).cht",
+"sha": "6b3cacdcf21c123a7ba17fdb4413fedd77333b51"
+},
+{
+"path": "Championship Hockey (Europe) (Action Replay).cht",
+"sha": "8b7c9ee240ab81080e0732cc043ef7596f0eabb1"
+},
+{
+"path": "Championship Hockey (Europe).cht",
+"sha": "37ed1f9fbad25adb0d2a69a0241b71f5a817dfcf"
+},
+{
+"path": "Chapolim x Dracula - Um Duelo Assustador (Brazil).cht",
+"sha": "2cc927bbd4782136812de198cf2497c12f46a755"
+},
+{
+"path": "Cheese Cat-astrophe Starring Speedy Gonzales (Europe) (Action Replay).cht",
+"sha": "dd52499f676e5702fd1d4e3f9dfcc96d4ac4c932"
+},
+{
+"path": "Cheese Cat-astrophe Starring Speedy Gonzales (Europe, Brazil) (En,Fr,De,Es).cht",
+"sha": "16af8da13b753b98b57a72ff77c88f3571b08bc3"
+},
+{
+"path": "Choplifter (USA, Europe, Brazil).cht",
+"sha": "495fe9058059703d3579ca47d805602e40ab11bd"
+},
+{
+"path": "Choplifter (USA, Japan) (Action Replay).cht",
+"sha": "44141856e4415ade05ae29faec5c14255de9d0e5"
+},
+{
+"path": "Chouon Senshi Borgman (Japan).cht",
+"sha": "02adc87c2677b35dae1b1802adfdfc2ca1bc895f"
+},
+{
+"path": "Chuck Rock (Europe) (Action Replay).cht",
+"sha": "342bb1fbbe124f545e01dc6fdd611e91203c025e"
+},
+{
+"path": "Chuck Rock (Europe, Brazil).cht",
+"sha": "ec1cc394423a4baed13dcd5953e2f6a15345cfe3"
+},
+{
+"path": "Chuck Rock II - Son of Chuck (Europe).cht",
+"sha": "9d8d786e0734f308903c2d2a6f8b76b83cfb5f76"
+},
+{
+"path": "Chuck Rock II - Son of Chuck (Europe, Brazil) (Action Replay).cht",
+"sha": "d078ca7f59341c9fc9b770a0eef8059a8b190256"
+},
+{
+"path": "Circuit, The (Japan).cht",
+"sha": "3a11ab6febc49cf44a42d658a423fb3bdd5b31c7"
+},
+{
+"path": "Cloud Master (USA, Europe) (Action Replay).cht",
+"sha": "3c043aefdf1ac1e681e0efaf445d243771695dc4"
+},
+{
+"path": "Cloud Master (USA, Europe, Brazil).cht",
+"sha": "0fa982bb5e65e723cd4610583453a9afc894f802"
+},
+{
+"path": "Columns (USA, Europe) (Action Replay).cht",
+"sha": "d34ebe50cd4523c0a105c08ef3515beee48d7358"
+},
+{
+"path": "Columns _ Shapes and Columns (USA, Europe, Brazil).cht",
+"sha": "1b1fd5cfcf10d8c83bad2d9d276c47b7c3f82866"
+},
+{
+"path": "Comical Machine Gun Joe (Japan).cht",
+"sha": "ca76d7f37e481f5db8c2dd5f4b138f99cecd2a1c"
+},
+{
+"path": "Comical Machine Gun Joe (Japan, Taiwan) (Action Replay).cht",
+"sha": "992828c98aac088f7e9247d2a833bbca54db4f30"
+},
+{
+"path": "Cool Spot (Europe) (Action Replay).cht",
+"sha": "79586da1d1d278061b71f8736881d0ce228a247b"
+},
+{
+"path": "Cool Spot (Europe).cht",
+"sha": "8896fe45b244d00ecf4892da95962d10dd3f9283"
+},
+{
+"path": "Cyber Shinobi, The (Europe) (Action Replay).cht",
+"sha": "7d0b9eb07780b302240328bb10a42f93fdcc1cc2"
+},
+{
+"path": "Cyber Shinobi, The (Europe, Brazil).cht",
+"sha": "79deac354db0e50da7cbd7e02007b8a843adccd2"
+},
+{
+"path": "Cyborg Hunter (USA, Europe) (Action Replay).cht",
+"sha": "48b3c1c53059d6bd295d3dd83a9738a7907a8f00"
+},
+{
+"path": "Cyborg Hunter (USA, Europe, Brazil).cht",
+"sha": "18988b351ab675d38e37cbd2c56843cf0aa052e3"
+},
+{
+"path": "Daffy Duck in Hollywood (Europe) (Action Replay).cht",
+"sha": "075540d70f7353c099e4ebf99250a502be6bb6e9"
+},
+{
+"path": "Daffy Duck in Hollywood (Europe, Brazil) (En,Fr,De,Es,It).cht",
+"sha": "7c09cca2a0a3eb876583ab1544b28f7f09e38d53"
+},
+{
+"path": "Danan - The Jungle Fighter (Europe) (Action Replay).cht",
+"sha": "a18f6145a1359b1fd4d2479c925abae258355f72"
+},
+{
+"path": "Danan - The Jungle Fighter (Europe, Brazil).cht",
+"sha": "469a8258bf9ef4faa8b226dedbae8a05726c0990"
+},
+{
+"path": "Dead Angle (USA, Europe) (Action Replay).cht",
+"sha": "194f6b6f22dde4c4c1ec186f2aa2c7a9e9217ac9"
+},
+{
+"path": "Dead Angle (USA, Europe, Brazil).cht",
+"sha": "cb8bcf87fd5c7236846bf5cc2b47da6e991eb802"
+},
+{
+"path": "Deep Duck Trouble Starring Donald Duck (Europe) (Action Replay).cht",
+"sha": "945717ce49d35aa33711d5e02f12b0277a1b3165"
+},
+{
+"path": "Deep Duck Trouble Starring Donald Duck (Europe, Brazil).cht",
+"sha": "c90ecee5b018d35a5249158f591538b69e7b70f6"
+},
+{
+"path": "Deep Duck Trouble Starring Donald Duck (Rumbles).cht",
+"sha": "f0c4ac1e987ec1a6229728666da371a78ee97fed"
+},
+{
+"path": "Desert Speedtrap Starring Road Runner and Wile E. Coyote (Europe) (Action Replay).cht",
+"sha": "bf1617021f3296a39b57824efb27bdd773c93e8f"
+},
+{
+"path": "Desert Speedtrap Starring Road Runner and Wile E. Coyote (Europe, Brazil) (En,Fr,De,Es,It).cht",
+"sha": "8cf230f518ecbdee2c14c287564fc7fd0f3ecbaf"
+},
+{
+"path": "Desert Strike (Europe) (En,Fr,De,Es).cht",
+"sha": "f5c180158b9e2fea5c194f93dcebab038ac71009"
+},
+{
+"path": "Dick Tracy (USA, Europe) (Action Replay).cht",
+"sha": "9a7d06ce1a86e2c4682ca90ba25d5cdf890d46b6"
+},
+{
+"path": "Dick Tracy (USA, Europe, Brazil).cht",
+"sha": "972846af90e1af2d26132f93623ff6d03cdf99f4"
+},
+{
+"path": "Dinobasher Starring Bignose the Caveman (Europe) (Action Replay).cht",
+"sha": "926eb1b19c40dec5f7276b802fad8f612a1971e0"
+},
+{
+"path": "Dinobasher Starring Bignose the Caveman (Europe) (Proto).cht",
+"sha": "253befb05b8f99c46136d9e6956531e534198817"
+},
+{
+"path": "Double Dragon (World) (Action Replay).cht",
+"sha": "b216eec8ada9a9c95ad6a3610fe65e8657747d5f"
+},
+{
+"path": "Double Dragon (World).cht",
+"sha": "fadcfc01f03e61fd9fdde41f5d89ab8fcf6db43e"
+},
+{
+"path": "Double Hawk (Europe) (Action Replay).cht",
+"sha": "035cfe972e50e393cf3e9c60b0023dd56237879c"
+},
+{
+"path": "Double Hawk (Europe).cht",
+"sha": "305b2d3ec388833e7a2582683eeb430f5ed9d992"
+},
+{
+"path": "Double Target - Cynthia no Nemuri (Japan).cht",
+"sha": "6b74d84e1ea047bc6162f2ab5b785e70e358e6bc"
+},
+{
+"path": "Dr. Robotnik's Mean Bean Machine (Europe) (Action Replay).cht",
+"sha": "b53e2286d0220b6f58e1dac2844845957f63af2f"
+},
+{
+"path": "Dr. Robotnik's Mean Bean Machine (Europe, Brazil).cht",
+"sha": "f107498719b0acc041610084345cbc435891a153"
+},
+{
+"path": "Dragon - The Bruce Lee Story (Europe) (Action Replay).cht",
+"sha": "4c22af96462ddea7cd3bb68e98bda47f95ce6499"
+},
+{
+"path": "Dragon - The Bruce Lee Story (Europe).cht",
+"sha": "20ce43a0ca81197415c61f017125aa251d696729"
+},
+{
+"path": "Dragon Crystal (Europe) (Action Replay).cht",
+"sha": "1fb202040cda4a769a377966499faf073537a0d7"
+},
+{
+"path": "Dragon Crystal (Europe, Brazil).cht",
+"sha": "3f30c3255b80fe6a271e9300c73c12b575869c66"
+},
+{
+"path": "Dynamite Duke (Europe) (Action Replay).cht",
+"sha": "0f19bd4a77bca989c891dc2636ba0a63a957bd14"
+},
+{
+"path": "Dynamite Duke (Europe, Brazil).cht",
+"sha": "aa1d84b01b9a11374874be8d13aa6fa9a94d37b3"
+},
+{
+"path": "Dynamite Dux (Europe) (Action Replay).cht",
+"sha": "bb86807db23de4ea383d35020d8dcf2cfc603693"
+},
+{
+"path": "Dynamite Dux (Europe, Brazil).cht",
+"sha": "45174551af222836a409f2f75551d9ebbcf4601c"
+},
+{
+"path": "Dynamite Dux (Rumbles).cht",
+"sha": "b70e920a4891b1ea506be1599c8dcea37c247ed6"
+},
+{
+"path": "Dynamite Headdy (Brazil).cht",
+"sha": "cee200b6d64ab98e5a5b12fdde95ea4e45bbf23c"
+},
+{
+"path": "E-SWAT (USA, Europe) (Action Replay).cht",
+"sha": "02dd84b64e17c9f92151b4771e13bd7a07911a8c"
+},
+{
+"path": "E-SWAT (USA, Europe, Brazil) (Rev 1).cht",
+"sha": "4a24699fa9300f7c1584c0d47cadd2a009e17256"
+},
+{
+"path": "E-SWAT (USA, Europe, Brazil).cht",
+"sha": "a1b0bf917716a4e1fb1a29d890e7c4fb0ded9e5a"
+},
+{
+"path": "E-Swat- City Under Siege (Easy Version) (Rumbles).cht",
+"sha": "9c398e31252bae3ce52c0ecb0fc8306b1ee241ab"
+},
+{
+"path": "Eagles 5 (Korea).cht",
+"sha": "ca245568023c267d648abf9bf404a5ac9b67c545"
+},
+{
+"path": "Earthworm Jim (Brazil).cht",
+"sha": "a50be379755ff5825ebc40263594eef1fefc2df1"
+},
+{
+"path": "Ecco - The Tides of Time (Brazil).cht",
+"sha": "78bbd9defea3b69ac4cb78fee0a15c24e65fd609"
+},
+{
+"path": "Ecco the Dolphin (Europe) (Action Replay).cht",
+"sha": "54f011e1f263eacc130cf660f7614fe79692580a"
+},
+{
+"path": "Ecco the Dolphin (Europe, Brazil).cht",
+"sha": "b55a302d423aa62df352d1e83f9905b00b57ce1f"
+},
+{
+"path": "Elevator Action (Japan) (Action Replay).cht",
+"sha": "9ac01e45620f84b86bded1fb00313dc7997b1349"
+},
+{
+"path": "Enduro Racer (Japan).cht",
+"sha": "ed8b07d2676957e347404a5f76cf02b4ca8d3c7c"
+},
+{
+"path": "Enduro Racer (World) (Action Replay).cht",
+"sha": "428f1befc1fe5da4a885e55fe692cc6183683730"
+},
+{
+"path": "Enduro Racer _ Super Cross (USA, Europe, Brazil).cht",
+"sha": "053099869f45ed519cb28ada60eb08402c461ef2"
+},
+{
+"path": "F1 (Europe) (Action Replay).cht",
+"sha": "49fa9672ef9c3a72a24f192ca32bbd9df37d536b"
+},
+{
+"path": "F1 (Europe, Brazil).cht",
+"sha": "1ec6775a093cd2df5bba768249d9fdd64c0bdfb2"
+},
+{
+"path": "Family Games (Japan).cht",
+"sha": "60b64ae408b5bf0891d7f7431a0c89e4e437eb59"
+},
+{
+"path": "Fantastic Dizzy (Europe) (En,Fr,De,Es,It).cht",
+"sha": "3a74d256b5b6c432814c5325140fab34d000886f"
+},
+{
+"path": "Fantasy Zone (World) (Action Replay).cht",
+"sha": "703cdeb5af0af6462cc6539d90b01ad0c59377cf"
+},
+{
+"path": "Fantasy Zone (World) (Beta).cht",
+"sha": "6d0278ce5d7156e4671a63f5a9318ddb7c4031c5"
+},
+{
+"path": "Fantasy Zone (World).cht",
+"sha": "940ec1d60fb989ad695f34c00827302235401aa5"
+},
+{
+"path": "Fantasy Zone - The Maze (USA, Europe) (Action Replay).cht",
+"sha": "df631969b6778bf35c6643c1f40f814d90565d1b"
+},
+{
+"path": "Fantasy Zone - The Maze (USA, Europe, Brazil).cht",
+"sha": "b3ed2e34c95535896574c87ec1d54475e079e287"
+},
+{
+"path": "Fantasy Zone II (USA, Europe, Brazil).cht",
+"sha": "f5866d2f819e62eb55180f535f62af645745dff0"
+},
+{
+"path": "Fantasy Zone II - Opa-Opa no Namida (Japan).cht",
+"sha": "8bbb53282291e6170869ba6436090ece705dfef9"
+},
+{
+"path": "Fantasy Zone II - The Tears of Opa-Opa (USA, Europe) (Action Replay).cht",
+"sha": "c1bfb2dfda7e33b3b930ffb1a287bc9f79aab328"
+},
+{
+"path": "Felipe em Acao (Brazil) (Action Replay).cht",
+"sha": "d3f7aad4ced636d095ee463a8265d012cecd3ddc"
+},
+{
+"path": "Felipe em Acao.cht",
+"sha": "b2f33f9a4d918480dbc646e80693568c37a9c0a7"
+},
+{
+"path": "Ferias Frustradas do Pica Pau (Brazil) (Action Replay).cht",
+"sha": "b27e14c606eec1ab65315712f0fbf45a40beb8a5"
+},
+{
+"path": "Ferias Frustradas do Pica Pau (Brazil).cht",
+"sha": "f2092755ca873922e20d9e8b02e0ef680c071a97"
+},
+{
+"path": "Final Bubble Bobble (Japan).cht",
+"sha": "482db855ab8a9764d7bf17defa866c48cf53c4bf"
+},
+{
+"path": "Fire _ Forget II (Europe) (Action Replay).cht",
+"sha": "1f4701d7887d5181c2febe3ba7f3fc932a730162"
+},
+{
+"path": "Fire _ Forget II (Europe).cht",
+"sha": "a1d258675f59f864af973e5ad22d74edac97b9fa"
+},
+{
+"path": "Fire _ Ice (Brazil).cht",
+"sha": "f1e8ee4285b8cf47855f99aa2fc1bb91a8fdecd9"
+},
+{
+"path": "Flash, The (Europe) (Action Replay).cht",
+"sha": "a759f516688c2ed79593b2f79f92e6fc94a4b41b"
+},
+{
+"path": "Flash, The (Europe, Brazil).cht",
+"sha": "24843b0d922e90caea7db2cd7089be085bb3908d"
+},
+{
+"path": "Flintstones, The (Europe, Brazil).cht",
+"sha": "84b74ee2554d142e4bdc0d18b45331fc5e9a1397"
+},
+{
+"path": "Forgotten Worlds (Europe) (Action Replay).cht",
+"sha": "a56b4f978d4acc9504a2f50b5f20f5969e53cbd1"
+},
+{
+"path": "Forgotten Worlds (Europe, Brazil).cht",
+"sha": "d8e08fc0a93b09aa986edccb92cefb068c785412"
+},
+{
+"path": "Fushigi no Oshiro Pit Pot (Japan).cht",
+"sha": "386636c1d07c10d0b474948f2e51c5dc210fae9a"
+},
+{
+"path": "G-LOC Air Battle (Europe) (Action Replay).cht",
+"sha": "868ba8262e978d825041990b60da6a31fddba88b"
+},
+{
+"path": "G-LOC Air Battle (Europe, Brazil).cht",
+"sha": "aabe8de522483710da11603cc4dad0c75810541f"
+},
+{
+"path": "GP Rider (Europe) (Action Replay).cht",
+"sha": "92ffb2623736d12b46952d0a42a3a46f12eafb94"
+},
+{
+"path": "GP Rider (Europe, Brazil).cht",
+"sha": "b0bbb26853fb50474d7b90e74a4ea347610cfb17"
+},
+{
+"path": "Gain Ground (Europe) (Action Replay).cht",
+"sha": "4e2aa712bd93760740530b9389ba9fce2b92e045"
+},
+{
+"path": "Gain Ground (Europe, Brazil) (Beta).cht",
+"sha": "71b3f6132c5d431f340668e43ce2675dd2c83acd"
+},
+{
+"path": "Gain Ground (Europe, Brazil).cht",
+"sha": "e350cc9e1d01322cbcd4c09617d03871866de669"
+},
+{
+"path": "Galactic Protector (Japan) (Action Replay).cht",
+"sha": "3caf651ea42f3be0014da4af7d917963e0348f92"
+},
+{
+"path": "Galactic Protector (Japan).cht",
+"sha": "3858168a8623c7e396a4b25eee4a3c5dff4220f3"
+},
+{
+"path": "Galaxy Force (USA).cht",
+"sha": "82192dcb4a67a90b292e7f6c7027fd8c15ac9cdb"
+},
+{
+"path": "Galaxy Force (USA, Europe) (Action Replay).cht",
+"sha": "d300f8c06549566d8d345e9ae76c120808577277"
+},
+{
+"path": "Game Box Serie Esportes Radicais (Brazil) (Action Replay).cht",
+"sha": "0ddfdbaf3641a6d481d00cc320c620ee0c3baa94"
+},
+{
+"path": "Game Box Serie Esportes Radicais (Brazil).cht",
+"sha": "7913598a058008d8c45031ca91a8d230eff950f0"
+},
+{
+"path": "Gangster Town (USA, Europe) (Action Replay).cht",
+"sha": "ee12fd56c9eeca2c49453cd0bae90a241be1e1db"
+},
+{
+"path": "Gangster Town (USA, Europe, Brazil).cht",
+"sha": "203b6d22596eb9966e418082d715456e7894ee50"
+},
+{
+"path": "Gauntlet (Europe) (Action Replay).cht",
+"sha": "bd55211471cfd2ec0560cab2a704e993f65e0d83"
+},
+{
+"path": "Gauntlet (Europe, Brazil).cht",
+"sha": "0b52fb2edc7dbf23661763b65892f1870b63a8da"
+},
+{
+"path": "George Foreman's KO Boxing (Europe) (Action Replay).cht",
+"sha": "17117d341302e082ad266c92e31a2427bcbcfc95"
+},
+{
+"path": "George Foreman's KO Boxing (Europe, Brazil).cht",
+"sha": "990beed58c84070fe7be4a034f7e4122a796650d"
+},
+{
+"path": "Geraldinho (Brazil) (Action Replay).cht",
+"sha": "d3f7aad4ced636d095ee463a8265d012cecd3ddc"
+},
+{
+"path": "Geraldinho (Brazil).cht",
+"sha": "b2f33f9a4d918480dbc646e80693568c37a9c0a7"
+},
+{
+"path": "Ghost House (Japan).cht",
+"sha": "b03d989978ad73610192d57a94a541d8e3ca581a"
+},
+{
+"path": "Ghost House (Rumbles).cht",
+"sha": "bb0ea599cc9f47599eb604869e8a0198c2dc465f"
+},
+{
+"path": "Ghost House (USA, Europe, Brazil).cht",
+"sha": "96f5013f4f79fb2b1ecd34982a74fec5618e79cb"
+},
+{
+"path": "Ghost House (World) (Action Replay) (diff).cht",
+"sha": "5abae671176a9a51c961c7a9e5016e8e711ca448"
+},
+{
+"path": "Ghost House (World) (Action Replay).cht",
+"sha": "55f8828b2b2b31ae999c4ae13c7815021609e3c2"
+},
+{
+"path": "Ghostbusters (USA, Europe) (Action Replay) (diff).cht",
+"sha": "c94ecfebf89a09115566c49b661b62d043f8b053"
+},
+{
+"path": "Ghostbusters (USA, Europe, Brazil).cht",
+"sha": "aa23373b792c648ef00909fc35407f917718328c"
+},
+{
+"path": "Ghouls'n Ghosts (USA, Europe) (Action Replay).cht",
+"sha": "903644a39dc8dd1b7766b2d6341093b787635e8f"
+},
+{
+"path": "Ghouls'n Ghosts (USA, Europe).cht",
+"sha": "4f688e40bb23ffa211a844fe724fbd949981c9ad"
+},
+{
+"path": "Global Defense (USA, Europe) (Action Replay) (diff).cht",
+"sha": "c2aca1982e4c9db4cf60a6ec701e37cd29f382a1"
+},
+{
+"path": "Global Defense (USA, Europe) (Action Replay).cht",
+"sha": "186ff29dad1320d60fc4f047f9c3c7868a7b1065"
+},
+{
+"path": "Global Defense (USA, Europe, Brazil).cht",
+"sha": "f9272a9b2497b146ea4be3260ab5d72732388012"
+},
+{
+"path": "Global Gladiators (Europe, Brazil).cht",
+"sha": "0eed06ca1ca94becff0767cc27d8ebf1bcc11737"
+},
+{
+"path": "Golden Axe (USA, Europe) (Action Replay).cht",
+"sha": "28d954a001863f8ea371c484c4f9aae6279c4f43"
+},
+{
+"path": "Golden Axe (USA, Europe, Brazil).cht",
+"sha": "d9a79e9b004b90e8f360c1091495812324fe68ce"
+},
+{
+"path": "Golden Axe Warrior (USA, Europe) (Action Replay).cht",
+"sha": "3ae5bd7a5975c2c068c5d467fd51adb3456ef22f"
+},
+{
+"path": "Golden Axe Warrior (USA, Europe, Brazil).cht",
+"sha": "481e6f3bb7b790c49450efcad550102e8ec59eca"
+},
+{
+"path": "Golfamania (Europe) (Action Replay).cht",
+"sha": "a9e67c329df5579cdadcdbd66d848a681b18967d"
+},
+{
+"path": "Golfamania (Europe) (Beta).cht",
+"sha": "8ace1c4df3ebe72a2eb244361698d6b1d4292d10"
+},
+{
+"path": "Golfamania (Europe, Brazil).cht",
+"sha": "5e101c3dc7308930daade890b5322ec7dbb13a25"
+},
+{
+"path": "Golvellius (USA, Europe) (Action Replay).cht",
+"sha": "864ece8797bbf1dcc5f5809bbea333a8cd66e5a3"
+},
+{
+"path": "Golvellius - Valley of Doom (USA, Europe, Brazil).cht",
+"sha": "ff4b1ad2ac55bc26e3b0278f50484d8ad401d9a0"
+},
+{
+"path": "Golvellius- Valley Of Doom (Rumbles).cht",
+"sha": "369d804c1e579871c29cd11a013d0c6affe0e282"
+},
+{
+"path": "Great Baseball (USA, Europe).cht",
+"sha": "7c1bedbf7a31d66ad9c6ac74beff8982e08dc461"
+},
+{
+"path": "Great Baseball (World) (Action Replay).cht",
+"sha": "ef7d11defe71a3022ffe9cb4dc76fd3ff04b5261"
+},
+{
+"path": "Great Basketball (World) (Action Replay).cht",
+"sha": "0cadab7c5abb84781dc0e3d5215830e1bc02cf83"
+},
+{
+"path": "Great Basketball (World).cht",
+"sha": "6229bbb7b14b24c5478b7c7be60cbeebea4ac227"
+},
+{
+"path": "Great Golf (Japan).cht",
+"sha": "30a0cd308521f798be1294e8e3bf53af1486ed45"
+},
+{
+"path": "Great Golf (World) (Action Replay).cht",
+"sha": "c5837b67385e64707559e1cdeab15f52bdf82857"
+},
+{
+"path": "Great Golf (World) (Beta).cht",
+"sha": "491f7de1f0de611b5cda9952e0f334adb30bcef2"
+},
+{
+"path": "Great Ice Hockey (Japan, USA).cht",
+"sha": "d208af6d58712407d947ec03128d1b04f3095455"
+},
+{
+"path": "Great Ice Hockey (USA, Japan) (Action Replay).cht",
+"sha": "4b7961c75094aefc22b0f08dae1a83ea75663817"
+},
+{
+"path": "Great Soccer (Europe, Japan, Taiwan) (Action Replay).cht",
+"sha": "f0338c26b198c2b946f6d5744a4881ba3a46e275"
+},
+{
+"path": "Great Soccer (Japan).cht",
+"sha": "5ea7cf29df2dfd6fb2315d5a0f78f4d9130e3f36"
+},
+{
+"path": "Great Volleyball (USA, Europe, Brazil).cht",
+"sha": "216e8f79f9c6bb5b6bf1c27cc88fc2c4ce73500d"
+},
+{
+"path": "Great Volleyball (World) (Action Replay).cht",
+"sha": "b389f3bd6d79a6816790df65c16ea4cab956548a"
+},
+{
+"path": "Gun.Smoke (Korea) (Unl).cht",
+"sha": "8f1ff88f413d9dd7dc2f809e2774088d843db8a8"
+},
+{
+"path": "Haja no Fuuin (Japan).cht",
+"sha": "80e8999ee0c4ff7030e7e927b140c4a991be7c9b"
+},
+{
+"path": "Hang-On (Europe).cht",
+"sha": "60ef13e842a452dc0b2f5ea5e1030fec8ffa20cc"
+},
+{
+"path": "Hang-On (Europe, Japan) (Action Replay).cht",
+"sha": "4134fdd193b0a85d6229fa2e471928b331e7c8ef"
+},
+{
+"path": "Hang-On (Japan).cht",
+"sha": "e627e12e9cb506e06e72ea6b2642514ae97f6097"
+},
+{
+"path": "Hang-On _ Astro Warrior (USA).cht",
+"sha": "5db526142c955e2b9b705af078087728870c22f2"
+},
+{
+"path": "Hang-On _ Safari Hunt (USA) (Action Replay).cht",
+"sha": "92ded77175f158cac8d23de21696bb562ce1fe08"
+},
+{
+"path": "Hang-On _ Safari Hunt (USA) (Beta).cht",
+"sha": "5507e115d4108c670b986bf6b1337010e273faad"
+},
+{
+"path": "Hang-On _ Safari Hunt (USA).cht",
+"sha": "2370f55894605ca368d5715f68d5082043953c42"
+},
+{
+"path": "Heavyweight Champ (Europe).cht",
+"sha": "3ef99240e1acee16d0518d37a71dfaf8acda9765"
+},
+{
+"path": "Heroes of the Lance (Europe) (Action Replay).cht",
+"sha": "a5accde9105316a1a121514379d3adf8b6432319"
+},
+{
+"path": "Heroes of the Lance (Europe, Brazil).cht",
+"sha": "d85d00dc2835c81e74d439bc3555a918ad097261"
+},
+{
+"path": "Hokuto no Ken (Japan).cht",
+"sha": "50984501ff90dd425401e1ec4afcd4918e8b8608"
+},
+{
+"path": "Home Alone (Europe) (Action Replay).cht",
+"sha": "4a3349d0677b7da1cedfea9d0d2d8db70c640039"
+},
+{
+"path": "Home Alone (Europe).cht",
+"sha": "bb92240d8e4e4c00709d09599ad67e378717f926"
+},
+{
+"path": "Hook (Europe) (Action Replay).cht",
+"sha": "52e74fef1ded2e79429b87aa207db2f724a9cc69"
+},
+{
+"path": "Hook (Europe) (Proto).cht",
+"sha": "0d6dfac09ab0546e952b46a0b49edad28fb6b992"
+},
+{
+"path": "Impossible Mission (Europe) (Action Replay).cht",
+"sha": "e02a3149515097ed4c5f87b98fef6b63cdcb8cf5"
+},
+{
+"path": "Impossible Mission (Europe, Brazil) (Beta).cht",
+"sha": "5fd7d6a1135bfdab41fe2001517bc8796eb62166"
+},
+{
+"path": "Impossible Mission (Europe, Brazil).cht",
+"sha": "6ac3ab9b78f309105ca5bf2efaabde8f4e082123"
+},
+{
+"path": "Incredible Crash Dummies, The (Europe) (Action Replay).cht",
+"sha": "b2f9d71e6b71b72ab8525b02ee2d5bad80bc7b2c"
+},
+{
+"path": "Incredible Crash Dummies, The (Europe, Brazil).cht",
+"sha": "7f957e37fdc4996cbb9983c78e0296a7ff1dde7f"
+},
+{
+"path": "Incredible Hulk, The (Europe) (Action Replay).cht",
+"sha": "ea0b4383964887ddadeb90907595465c734407c7"
+},
+{
+"path": "Incredible Hulk, The (Europe, Brazil).cht",
+"sha": "5d387f2bdbf893b859e9cb537f60c236a3ee97f9"
+},
+{
+"path": "Indiana Jones and the Last Crusade (Europe) (Action Replay).cht",
+"sha": "849969d310ff3220c1a002acffbb6eb24a80fb11"
+},
+{
+"path": "Indiana Jones and the Last Crusade (Europe, Brazil).cht",
+"sha": "e474407ca9315d781d6842c79bdbfe30930ca5af"
+},
+{
+"path": "James 'Buster' Douglas Knockout Boxing (USA) (Action Replay) (diff).cht",
+"sha": "c097cb00c236422a8affe381916606d0f2b3a982"
+},
+{
+"path": "James 'Buster' Douglas Knockout Boxing (USA) (Action Replay).cht",
+"sha": "be2009adeb96d458d3fd15920d6c9331ed697580"
+},
+{
+"path": "James 'Buster' Douglas Knockout Boxing (USA).cht",
+"sha": "d96153da1ba4f0a0fe0f94124b4700f8e655c7ab"
+},
+{
+"path": "James Bond 007 - The Duel (Brazil).cht",
+"sha": "8d0590329af647bfe97696da73e24d081e307200"
+},
+{
+"path": "James Bond 007 - The Duel (Europe).cht",
+"sha": "3b165ff7cd218419b33f38ec11b6b50484f56ce1"
+},
+{
+"path": "James Bond 007 - The Duel (Europe, Brazil) (Action Replay).cht",
+"sha": "cd174eeb3604ea38b7b62a89daed90e767a28930"
+},
+{
+"path": "James Pond 2 - Codename RoboCod (Europe) (Action Replay).cht",
+"sha": "bdbcc7c172ba869cfd3ad6bda97c7334aac8a0b1"
+},
+{
+"path": "James Pond 2 - Codename RoboCod (Europe, Brazil).cht",
+"sha": "d23491434275853b611af861e8fa8e1b22f2532e"
+},
+{
+"path": "Jang Pung II (1993)(Sieko)(KR).cht",
+"sha": "9976401676c3b0e53a99baf771fe875dacfb63aa"
+},
+{
+"path": "Jang Pung II (Korea) (Action Replay).cht",
+"sha": "ca835b81a8e9f02ff34a67df0a43f1d1b5537f57"
+},
+{
+"path": "Joe Montana Football (USA, Europe) (Action Replay).cht",
+"sha": "b925ab88c2b3f7920e743a21ceb7a6801422a9e3"
+},
+{
+"path": "Joe Montana Football (USA, Europe, Brazil).cht",
+"sha": "65201b7d7f3e816fb62f43fe400a83d43b477c79"
+},
+{
+"path": "Jogos de Verao 2.cht",
+"sha": "b560420837573b6178436709e992d97bf2eb3184"
+},
+{
+"path": "Jungle Book, The (Europe) (Action Replay).cht",
+"sha": "73f9592d769c56e5424e0553cc4b9901ae131317"
+},
+{
+"path": "Jungle Book, The (Europe, Brazil).cht",
+"sha": "0d494a37f62d5967f1e43ccaf1e2d8ed4fee25be"
+},
+{
+"path": "Jurassic Park (Europe) (Action Replay).cht",
+"sha": "4ed3810164eedf5567feef82917bbe8a4c9eb6f3"
+},
+{
+"path": "Jurassic Park (Europe, Brazil).cht",
+"sha": "a624ce9065e50156eef31baf5ad46d09091e8f88"
+},
+{
+"path": "Kenseiden (Japan).cht",
+"sha": "56b2872c0baa07e0330146f136ced29945f6d7a4"
+},
+{
+"path": "Kenseiden (USA, Europe, Brazil).cht",
+"sha": "32f05b3f1e197a5e28437eb9c8f873f2a832fee9"
+},
+{
+"path": "Kenseiden (World) (Action Replay).cht",
+"sha": "1661e70a0b48c2ed8a1b08e2bea7deaeacdfe7c7"
+},
+{
+"path": "King's Quest - Quest for the Crown (USA) (Action Replay).cht",
+"sha": "68cc9dc54c95ef37fb79dcbf524f86f0f9b4bca8"
+},
+{
+"path": "King's Quest - Quest for the Crown (USA).cht",
+"sha": "3442ba7d6c3ca96763639373fce2aaf68b0ffbb0"
+},
+{
+"path": "Klax (Europe) (Action Replay).cht",
+"sha": "e93dff8eaeb0d85aea9f53d1269caed9b96010e8"
+},
+{
+"path": "Klax (Europe).cht",
+"sha": "b9edb9463b90b62a1c01974058e14de7d437022e"
+},
+{
+"path": "Krusty's Fun House (Europe) (Action Replay).cht",
+"sha": "8976c5bae47a1410415a83cd3169ded1bd52e64e"
+},
+{
+"path": "Krusty's Fun House (Europe, Brazil).cht",
+"sha": "50380109123c55c8f28dedaafbca1188aae710fa"
+},
+{
+"path": "Kujaku Ou (Japan).cht",
+"sha": "66a36ae0fd41d1dad061a112224681b18b30878b"
+},
+{
+"path": "Kung Fu Kid (Rumbles).cht",
+"sha": "e9f58750b4735368abefeed7ef8b91b088020f8e"
+},
+{
+"path": "Kung Fu Kid (USA, Europe) (Action Replay).cht",
+"sha": "602e50772b1e8f4db25dd202b00c38d80e2fb855"
+},
+{
+"path": "Kung Fu Kid (USA, Europe, Brazil).cht",
+"sha": "3d328d385130939271ed33f264df7dee2022d49b"
+},
+{
+"path": "Land of Illusion Starring Mickey Mouse (Europe) (Action Replay).cht",
+"sha": "82df22f9a85b881e1ad2041e19c26d3a383e841d"
+},
+{
+"path": "Land of Illusion Starring Mickey Mouse (Europe, Brazil).cht",
+"sha": "19d7c5ab272c22c61b8d42a5f9554f1223d6872d"
+},
+{
+"path": "Laser Ghost (Europe).cht",
+"sha": "b99f2c001911f323a48330f45a582aa6be0fa9cc"
+},
+{
+"path": "Legend of Illusion Starring Mickey Mouse (Brazil) (Action Replay).cht",
+"sha": "e9cd1be262e32dfe9de955b9cc916869507f416b"
+},
+{
+"path": "Legend of Illusion Starring Mickey Mouse (Brazil).cht",
+"sha": "5b65be04ceebd38571d31b42bd47890be94b7959"
+},
+{
+"path": "Lemmings (Europe) (Action Replay).cht",
+"sha": "ce127cd010aa046a07cbbaa3aad699a9491b645d"
+},
+{
+"path": "Lemmings (Europe, Brazil).cht",
+"sha": "e820748152dec1397f560b4e320a47845c12cb4e"
+},
+{
+"path": "Lemmings 2 - The Tribes (Europe) (Proto).cht",
+"sha": "0be21aa05cdf8b8a5f7cd35ff9b597b6d5f6e5e9"
+},
+{
+"path": "Line of Fire (Europe) (Action Replay).cht",
+"sha": "c857c25892ac4c30cb3298e0bcce6013340a67ff"
+},
+{
+"path": "Line of Fire (Europe, Brazil).cht",
+"sha": "9a4ed78a4a4c29fbd4ecc032cd3e34e7d4d758f7"
+},
+{
+"path": "Lion King, The (Europe) (Action Replay).cht",
+"sha": "557c6bc457663935f33849d89e00d23ae53cf5b6"
+},
+{
+"path": "Lion King, The (Europe, Brazil).cht",
+"sha": "bb0e6fa38c116e0c3d305d75a07e2bc424bd74d5"
+},
+{
+"path": "Lord of Sword (Japan).cht",
+"sha": "ddc947df9f646dc2dd167c903ba96159bbe2ff42"
+},
+{
+"path": "Lord of the Sword (USA, Europe) (Action Replay).cht",
+"sha": "5d3ac6eac64c08b3ff6f39f98c5dbd871c6a9d76"
+},
+{
+"path": "Lord of the Sword (USA, Europe, Brazil).cht",
+"sha": "8cf00f13a66bc9cf06b492fdbda81895436fd915"
+},
+{
+"path": "Lucky Dime Caper Starring Donald Duck, The (Europe) (Action Replay).cht",
+"sha": "cbe17996249db0024c863a065db7a15e409b9f40"
+},
+{
+"path": "Lucky Dime Caper Starring Donald Duck, The (Europe, Brazil).cht",
+"sha": "170baf40eb43a6196cd8982743099ae5d201dba8"
+},
+{
+"path": "Makai Retsuden (Japan).cht",
+"sha": "2644fade3586190b2cc0aac7d9a5882a6b99cb7e"
+},
+{
+"path": "Marble Madness (Europe) (Action Replay).cht",
+"sha": "06947514aaa413d1b0e3a66565eb7df112fc8025"
+},
+{
+"path": "Marble Madness (Europe).cht",
+"sha": "007f733419a5d7bb981a2ef230b30f6c50e55568"
+},
+{
+"path": "Marksman Shooting _ Trap Shooting (USA, Brazil).cht",
+"sha": "c927d86b491d1b51893f3bb4531b827dcee5e8bf"
+},
+{
+"path": "Marksman Shooting _ Trap Shooting _ Safari Hunt (Europe) (Action Replay) (diff).cht",
+"sha": "5cc7a46481d2194f65787eca6b7233376fdb47e7"
+},
+{
+"path": "Marksman Shooting _ Trap Shooting _ Safari Hunt (Europe) (Action Replay).cht",
+"sha": "9826f96f41cc4a7952ed72407b5356cb6eee6fe0"
+},
+{
+"path": "Marksman Shooting _ Trap Shooting _ Safari Hunt (Europe).cht",
+"sha": "54bb15fe8f47c82d9fa050a463289ab818d0d412"
+},
+{
+"path": "Master Mega Man.cht",
+"sha": "5b73907e2f3c361c550587079403774673a08c90"
+},
+{
+"path": "Master Of Darkness (Rumbles).cht",
+"sha": "29c28731a198877edabae3cb3a6fe5aa9661e2a2"
+},
+{
+"path": "Master of Darkness (Europe) (Action Replay) (diff).cht",
+"sha": "9610cccc0f3d57b3f099982ba7bc4b806ca0366f"
+},
+{
+"path": "Master of Darkness (Europe) (Action Replay).cht",
+"sha": "872a1c9b35252d5dcba2241cba1ab879df2450de"
+},
+{
+"path": "Master of Darkness (Europe, Brazil).cht",
+"sha": "e3058cbb52d1b6c727cf955fdf1fc25672c516bd"
+},
+{
+"path": "Masters of Combat (Europe) (Action Replay).cht",
+"sha": "0e9f537a2cb688dbcbbeb9341092273e05027b76"
+},
+{
+"path": "Masters of Combat (Europe, Brazil).cht",
+"sha": "b3621b03d9ef35e3c6d7a1d898f53db1a53f74f7"
+},
+{
+"path": "Maze Hunter 3-D (USA, Europe) (Action Replay) (diff).cht",
+"sha": "4a14c4b4a5e5700e3c7ee59f1bd3e6c96e0b40f4"
+},
+{
+"path": "Maze Hunter 3-D (USA, Europe) (Action Replay).cht",
+"sha": "103a5bbb6f48a29719bf2e949a99fa1881b10645"
+},
+{
+"path": "Maze Hunter 3-D (USA, Europe, Brazil).cht",
+"sha": "f9cb5a8622692e95dfb066aa249aa953ea1e0a71"
+},
+{
+"path": "Maze Walker (Japan).cht",
+"sha": "658aae31c7038c5a9872dcd2c8e61be1204d305d"
+},
+{
+"path": "Mega Man 2 (Brazil) (Action Replay).cht",
+"sha": "ad6137ca578f02f1af83067d9799c3e101545736"
+},
+{
+"path": "Megumi Rescue (Japan).cht",
+"sha": "479dfc500cc92358e292f643a4445308c6675866"
+},
+{
+"path": "Mercs (Europe) (Action Replay).cht",
+"sha": "05d8cc682e20b4d4e8f1de55dfd419e5d459cf27"
+},
+{
+"path": "Mercs (Europe, Brazil).cht",
+"sha": "775bb57fb2f86c137066e5fff8580e8f590aa804"
+},
+{
+"path": "Michael Jackson's Moonwalker (USA, Europe) (Action Replay).cht",
+"sha": "8b49e441f2d47bce94f3d1219575b4a5e472e5df"
+},
+{
+"path": "Michael Jackson's Moonwalker (USA, Europe, Brazil).cht",
+"sha": "5bcafa8066de196e7197acfdb21b96078480b356"
+},
+{
+"path": "Mick _ Mack as the Global Gladiators (Europe) (Action Replay) (diff).cht",
+"sha": "b96722123f1c00acc27fc491080490e1e68ff239"
+},
+{
+"path": "Mick _ Mack as the Global Gladiators (Europe) (Action Replay).cht",
+"sha": "f10d1669782c951e1bb8248fa8c86770efafa6b2"
+},
+{
+"path": "Micro Machines (Europe).cht",
+"sha": "e29c9cc47caa02905cbe73d4795cc82db5f09651"
+},
+{
+"path": "Miracle Warriors - Seal of the Dark Lord (USA, Europe) (Action Replay) (diff).cht",
+"sha": "ac9a9906d6c896a45858a097125015ed468cda92"
+},
+{
+"path": "Miracle Warriors - Seal of the Dark Lord (USA, Europe) (Action Replay).cht",
+"sha": "34f67d23237118307633e83d8cdced0451d8986f"
+},
+{
+"path": "Miracle Warriors - Seal of the Dark Lord (USA, Europe, Brazil).cht",
+"sha": "023235dbe29a5c1eafa64414e22bb3ab3a2ede77"
+},
+{
+"path": "Missile Defense 3-D (USA, Europe) (Action Replay).cht",
+"sha": "82c77a6075b413776077718313f918741a08a12c"
+},
+{
+"path": "Missile Defense 3-D (USA, Europe, Brazil).cht",
+"sha": "f2f55b5ef8bc2ce8cdd84021a9c4aa15852fb283"
+},
+{
+"path": "Monica no Castelo do Dragao (Brazil) (Action Replay).cht",
+"sha": "ad6137ca578f02f1af83067d9799c3e101545736"
+},
+{
+"path": "Monica no Castelo do Dragao (Brazil).cht",
+"sha": "34a477d92ba44ef3f9f71960ad7c0d33e96bd48a"
+},
+{
+"path": "Monopoly (USA).cht",
+"sha": "8d6b22ea0383a05fb5ca45134cb366e576c1146b"
+},
+{
+"path": "Monopoly (USA, Europe) (Action Replay).cht",
+"sha": "6e28b7f890c2eddfc341166ad4d10ef549b212b3"
+},
+{
+"path": "Montezuma's Revenge featuring Panama Joe (USA) (Action Replay).cht",
+"sha": "f3375de8ebb2b8dfa771060add08bcdd7be70f57"
+},
+{
+"path": "Montezuma's Revenge featuring Panama Joe (USA).cht",
+"sha": "b4bc7dfad335d8506e344f32d6fb681592618a9f"
+},
+{
+"path": "Mortal Kombat (Europe) (Action Replay).cht",
+"sha": "5e364e5da2c3a3ca618e11b065a5fdbf34b43110"
+},
+{
+"path": "Mortal Kombat (Europe, Brazil).cht",
+"sha": "e8477321b5fbf22faff1835202af20f3a22c14ce"
+},
+{
+"path": "Mortal Kombat 3 (Brazil) (Action Replay).cht",
+"sha": "3b5fc33bdaf87f15f66f540e30b71be59e45ed44"
+},
+{
+"path": "Mortal Kombat 3 (Brazil).cht",
+"sha": "10c571fb6738e7992f24425e75e8ce453423cd7a"
+},
+{
+"path": "Mortal Kombat II (Europe) (Action Replay).cht",
+"sha": "00e70e32a427d53c8f3458cc08b2acd60c25edb0"
+},
+{
+"path": "Mortal Kombat II (Europe, Brazil).cht",
+"sha": "ba2893c7910719b92e2dee5312e4a8ba626171fc"
+},
+{
+"path": "Ms. Pac-Man (Europe) (Action Replay).cht",
+"sha": "bc9f57db2ce26f6d848e95a07124a53ef2a5c19d"
+},
+{
+"path": "Ms. Pac-Man (Europe, Brazil).cht",
+"sha": "97efca2859d0a35a67e13689c6a20a964ff56109"
+},
+{
+"path": "My Hero (USA, Europe) (Action Replay).cht",
+"sha": "c5856a3dcb8d862032f397bb6383569f5ed2b8fc"
+},
+{
+"path": "My Hero (USA, Europe, Brazil).cht",
+"sha": "dcad32be77ad1637aca24586ea7ae74a2b9a0ad1"
+},
+{
+"path": "NBA Jam (Europe) (Proto).cht",
+"sha": "d2a248e50fd010f970e47aeb4012d9adb5255428"
+},
+{
+"path": "Nekkyuu Koushien (Japan) (Action Replay).cht",
+"sha": "27156d819980fe8d88d33934e306dc70ce28687c"
+},
+{
+"path": "Nekkyuu Koushien (Japan).cht",
+"sha": "af23f4246d3724943a1d426fdb41555683d50854"
+},
+{
+"path": "New Zealand Story, The (Europe) (Action Replay).cht",
+"sha": "69beb0a672f03d93e0b52d1a64e924628cc838f2"
+},
+{
+"path": "NewZealand Story, The (Europe).cht",
+"sha": "ef6ad8545e8acf1d10e56721217759c888426a4a"
+},
+{
+"path": "Ninja Gaiden (Europe) (Action Replay).cht",
+"sha": "95a2f0932eec769f650ac93bf6e3f5d300a08049"
+},
+{
+"path": "Ninja Gaiden (Europe, Brazil) (Beta).cht",
+"sha": "16ad718b34cbce45edda9b933ec482c32d242606"
+},
+{
+"path": "Ninja Gaiden (Europe, Brazil).cht",
+"sha": "34e6c3615380c2d15d69d724077029cb36a4b2cd"
+},
+{
+"path": "Ninja Gaiden (Rumbles).cht",
+"sha": "c9621761000b5ddad4b2277afeeeb7614a18c490"
+},
+{
+"path": "Ninja, The (USA, Europe) (Action Replay).cht",
+"sha": "8292fa726a88dbf422990697e9369f54196d7793"
+},
+{
+"path": "Ninja, The (USA, Europe, Brazil).cht",
+"sha": "f7ad3cc45437b5d25002079af6903a15215b5302"
+},
+{
+"path": "Olympic Gold (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv).cht",
+"sha": "a7b88f7f8cad782d5693f4dd33a2fd1c4297593d"
+},
+{
+"path": "Operation Wolf (Europe) (Action Replay).cht",
+"sha": "a5b13429ef495338e6c3a489bdf803fdee06dafe"
+},
+{
+"path": "Operation Wolf (Europe, Brazil).cht",
+"sha": "09027d9b05963691244553dffc0eb610a4ef6769"
+},
+{
+"path": "Ottifants, The (Europe) (Action Replay).cht",
+"sha": "5841c5fc1cc8b229473e961335de7a2b97e38447"
+},
+{
+"path": "Ottifants, The (Europe, Brazil) (En,Fr,De,Es,It).cht",
+"sha": "91a7ec4549f2750e8abf3800b2cc59dcd29ee14d"
+},
+{
+"path": "Out Run (World) (Action Replay).cht",
+"sha": "f7efc6843018e509ed4295289dfeeaed7f0de07c"
+},
+{
+"path": "Out Run 3-D (Europe) (Action Replay).cht",
+"sha": "dba98bb4a2b5200ec3cc02a2aec9b117ab138a21"
+},
+{
+"path": "Out Run Europa (Europe) (Action Replay).cht",
+"sha": "ae7cdf6c3b6b466adce00db9a0164957102aa1f3"
+},
+{
+"path": "OutRun (World).cht",
+"sha": "b7cdbb818f4f4abb83657ff5bd8d73a15a551e9a"
+},
+{
+"path": "OutRun 3-D (Europe, Brazil).cht",
+"sha": "a7d3fe92d919b35603f9d8c14f8827a4d3830f61"
+},
+{
+"path": "OutRun Europa (Europe, Brazil).cht",
+"sha": "4d910c2b3e6f54c0c3c03a8b386fa50e12f4d1a0"
+},
+{
+"path": "PGA Tour Golf (Europe).cht",
+"sha": "517028ad5c294dcb8a48a53f7a4a014571bdd866"
+},
+{
+"path": "Pac-Mania (Europe) (Action Replay).cht",
+"sha": "476b285c4b102e0e6a7b35665ea22f2af497445f"
+},
+{
+"path": "Pac-Mania (Europe).cht",
+"sha": "0a91c0bf054ff1d1467f4af4092123b7d2ef02aa"
+},
+{
+"path": "Paperboy (Europe).cht",
+"sha": "c0260faba62f77ffac4ce14d815060d65fd60bce"
+},
+{
+"path": "Paperboy (USA, Brazil).cht",
+"sha": "da6c32db9084484411c2daede624db1a239de254"
+},
+{
+"path": "Paperboy (USA, Europe) (Action Replay).cht",
+"sha": "1b8132c83072699121b16f3ec7028a0ba2b35c1b"
+},
+{
+"path": "Parlour Games (USA, Europe) (Action Replay).cht",
+"sha": "b23d00118f3d2730bd7e6d5d40ff0b1f12a397fa"
+},
+{
+"path": "Parlour Games (USA, Europe).cht",
+"sha": "60b64ae408b5bf0891d7f7431a0c89e4e437eb59"
+},
+{
+"path": "Penguin Land (Rumbles).cht",
+"sha": "51098ae1659232d118f22ee77739940cc39f509a"
+},
+{
+"path": "Penguin Land (USA, Europe) (Action Replay).cht",
+"sha": "ba5d28c5ef61f8cc2a7a88c70ad7652314a0cc92"
+},
+{
+"path": "Penguin Land (USA, Europe).cht",
+"sha": "2a42bd7dab1f10c243c3610a953dd2007161dcc3"
+},
+{
+"path": "Phantasy Star (Brazil).cht",
+"sha": "a7778e8b3542042db21739e593638fe32fee84ec"
+},
+{
+"path": "Phantasy Star (Japan).cht",
+"sha": "a7778e8b3542042db21739e593638fe32fee84ec"
+},
+{
+"path": "Phantasy Star (Korea).cht",
+"sha": "a7778e8b3542042db21739e593638fe32fee84ec"
+},
+{
+"path": "Phantasy Star (Rumbles).cht",
+"sha": "15afc76926a5c4a49e9654d6df4a3d574e7a69fb"
+},
+{
+"path": "Phantasy Star (USA, Europe) (Rev 1).cht",
+"sha": "84af4094b874be4f1f0406a1a908f016c64944ad"
+},
+{
+"path": "Phantasy Star (USA, Europe).cht",
+"sha": "82a6fd13c2ce393ba853e8d990da8ecf9178d4c8"
+},
+{
+"path": "Phantasy Star (World) (Action Replay).cht",
+"sha": "e4e74c032f1c206285e57620b957a206be8ad52b"
+},
+{
+"path": "Pit-Fighter (Europe).cht",
+"sha": "4238a3bc1be12a1e7fe272e06c0ba90b2d112288"
+},
+{
+"path": "Populous (Europe, Brazil).cht",
+"sha": "48c5ae2ed5d9bc5732d6d1b671f0cd548dd8cac6"
+},
+{
+"path": "Poseidon Wars 3-D (USA, Europe) (Action Replay).cht",
+"sha": "e4ec4e1ca80cd226e0b10f334740956bbbbd3693"
+},
+{
+"path": "Poseidon Wars 3-D (USA, Europe, Brazil).cht",
+"sha": "a7ed27e1d9419c99486ed1535f6b31150c7c1c05"
+},
+{
+"path": "Power Strike (USA, Europe) (Action Replay) (diff).cht",
+"sha": "f9027ddd9af8e32bb886d2cede100f4ddcf40d87"
+},
+{
+"path": "Power Strike (USA, Europe) (Action Replay).cht",
+"sha": "03197153188c2905226a42532369e47d183e6f1a"
+},
+{
+"path": "Power Strike (USA, Europe, Brazil).cht",
+"sha": "5c093d80e360c0c77b02a4e5796070fa65a14249"
+},
+{
+"path": "Power Strike II (Europe) (Action Replay).cht",
+"sha": "caabf024ff82e2a547ab1a18cef863fb97289ba3"
+},
+{
+"path": "Power Strike II (Europe, Brazil).cht",
+"sha": "190df53aaf3b250b279639b106d060666d35185b"
+},
+{
+"path": "Ppang Gongjang (Korea) (Unl).cht",
+"sha": "78609a54c3debd973dc9dbeec4468e6b44c1fb7c"
+},
+{
+"path": "Predator 2 (Europe).cht",
+"sha": "0db6ce0916a7c84f1596e154637042d03ab50f41"
+},
+{
+"path": "Predator 2 (Europe, Brazil) (Action Replay).cht",
+"sha": "cd474235ffff3679ef0cdf829674960f3534a6b2"
+},
+{
+"path": "Prince of Persia (Europe) (Action Replay).cht",
+"sha": "4d4db95b4c39471278d95ee39ab86921530f16de"
+},
+{
+"path": "Prince of Persia (Europe, Brazil).cht",
+"sha": "acecdfcadb6a62a4886593d02396de2206359043"
+},
+{
+"path": "Pro Wrestling (USA, Europe) (Action Replay).cht",
+"sha": "93aea6d2be0913b4fde2be253b702e7a3abf22b1"
+},
+{
+"path": "Pro Wrestling (USA, Europe, Brazil).cht",
+"sha": "656b86bfaa166c1304b8c8fa5c973d8565898c36"
+},
+{
+"path": "Pro Yakyuu , The - Pennant Race (Japan).cht",
+"sha": "ae97cd7558e608b002a73a7cb5d6cf9ad6134359"
+},
+{
+"path": "Pro Yakyuu Pennant Race, The (Japan) (Action Replay).cht",
+"sha": "c0ca83cd839ffc6e3567e0b91b43d8cdefaaa7b5"
+},
+{
+"path": "Psychic World (Europe) (Action Replay).cht",
+"sha": "0286624bb3b6eb97c228b8feb8eab1699af0b1ed"
+},
+{
+"path": "Psychic World (Europe, Brazil).cht",
+"sha": "1509f2e65b75cb34208cf1d56eab16908761b1e1"
+},
+{
+"path": "Psycho Fox (Rumbles).cht",
+"sha": "b8a513a149673003f4ecba436d27a1afce26a592"
+},
+{
+"path": "Psycho Fox (USA, Europe) (Action Replay).cht",
+"sha": "8c3a53cdb637e7f78d505f033f0654f4fcc87f2a"
+},
+{
+"path": "Psycho Fox (USA, Europe, Brazil).cht",
+"sha": "26577b18ce76b28eecebb3c62275e9559d99718c"
+},
+{
+"path": "Putt _ Putter (Europe) (Action Replay).cht",
+"sha": "fdb02ade7f921fde80f36d88a48e1d9a824fa75f"
+},
+{
+"path": "Putt _ Putter (Europe, Brazil) (Beta).cht",
+"sha": "a53928074cb9ad853ce758d7d1687c657e7fa990"
+},
+{
+"path": "Putt _ Putter _ Minigolf (Europe, Brazil).cht",
+"sha": "1501ef9e932f1b46e3622eb4433abb624b4bbcde"
+},
+{
+"path": "Quartet (USA, Europe) (Action Replay) (diff).cht",
+"sha": "2d0fdd165bd444004a01d8f4bc82978788ecd441"
+},
+{
+"path": "Quartet (USA, Europe) (Action Replay).cht",
+"sha": "5ddf49e34091bdfe0ae35583dd03d1637199d644"
+},
+{
+"path": "Quartet (USA, Europe).cht",
+"sha": "63bafbc2fb7422653473727f1bc440cc10041c75"
+},
+{
+"path": "Quest for the Shaven Yak Starring Ren Hoek _ Stimpy (Brazil) (Action Replay).cht",
+"sha": "de3f3d97cbbff95e38fbefe534941ea8474f6701"
+},
+{
+"path": "Quest for the Shaven Yak Starring Ren Hoek _ Stimpy (Brazil).cht",
+"sha": "c925ae4f74d2cb7aae02845722b459be240e574d"
+},
+{
+"path": "R-Type (World) (Action Replay).cht",
+"sha": "c0d0799062d69ab9952aead24f6319da9b96a29e"
+},
+{
+"path": "R-Type (World).cht",
+"sha": "4f3e6dbe865a2cab975f721d8b9783b38b307cd2"
+},
+{
+"path": "R.C. Grand Prix (USA, Europe) (Action Replay).cht",
+"sha": "136138783920279a2519ff41302c5dab7c989b35"
+},
+{
+"path": "R.C. Grand Prix (USA, Europe, Brazil).cht",
+"sha": "20dc46fda3b9f09b947a95dcad839840b79ccb69"
+},
+{
+"path": "Rainbow Islands (Europe).cht",
+"sha": "e00e184daf2489d01e5c97b0f07ebf16c2fc5e3a"
+},
+{
+"path": "Rainbow Islands - Story of the Bubble Bobble 2 (Europe, Brazil) (Action Replay).cht",
+"sha": "b3d188496d5c02bcfa1b277c5aeca509233cbb74"
+},
+{
+"path": "Rambo - First Blood Part II (USA) (Action Replay) (diff).cht",
+"sha": "6718af0e84b33ae1158af7d5e34453147eca51ef"
+},
+{
+"path": "Rambo - First Blood Part II (USA) (Action Replay).cht",
+"sha": "25afb1e261209a4c3826bb8cf489200c7dc4d4fd"
+},
+{
+"path": "Rambo - First Blood Part II (USA).cht",
+"sha": "dbe099536fa7570fa864248662b91d487a38b30d"
+},
+{
+"path": "Rambo III (USA, Europe) (Action Replay).cht",
+"sha": "e413b68bb7d3abe620746d8e7d059c93b38ad2fb"
+},
+{
+"path": "Rambo III (USA, Europe, Brazil).cht",
+"sha": "26639548460fbe70510c461dba8407474ecb7f6e"
+},
+{
+"path": "Rampage (USA, Europe) (Action Replay).cht",
+"sha": "b293a0baa0677ea8d93ca2bd1444a9dd412290f4"
+},
+{
+"path": "Rampage (USA, Europe, Brazil).cht",
+"sha": "4e92008dd48c917bc9072587c40b7581ee2602da"
+},
+{
+"path": "Rampart (Europe).cht",
+"sha": "85cdae7ebc265f5091f1dcb35f55e8d36e645927"
+},
+{
+"path": "Rastan (Rumbles).cht",
+"sha": "7f778eed719384070fb6b445e21089451306e339"
+},
+{
+"path": "Rastan (USA, Europe) (Action Replay).cht",
+"sha": "56ee5a3f691ed7ebe246d582a65457119fda6568"
+},
+{
+"path": "Rastan (USA, Europe, Brazil).cht",
+"sha": "a7562c5afacf31892e17e89c022006cddb22ccbb"
+},
+{
+"path": "Reggie Jackson Baseball (USA) (Action Replay) (diff).cht",
+"sha": "093836af7e766d846d12545deb7187347e00de63"
+},
+{
+"path": "Reggie Jackson Baseball (USA) (Action Replay).cht",
+"sha": "f4896532cb124463411626921dadc9cff58de06b"
+},
+{
+"path": "Reggie Jackson Baseball (USA).cht",
+"sha": "6eebb2f6dd3fcacae33382e9b8b77c40962390e1"
+},
+{
+"path": "Renegade (Europe) (Action Replay).cht",
+"sha": "3f43e79f524c2ad02931941c56bb85aa7fa0a7c5"
+},
+{
+"path": "Renegade (Europe, Brazil).cht",
+"sha": "6b8a2765367d9ed32c001d92130322dc83fa15a7"
+},
+{
+"path": "Rescue Mission (USA, Europe) (Action Replay).cht",
+"sha": "3eaf518230c4b7ff7ba347aabbad4c2cae6960fa"
+},
+{
+"path": "Rescue Mission (USA, Europe, Brazil).cht",
+"sha": "d3427ce40ce83dbd558547e46776cd1fd8d3fd9b"
+},
+{
+"path": "RoboCop 3 (Europe) (Action Replay).cht",
+"sha": "a91031523fa7e78f3fe7c0a851a08df469a3954a"
+},
+{
+"path": "RoboCop 3 (Europe, Brazil).cht",
+"sha": "054365c2ec7ebc2df66cb6b694141a599cc9de88"
+},
+{
+"path": "RoboCop versus The Terminator (Europe) (Action Replay).cht",
+"sha": "85c7d65041dff2fa990560f1fa15f22222510cc7"
+},
+{
+"path": "RoboCop versus The Terminator (Europe, Brazil).cht",
+"sha": "a4c71dbe9bcc1d082f8705fec2d81b4933cdaea5"
+},
+{
+"path": "Rocky (World) (Action Replay).cht",
+"sha": "24e5bfc9b5b19969fb8b201c0b961d0545eb0def"
+},
+{
+"path": "Rocky (World).cht",
+"sha": "22eb3c85bc5f020e2322c406f9169f0bd3cd54f4"
+},
+{
+"path": "Running Battle (Europe) (Action Replay).cht",
+"sha": "d53c888b727221296954351c3d6cdb072a0ff4ac"
+},
+{
+"path": "Running Battle (Europe, Brazil).cht",
+"sha": "a4e85402161dc5043342556f0cc24e283ef65a26"
+},
+{
+"path": "SDI (Japan).cht",
+"sha": "380d882fc527d6930196eb0ca8ea3d1b6513bc71"
+},
+{
+"path": "Sagaia (Europe) (Action Replay).cht",
+"sha": "baf83d6996ee09a5d9e6aa88381e50ed82f5ebb4"
+},
+{
+"path": "Sagaia (Europe, Brazil).cht",
+"sha": "37c0276dcd703f9914973e74d8f4eaacf5514c80"
+},
+{
+"path": "Sapo Xule - O Mestre do Kung Fu (Brazil) (Action Replay) (diff).cht",
+"sha": "602e50772b1e8f4db25dd202b00c38d80e2fb855"
+},
+{
+"path": "Sapo Xule - O Mestre do Kung Fu (Brazil).cht",
+"sha": "2644fade3586190b2cc0aac7d9a5882a6b99cb7e"
+},
+{
+"path": "Sapo Xule - S.O.S Lagoa Poluida (Brazil) (Action Replay).cht",
+"sha": "21c411db6746b055a2babe700109d123143302d4"
+},
+{
+"path": "Sapo Xule - S.O.S. Lagoa Poluida (Brazil, Portugal).cht",
+"sha": "936fc8aa403a6ec3c93a3f86b5aadec1a5f40608"
+},
+{
+"path": "Sapo Xule vs. Os Invasores do Brejo (Brazil) (Action Replay).cht",
+"sha": "f41f6a028c44fd8f79ae0351c40e6b53b0f70c7d"
+},
+{
+"path": "Sapo Xule vs. Os Invasores do Brejo (Brazil).cht",
+"sha": "8955ddfa459c40889f0a3bd244d473f752937172"
+},
+{
+"path": "Satellite 7 (Japan).cht",
+"sha": "ca2b9b4bbcfe9b99b3204afaaf0308439d43b8f2"
+},
+{
+"path": "Schtroumpfs Autour du Monde, Les (Europe) (En,Fr,De,Es).cht",
+"sha": "74b6a2b2cff865f879594ec219884a40eb98debb"
+},
+{
+"path": "Scramble Spirits (Europe) (Action Replay).cht",
+"sha": "22e2c640ca80bb1009b5260931a554e67a2d9f89"
+},
+{
+"path": "Scramble Spirits (Europe, Brazil).cht",
+"sha": "306d3e1ea5889eed56e8256eb6230c1712c8b707"
+},
+{
+"path": "Secret Command (Europe) (Action Replay).cht",
+"sha": "925e61209ed6dddadb58c29c7814d134cf2dd463"
+},
+{
+"path": "Secret Command (Europe).cht",
+"sha": "4f4898291d153e9107bcf703f88b8d1ab2f0bdba"
+},
+{
+"path": "Sega World Tournament Golf (Europe) (Action Replay).cht",
+"sha": "054c2ee7c976bd8a3d3a24651f4e889c08f5007f"
+},
+{
+"path": "Sega World Tournament Golf (Europe, Brazil).cht",
+"sha": "fe8483551b0c928ab3ea957cb38cd34e0a671b7f"
+},
+{
+"path": "Seishun Scandal (Japan) (Action Replay).cht",
+"sha": "85b80642f47b95d54495ec2a0c5d50f2493aee9a"
+},
+{
+"path": "Seishun Scandal (Japan).cht",
+"sha": "4d5d12fdbd7ed1a90b82c26d475a4c42c4831d22"
+},
+{
+"path": "Sensible Soccer (Europe) (Action Replay).cht",
+"sha": "02a424d563ce6e759fac3eb38525cd487237a23e"
+},
+{
+"path": "Sensible Soccer (Europe).cht",
+"sha": "88fcc1e78dd855048a21bee01bc744894c9c66b5"
+},
+{
+"path": "Shadow Dancer (Europe) (Action Replay).cht",
+"sha": "8975ab0f62d0689aa0e17bb48a86b90c7e72f2fc"
+},
+{
+"path": "Shadow Dancer - The Secret of Shinobi _ Shadow Dancer (Europe, Brazil).cht",
+"sha": "df0d7d599a438a4fb3c78a3d7da7b36cc319eb05"
+},
+{
+"path": "Shadow of the Beast (Europe) (Action Replay).cht",
+"sha": "64842c086e67ac40a408e8b64285273ad1d68b06"
+},
+{
+"path": "Shadow of the Beast (Europe, Brazil).cht",
+"sha": "4c56d6529abf4cad67b98162f30e4f9a50dac655"
+},
+{
+"path": "Shanghai (USA, Europe) (Action Replay).cht",
+"sha": "625daf704a7ec56aac2d5843e19a3e0966b9cda4"
+},
+{
+"path": "Shanghai (USA, Europe).cht",
+"sha": "cf82b915a1f3dede9748cb62068c81aadf498e5f"
+},
+{
+"path": "Shinobi (Japan, Brazil).cht",
+"sha": "5f6b5e2e6d74d5a2ff14f95c30e794d1f1555f09"
+},
+{
+"path": "Shinobi (Rumbles).cht",
+"sha": "8d3d814c278685f14321e52dee25ff26c2ee32ae"
+},
+{
+"path": "Shinobi (USA, Europe, Brazil) (Rev 1).cht",
+"sha": "2772585bf604b79732e9f34d46aec7c862530ada"
+},
+{
+"path": "Shinobi (World) (Action Replay).cht",
+"sha": "9c6512785aca9238e9f4a529919dbb406a22c672"
+},
+{
+"path": "Shooting Gallery (USA, Europe) (Action Replay).cht",
+"sha": "258365ec1ba0f436f11efa540264829f36670ef6"
+},
+{
+"path": "Shooting Gallery (USA, Europe, Brazil).cht",
+"sha": "390c16dc17e77ecafc26fddaf673cb2be69f8fef"
+},
+{
+"path": "Simpsons, The - Bart vs. the Space Mutants (Europe) (Action Replay).cht",
+"sha": "472f99b2d88bc45fc36e666422e2dab1a88cc09c"
+},
+{
+"path": "Simpsons, The - Bart vs. the Space Mutants (Europe, Brazil).cht",
+"sha": "577e0e320dd010308e12b96b388a008c0910427f"
+},
+{
+"path": "Simpsons, The - Bart vs. the World (Europe) (Action Replay).cht",
+"sha": "a4a2236c8fc301bc27f8f1b2ff0461407438483e"
+},
+{
+"path": "Simpsons, The - Bart vs. the World (Europe, Brazil).cht",
+"sha": "01d375f67aea4b3d0d770777f650b536f208b718"
+},
+{
+"path": "Sitio do Picapau Amarelo (Brazil) (Action Replay).cht",
+"sha": "5b40e34d11e643c4260339511a69d16b6088d5a5"
+},
+{
+"path": "Sitio do Picapau Amarelo (Brazil).cht",
+"sha": "740ea7395169b01708d8c5f42930c44ca05770ad"
+},
+{
+"path": "Slap Shot (USA, Brazil).cht",
+"sha": "d985de68e05053aa596ea9c6c57ace111eb52277"
+},
+{
+"path": "Slap Shot (USA, Europe) (Action Replay).cht",
+"sha": "8820ff291cea3d247dc2b9ba128b3804b1bce5f6"
+},
+{
+"path": "Slider (Brazil) (Action Replay).cht",
+"sha": "51de8424fb65e151ed37575cfe739e4455b4d888"
+},
+{
+"path": "Smurfs 2, The (Europe) (Action Replay).cht",
+"sha": "2d969cd5b5601ca7f175759320b5a8a3360f39b3"
+},
+{
+"path": "Smurfs, The (Europe) (Action Replay).cht",
+"sha": "6336d4cbfff90bbbcb4ff7b071d3d634d555fa38"
+},
+{
+"path": "Smurfs, The (Europe, Brazil) (En,Fr,De,Es).cht",
+"sha": "699c58140f2e84866b8e2bf926c60b0b8b3fa5ae"
+},
+{
+"path": "Solomon no Kagi - Oujo Rihita no Namida (Japan) (Action Replay).cht",
+"sha": "ddefac910e0285b2d8f597fea50694ad9e73a20d"
+},
+{
+"path": "Solomon no Kagi - Oujo Rihita no Namida (Japan).cht",
+"sha": "682d8bf25a51e700b1becb4938effef111ecbdad"
+},
+{
+"path": "Sonic Blast (Brazil) (Action Replay).cht",
+"sha": "58defbd74d6f164e9361f5456ed4224c7e3ffcf1"
+},
+{
+"path": "Sonic Blast (Brazil).cht",
+"sha": "01a154b3e3064ae2b20192c882e68bbadeb4a182"
+},
+{
+"path": "Sonic Blast (Rumbles).cht",
+"sha": "1b76311672e39f7b1396ed3e810a9c169d55d3d5"
+},
+{
+"path": "Sonic Chaos (Europe) (Action Replay).cht",
+"sha": "431c58feaa2f22d5937ac75b474c34eb64df3ac6"
+},
+{
+"path": "Sonic Chaos (Europe, Brazil).cht",
+"sha": "0cac3802cef1e2384e9441db8f92c679cbdb0f8a"
+},
+{
+"path": "Sonic Chaos (Rumbles).cht",
+"sha": "d4664db4980ba9cd9c3f256ce3b934670d5aa9a4"
+},
+{
+"path": "Sonic Spinball (Europe, Brazil).cht",
+"sha": "2120886acf3d5e333a767e52741b3624870df7cc"
+},
+{
+"path": "Sonic The Hedgehog (Rumbles).cht",
+"sha": "35ccd020d83e91b62fca0cc79d85d1e37184e5fe"
+},
+{
+"path": "Sonic The Hedgehog (USA, Europe) (Action Replay).cht",
+"sha": "a1366a0860be51bb5942a1b1327cfd29e177b376"
+},
+{
+"path": "Sonic The Hedgehog (USA, Europe, Brazil).cht",
+"sha": "1adf9ea962eb903d6c2131c3dd863edaa6348371"
+},
+{
+"path": "Sonic The Hedgehog 2 (Europe) (Action Replay).cht",
+"sha": "3c64990c3ce47aea56e306d532ebdc9ed6663e35"
+},
+{
+"path": "Sonic The Hedgehog 2 (Europe, Brazil) (Rev 1).cht",
+"sha": "af473dab203f213c3642683028833781bad2900b"
+},
+{
+"path": "Sonic The Hedgehog 2 (Europe, Brazil).cht",
+"sha": "bde4a023139556624555d03c62fc0d1ae756414e"
+},
+{
+"path": "Sonic The Hedgehog 2 (Rumbles).cht",
+"sha": "c9a3b53de6783a41bef2548e9118e32f60c3fe1d"
+},
+{
+"path": "Sonic The Hedgehog Spinball (Europe) (Action Replay).cht",
+"sha": "b61ae6dd6cfd0e6315cbbc1d3fe29fea3f19e67a"
+},
+{
+"path": "Sonic The Hedgehog VS os Mauniks.cht",
+"sha": "a29575bd0973f2db37cbbca3fa20e668cb9579af"
+},
+{
+"path": "Sonic The Hedgehog versus Os Mauniks (Brazil) (Action Replay).cht",
+"sha": "eb50a296d99d15cd64c4fe6f419cc1ce5ba4e2bd"
+},
+{
+"path": "Space Gun (Europe).cht",
+"sha": "72701c138482f85ed791f55d7e29beb2f6e5d7d4"
+},
+{
+"path": "Space Harrier (Europe).cht",
+"sha": "6808cf6a2f7e161332ab806bb21b7385bea28401"
+},
+{
+"path": "Space Harrier (Japan, USA).cht",
+"sha": "c3eba77ab601171f60b9d49c2e8b94d78f07c6a3"
+},
+{
+"path": "Space Harrier (World) (Action Replay).cht",
+"sha": "89e5bb0a650f71ec449f26fcc57413fc51d2be8b"
+},
+{
+"path": "Space Harrier 3-D (USA, Europe) (Action Replay).cht",
+"sha": "53312a745856a74e4bb2f5d08de5f234b5f14464"
+},
+{
+"path": "Space Harrier 3-D _ Space Harrier 3D (USA, Europe, Brazil).cht",
+"sha": "c5e8b33045934d4c5a25008407edf5b9b932eaac"
+},
+{
+"path": "Space Harrier 3D (Japan).cht",
+"sha": "914b7c23222b52a5ecc1af410370d39d827d4323"
+},
+{
+"path": "Special Criminal Investigation (Europe) (Action Replay).cht",
+"sha": "7fa6ba49b5d1a196371979be60f905dfedbbe8e5"
+},
+{
+"path": "Special Criminal Investigation (Europe).cht",
+"sha": "f46cbfb82c02bf737eb76bf1f7284d685434b2f3"
+},
+{
+"path": "Speedball (Europe) (Action Replay).cht",
+"sha": "a63e096947ac9e604741930748c6c1108680f0ee"
+},
+{
+"path": "Speedball (Europe) (Rev 1).cht",
+"sha": "52dfc555b1ee0b8cdd78bdc966fa91eab8c72848"
+},
+{
+"path": "Speedball (Europe).cht",
+"sha": "52dfc555b1ee0b8cdd78bdc966fa91eab8c72848"
+},
+{
+"path": "Speedball 2 (Europe) (Action Replay).cht",
+"sha": "238ef6489c3722b3f32d5d627601f1d2966456bf"
+},
+{
+"path": "Speedball 2 (Europe).cht",
+"sha": "9d0603ee1f34eb8937363b2160d8231753d56872"
+},
+{
+"path": "SpellCaster (USA, Europe) (Action Replay) (diff).cht",
+"sha": "572659cf4555152532f89e143665db2a9349cdbf"
+},
+{
+"path": "SpellCaster (USA, Europe, Brazil).cht",
+"sha": "7dbb68383b608ec1194e643547feda71fe482b11"
+},
+{
+"path": "Spellcaster (USA, Europe) (Action Replay).cht",
+"sha": "21a1d56d77b3108117a965bff5519444eb6679d5"
+},
+{
+"path": "Spider-Man (USA, Europe, Brazil).cht",
+"sha": "8527eeff63e8523fbe6f1bb0773046f03c91699e"
+},
+{
+"path": "Spider-Man - Return of the Sinister Six (Europe) (Action Replay).cht",
+"sha": "c693b88ee28f1e6e3c5f5371959ec0604246cd61"
+},
+{
+"path": "Spider-Man - Return of the Sinister Six (Europe, Brazil).cht",
+"sha": "6b09d84278326a8a97bc7fca043ca0a67e442c1b"
+},
+{
+"path": "Spider-Man vs. The Kingpin (USA, Europe) (Action Replay).cht",
+"sha": "c7b9dcb200814141225dc1b7308b549ed4d88ee7"
+},
+{
+"path": "Spy vs Spy (Japan, Taiwan) (Action Replay).cht",
+"sha": "860b036cb117e6e3a0e6a177414045877081aedd"
+},
+{
+"path": "Spy vs Spy (USA, Europe, Brazil).cht",
+"sha": "33a77fcbcd64c37e2eb5e78b8fd49b1a4ebc3e86"
+},
+{
+"path": "Star Wars (Europe) (Action Replay).cht",
+"sha": "0531adbd482c3ee0cc68aa3170b13f91e63c36f6"
+},
+{
+"path": "Star Wars (Europe, Brazil).cht",
+"sha": "302eb08f748cd4e31ad9e031e1f66d0d382211bc"
+},
+{
+"path": "Star Wars (Rumbles).cht",
+"sha": "199889d01186296568e7d70ac023f381b71bf298"
+},
+{
+"path": "Street Fighter II (Brazil) (Action Replay).cht",
+"sha": "fbb02d6b35ee5a378c8e6dafd3bd31c1e27f889a"
+},
+{
+"path": "Street Fighter II' (Brazil).cht",
+"sha": "6036bfd80d6f25476ec67e2565325fe27965afb4"
+},
+{
+"path": "Streets of Rage (Europe) (Action Replay).cht",
+"sha": "d759d701b016215291b052f5a8159a7155ef1c80"
+},
+{
+"path": "Streets of Rage (Europe, Brazil).cht",
+"sha": "db25186d2cb967adf99d253b5a4757421beb03e1"
+},
+{
+"path": "Streets of Rage II (Europe) (Action Replay).cht",
+"sha": "42255bee419201f848efd38eec06dd94cfe74c9f"
+},
+{
+"path": "Streets of Rage II (Europe, Brazil).cht",
+"sha": "a9e3a804393bb7e4f4d88532d0c0ba73e7093b5d"
+},
+{
+"path": "Strider (USA, Europe) (Action Replay).cht",
+"sha": "821228ba3cba1f627a1ba3e8db6b406c022034e4"
+},
+{
+"path": "Strider (USA, Europe, Brazil).cht",
+"sha": "e5fe7fc85f956c3d4466f8efbcde68e05b527868"
+},
+{
+"path": "Strider II (Europe) (Action Replay).cht",
+"sha": "60a724e228e968842d400297f05475351b168055"
+},
+{
+"path": "Strider II (Europe, Brazil).cht",
+"sha": "7d3f805571840bccd07348c4dbd8101d32d688d2"
+},
+{
+"path": "Submarine Attack (Europe) (Action Replay).cht",
+"sha": "d2a26070a1b7b4278266ea5ff0cb9138e8f165bf"
+},
+{
+"path": "Submarine Attack (Europe, Brazil).cht",
+"sha": "18e75e4e7aed62b8b8b9882ede88cb98b07a37bb"
+},
+{
+"path": "Sukeban Deka II - Shoujo Tekkamen Densetsu (Japan).cht",
+"sha": "7084071afad76c6b559598f19325e8d81c49c61e"
+},
+{
+"path": "Summer Games (Europe, Brazil) (Beta).cht",
+"sha": "e8e3b7c83cbe46b6e3ad84615b938452d390fa43"
+},
+{
+"path": "Summer Games _ Jogos Olimpicos (Europe, Brazil).cht",
+"sha": "38aa70be324a2deeaaccd6e3e9de36a979f7dffd"
+},
+{
+"path": "Super Golf (Europe) (Beta).cht",
+"sha": "8ace1c4df3ebe72a2eb244361698d6b1d4292d10"
+},
+{
+"path": "Super Kick Off (Europe) (Action Replay).cht",
+"sha": "0a3e0384e241fac4bb65ad35d967d5c0e3637ebb"
+},
+{
+"path": "Super Kick Off (Europe, Brazil) (En,Fr,De,Es,It,Nl,Pt,Sv).cht",
+"sha": "5d3689dcb4591fbb2454bc440ba8cef47dac1ad4"
+},
+{
+"path": "Super Monaco GP (Europe, Brazil).cht",
+"sha": "0abd32a50033833f1324e8d44cb1e28a2acd1b56"
+},
+{
+"path": "Super Monaco GP (USA).cht",
+"sha": "9b3d15eb2fd3e6da690644bf2b8dd55dcf958904"
+},
+{
+"path": "Super Monaco GP (USA, Europe) (Action Replay).cht",
+"sha": "92e81a5a6d51c8b7303ce339bc3bcff0769af102"
+},
+{
+"path": "Super Off Road (Europe) (Action Replay).cht",
+"sha": "a486a0dca98abbc6d4408664e9b62ae5f94a9fe4"
+},
+{
+"path": "Super Off Road (Europe).cht",
+"sha": "c609ee11f73b8eea13626ab8d38e3bd56c736421"
+},
+{
+"path": "Super Racing (Japan) (Action Replay).cht",
+"sha": "4bafc9fbc3c72ebd2da178f4714a55c26f3b5ae5"
+},
+{
+"path": "Super Racing.cht",
+"sha": "3e71e243e5c98e57596fad927fa096d33914f8c9"
+},
+{
+"path": "Super Smash T.V. (Europe) (Action Replay).cht",
+"sha": "d3985bb029b9a9c4fbf640f6cf6bfaedeb87f0a6"
+},
+{
+"path": "Super Smash T.V. (Europe).cht",
+"sha": "ac21c3628b5a91534da615e005b8d9bc6b880016"
+},
+{
+"path": "Super Space Invaders (Europe) (Action Replay).cht",
+"sha": "e587126fdfbe5c16ecdc6f0bc6ccc5b4d6e902f7"
+},
+{
+"path": "Super Space Invaders (Europe).cht",
+"sha": "78fc77a29e8eefc228738649fc9bae6982ee52e4"
+},
+{
+"path": "Super Tennis (USA, Europe) (Action Replay).cht",
+"sha": "5c011e862c1388de78bcb8fe0940f95cc13bced7"
+},
+{
+"path": "Super Tennis (USA, Europe).cht",
+"sha": "e7fd32a33961ac0f27a8530cb248be0965a409b5"
+},
+{
+"path": "Super Tetris (Korea) (Action Replay).cht",
+"sha": "ba35ead18d94089623a3302f35dc3392246f5e5a"
+},
+{
+"path": "Super Tetris (Korea) (Unl).cht",
+"sha": "573e68bfbec5fdb665c2634862c301b0c4c01911"
+},
+{
+"path": "Super Wonder Boy - Monster World (Japan) (Action Replay).cht",
+"sha": "ad6137ca578f02f1af83067d9799c3e101545736"
+},
+{
+"path": "Super Wonder Boy - Monster World (Japan).cht",
+"sha": "fdf13f778ac4291d84199bad1eca6ff49bf6c8e8"
+},
+{
+"path": "Super Wonder Boy _ Wonder Boy (Japan, Europe).cht",
+"sha": "a6eb6c01eef3d16e01d896bfc179178a26e12cf9"
+},
+{
+"path": "Superman - The Man of Steel (Europe) (Action Replay).cht",
+"sha": "b6b3355d9c04786fde27bdb208144f9b5c8fcc2f"
+},
+{
+"path": "Superman - The Man of Steel (Europe, Brazil).cht",
+"sha": "330797e362b82ab38389c3c36cbdf3a8966c8292"
+},
+{
+"path": "T2 - The Arcade Game (Europe) (Action Replay).cht",
+"sha": "47ec17418fa2a7d5d539be50b03a0f548627b61d"
+},
+{
+"path": "T2 - The Arcade Game (Europe).cht",
+"sha": "d138c7de831a929c0fad77e20a3458b5358959ae"
+},
+{
+"path": "Taito Chase H.Q. (Europe) (Action Replay).cht",
+"sha": "997e99856c9b32409dc4af83204f7b4fa95f4e93"
+},
+{
+"path": "Taito Chase H.Q. (Europe).cht",
+"sha": "f3556fa35edb3223875305a014c123a7f5509812"
+},
+{
+"path": "Taz in Escape from Mars (Brazil).cht",
+"sha": "7b41b75e2212a9398d501acb8631392d441fe339"
+},
+{
+"path": "Taz-Mania (Europe) (Action Replay).cht",
+"sha": "178710c3e5767b4bd66f1dd06fa488d966cb7f98"
+},
+{
+"path": "Taz-Mania (Europe, Brazil).cht",
+"sha": "e6973a57162a8772ad664da35961fb370929ab71"
+},
+{
+"path": "Tecmo World Cup '92 (Europe) (Action Replay).cht",
+"sha": "8cf289468abdc74b4ba3b877086ee37cc3cefb19"
+},
+{
+"path": "Tecmo World Cup '92 (Europe) (Beta).cht",
+"sha": "55d83cf856e5886d0e2b29eac019e54d6e279759"
+},
+{
+"path": "Tecmo World Cup '93 (Europe) (Action Replay).cht",
+"sha": "efef1af6f17825575f0544d16d0882d3d3e86b64"
+},
+{
+"path": "Tecmo World Cup '93 (Europe).cht",
+"sha": "6e1585aa5a14466911cef8587e74ecb9c9761c84"
+},
+{
+"path": "Teddy Boy (Rumbles).cht",
+"sha": "17ac0852cce9bb5f4e8ed8820ce388c7d61e24f0"
+},
+{
+"path": "Teddy Boy (USA, Europe) (Action Replay).cht",
+"sha": "d3f7aad4ced636d095ee463a8265d012cecd3ddc"
+},
+{
+"path": "Teddy Boy (USA, Europe, Brazil).cht",
+"sha": "0f36863fe51449cd9661ff5ec4d2efe0ede13b83"
+},
+{
+"path": "Tennis Ace (Europe) (Action Replay).cht",
+"sha": "9f715003c7909bb244a3f720309f43768320b1b4"
+},
+{
+"path": "Tennis Ace _ Super Tennis (Europe, Brazil).cht",
+"sha": "85c975e0b382c6902647aa550260f34726919720"
+},
+{
+"path": "Terminator 2 - Judgment Day (Europe) (Action Replay).cht",
+"sha": "5eefdf445939ab4ade40e77892d3c2df54f1df9c"
+},
+{
+"path": "Terminator 2 - Judgment Day (Europe).cht",
+"sha": "5f1df667f3c7e54473c5d7467ec79858c08de5e4"
+},
+{
+"path": "Terminator, The (Europe).cht",
+"sha": "c2e77d06318a60033cb63e3fec1cfd0ce4fefad8"
+},
+{
+"path": "Terminator, The (Europe, Brazil) (Action Replay).cht",
+"sha": "281c8499b371906193627f2eda2f84092fccb68b"
+},
+{
+"path": "Thunder Blade (USA, Europe, Brazil).cht",
+"sha": "709e864efe9990972ec01c8b993a8d4edd9306b4"
+},
+{
+"path": "Thunder Blade (World) (Action Replay).cht",
+"sha": "8fe5d8b66ce6edf4f2d9d701683cfb358e4b6729"
+},
+{
+"path": "Time Soldiers (USA, Europe) (Action Replay).cht",
+"sha": "4eccb7c4f0e621e07423477aeda2392357d8726e"
+},
+{
+"path": "Time Soldiers (USA, Europe, Brazil).cht",
+"sha": "7d9343cf6dbee7e8cbdd263a7bb0f10a8d90268c"
+},
+{
+"path": "Tom and Jerry - The Movie (Europe) (Action Replay).cht",
+"sha": "95f81cca2b3cb65f6ad770e61bfe01557ec06196"
+},
+{
+"path": "Tom and Jerry - The Movie (Europe, Brazil).cht",
+"sha": "b96d9e8db1ae8440689abbec1a65d9820925eab3"
+},
+{
+"path": "TransBot (USA, Europe) (Action Replay) (diff).cht",
+"sha": "0fcc33ed9bd41db6b0b52fc0290cdcca5fbc32c4"
+},
+{
+"path": "TransBot (USA, Europe) (Action Replay).cht",
+"sha": "b627e4a72a89edd4afa85b9f2d9141e141d617ed"
+},
+{
+"path": "TransBot (USA, Europe, Brazil).cht",
+"sha": "a634ace113ba610d889df171e2b49f76f290c4ea"
+},
+{
+"path": "Treinamento Do Mymo (Brazil) (Action Replay).cht",
+"sha": "eb50a296d99d15cd64c4fe6f419cc1ce5ba4e2bd"
+},
+{
+"path": "Treinamento Do Mymo.cht",
+"sha": "a29575bd0973f2db37cbbca3fa20e668cb9579af"
+},
+{
+"path": "Turma da Monica em O Resgate (Brazil).cht",
+"sha": "9551a3f444ff66eb0ec829f1abf334a9ed8ebaf3"
+},
+{
+"path": "Ultima IV - Quest of the Avatar (Europe) (Action Replay).cht",
+"sha": "c0c53bf1d496118b08a1982d76c71c2a416415ff"
+},
+{
+"path": "Ultima IV - Quest of the Avatar (Europe, Brazil).cht",
+"sha": "ace0dac3930e56dbae7143f3c3fee773b189d87a"
+},
+{
+"path": "Ultimate Soccer (Europe) (Action Replay).cht",
+"sha": "6dd28c695f11b2f8993c97f2ef62ee48e425933b"
+},
+{
+"path": "Ultimate Soccer (Europe, Brazil) (En,Fr,De,Es,It).cht",
+"sha": "1a730adbb4c4919a783780dc1ac372e76f35f07c"
+},
+{
+"path": "Vampire (Europe) (Beta).cht",
+"sha": "a0bdde2b1f766e2ce2e79ee434cf9d0606ffc387"
+},
+{
+"path": "Vigilante (USA, Europe) (Action Replay).cht",
+"sha": "7b7244c11e60f6b9adf00c6e597f9e79799aa3ff"
+},
+{
+"path": "Vigilante (USA, Europe, Brazil).cht",
+"sha": "494d1ba64a8166d6712a24f165643b67637be1f0"
+},
+{
+"path": "Virtua Fighter Animation (Brazil).cht",
+"sha": "94cd9947387c69ac5ceea5440c708cd4041aec26"
+},
+{
+"path": "Walter Payton Football (USA) (Action Replay).cht",
+"sha": "67b092a529454cedee057cba15aab4fa2933d248"
+},
+{
+"path": "Walter Payton Football (USA).cht",
+"sha": "8d7e28306bbe1f37538a1eceb83a56b1fe6a495a"
+},
+{
+"path": "Wanted (USA, Europe) (Action Replay).cht",
+"sha": "9c8d0a1d77c4347b5995c0bf48d328bdb9e37096"
+},
+{
+"path": "Wanted (USA, Europe, Brazil).cht",
+"sha": "23bbdcdcee60f08470b600283311799d8333c0b2"
+},
+{
+"path": "Wimbledon (Europe) (Action Replay).cht",
+"sha": "dfd901d0a38c7580180a14772a59f4c600a458fd"
+},
+{
+"path": "Wimbledon (Europe).cht",
+"sha": "d315f6343f14596c829d0f4cde4512140f5cf1f8"
+},
+{
+"path": "Wimbledon II (Europe) (Action Replay).cht",
+"sha": "9a06a5094dff9d816c0d1c45522034cd7498eefe"
+},
+{
+"path": "Wimbledon II _ Wimbledon (Europe, Brazil).cht",
+"sha": "206deb31e89305c68e71a23d0957b5e029ab6b3b"
+},
+{
+"path": "Winter Olympics (Europe) (En,Fr,De,Es,It,Pt,Sv,No).cht",
+"sha": "3cd4ba970ca1118dabb812d83337d046b373589b"
+},
+{
+"path": "Winter Olympics - Lillehammer '94 (Europe, Brazil) (Action Replay).cht",
+"sha": "301e5e94d6fa76cf6e71b9e68beae61ca1da6e09"
+},
+{
+"path": "Wolfchild (Europe) (Action Replay).cht",
+"sha": "9984db40bf35a659c3bae8d4314c84272ab5e834"
+},
+{
+"path": "Wolfchild (Europe, Brazil).cht",
+"sha": "b52e94a7eb714be4e79dce843a01a21341a934ca"
+},
+{
+"path": "Wonder Boy (USA, Europe) (Action Replay).cht",
+"sha": "c28190da5284dff37986552aaac68736df66ae20"
+},
+{
+"path": "Wonder Boy (USA, Europe, Brazil) (Rev 1).cht",
+"sha": "8eb02e51bd6f708c6ef64151d0223cf204a42472"
+},
+{
+"path": "Wonder Boy 2 (Rumbles).cht",
+"sha": "a3d82add7f0afd7657c71abe3a22a0e7393f082e"
+},
+{
+"path": "Wonder Boy III - The Dragon's Trap (USA, Europe (Brazil) (Action Replay).cht",
+"sha": "f86ff271668f9cb878a19d9bb0f763cdb9f84770"
+},
+{
+"path": "Wonder Boy III - The Dragon's Trap (USA, Europe) (Action Replay).cht",
+"sha": "24ac6c8806891897fcd982a691a5375b78db1b8b"
+},
+{
+"path": "Wonder Boy III - The Dragon's Trap (USA, Europe).cht",
+"sha": "c310de8f60e204bee39484bfe6e5387061985f67"
+},
+{
+"path": "Wonder Boy in Monster Land (USA, Europe) (Action Replay).cht",
+"sha": "eb227521f617e7bfddb6c9b03884f3086da6fa66"
+},
+{
+"path": "Wonder Boy in Monster Land (USA, Europe).cht",
+"sha": "45c69c4eb5ac63e3c7acb01052bedb0f7c650e3c"
+},
+{
+"path": "Wonder Boy in Monster World (Europe) (Action Replay).cht",
+"sha": "3c4aa9cd127cabaf2a45ce612cc641b331d4cd53"
+},
+{
+"path": "Wonder Boy in Monster World (Europe).cht",
+"sha": "ea1b927ac1c7c1d7795ed7b2846989a0a230c0bb"
+},
+{
+"path": "Woody Pop - Shinjinrui no Block Kuzushi (Japan) (Action Replay).cht",
+"sha": "6dc6d95b9f9662e5510e0fd73f2536e69ace9beb"
+},
+{
+"path": "Woody Pop - Shinjinrui no Block Kuzushi (Japan).cht",
+"sha": "2428542aacbfc4a732a9b099fbd9cf281dde8dd5"
+},
+{
+"path": "World Class Leader Board (Europe) (Action Replay).cht",
+"sha": "cc368037e504507f7bb72d743a7b40c4c5744b46"
+},
+{
+"path": "World Class Leader Board (Europe, Brazil).cht",
+"sha": "75f846f620ad021526bbce4a01833c4ab920bc56"
+},
+{
+"path": "World Cup Italia '90 (Europe) (Action Replay).cht",
+"sha": "13c5ebfac52a09c357337d1003fd0e8e7b356ff6"
+},
+{
+"path": "World Cup Italia '90 _ Super Futebol II (Europe, Brazil).cht",
+"sha": "698aac3ecfd33d1a6fc12ef692790709248a44ba"
+},
+{
+"path": "World Cup USA 94 (Europe) (Action Replay).cht",
+"sha": "9d4dfa0ba7d10f33ff06c865f7d296a91d6ee4aa"
+},
+{
+"path": "World Cup USA 94 (Europe, Brazil) (En,Fr,De,Es,It,Nl,Pt,Sv).cht",
+"sha": "de7187290207fc8f0b272b0f0e06b155222c4626"
+},
+{
+"path": "World Games (Europe, Brazil).cht",
+"sha": "d9b735d2ea5d8dc2068ab70991071dedeff2ab3d"
+},
+{
+"path": "World Grand Prix (USA, Brazil).cht",
+"sha": "b61090a272b47342356e354ba3c0c5ab3756f187"
+},
+{
+"path": "World Grand Prix (USA, Europe) (Action Replay) (diff).cht",
+"sha": "1058deff4b02d1a89ead6650be6071058b50c7af"
+},
+{
+"path": "World Grand Prix (USA, Europe) (Action Replay).cht",
+"sha": "5b013ac3af828e36147a173344d8feb990c97c99"
+},
+{
+"path": "World Soccer (World) (Action Replay).cht",
+"sha": "2935a940ad6e1460304b1fe573991db625dc30b6"
+},
+{
+"path": "World Soccer _ Great Soccer _ Super Futebol (World).cht",
+"sha": "81fd424aae699172cf48171bed17f9e01d6572a5"
+},
+{
+"path": "X-Men - Mojo World (Brazil) (Action Replay).cht",
+"sha": "3dc956734ac7897abff6b145f35c142ae2246db1"
+},
+{
+"path": "X-Men - Mojo World (Brazil).cht",
+"sha": "b98faa437d81709f4c7fc1b0fa5a08d4670789d5"
+},
+{
+"path": "Xenon 2 - Megablast (Europe) (Action Replay).cht",
+"sha": "2422508e25412a0b389005108e84fa336507bac0"
+},
+{
+"path": "Xenon 2 - Megablast (Europe) (Rev 1).cht",
+"sha": "f90b408abad0cb9d13246770c2e69038f5f6abcd"
+},
+{
+"path": "Xenon 2 - Megablast (Europe).cht",
+"sha": "f90b408abad0cb9d13246770c2e69038f5f6abcd"
+},
+{
+"path": "Ys - The Vanished Omens (USA, Europe) (Action Replay).cht",
+"sha": "6fb31e9162e3a345e622a86a1352bd74ef9c647f"
+},
+{
+"path": "Ys - The Vanished Omens (USA, Europe, Brazil).cht",
+"sha": "c34bbd00107cf48e40f78cd9cc8a362f03a00f70"
+},
+{
+"path": "Zaxxon 3-D (World) (Action Replay).cht",
+"sha": "77ca940cdd30010336ba7adf6824cf04b41e1123"
+},
+{
+"path": "Zaxxon 3-D (World) (Beta).cht",
+"sha": "2e1fd53dbf5b2e21a3a8b7c14eb5889b2b414dd0"
+},
+{
+"path": "Zaxxon 3-D (World).cht",
+"sha": "a1d38acfd904b489af59168b9990b787e2c6ce6e"
+},
+{
+"path": "Zillion (Japan, Europe) (En,Ja).cht",
+"sha": "3d742692c021062de63f331104294c3bbd7a13ef"
+},
+{
+"path": "Zillion (Rumbles).cht",
+"sha": "a04ece11af4847fa4ab318b0bfb47ad0068fb064"
+},
+{
+"path": "Zillion (USA, Europe) (Rev 1).cht",
+"sha": "d5ea347dcf3972079d08287499e36f960cc4e5df"
+},
+{
+"path": "Zillion (World) (Action Replay) (diff).cht",
+"sha": "5d3440b5021da8d6dc960f710f16eac372f65fbd"
+},
+{
+"path": "Zillion (World) (Action Replay).cht",
+"sha": "9560e9ba4c07a9d884c699cb6742401a771a52a1"
+},
+{
+"path": "Zillion II - The Tri Formation (World) (Action Replay).cht",
+"sha": "f5ce63cf44474af539d6f74135161099a86fa85e"
+},
+{
+"path": "Zillion II - The Tri Formation (World).cht",
+"sha": "f5f678b981c422bae1048ac1e0c7928a465d9f5e"
+},
+{
+"path": "Zool - Ninja of the 'Nth' Dimension (Europe) (Action Replay).cht",
+"sha": "bbab8a88e1590351e8a441bfe0dcfd5e42c0fddb"
+},
+{
+"path": "Zool - Ninja of the 'Nth' Dimension (Europe).cht",
+"sha": "afb79aebc621e670fd3241f1e02cd134e29bfa35"
+}
+]
+}

@@ -1,0 +1,13 @@
+# DRAFT for the Cheat Manager and the plugin: no core reads its cheats yet, so it is in no package. See docs/platforms.md.
+name  = Nintendo 64
+tag   = N64
+file  = n64.bin
+id    = XXXX(.9)
+hint  = The 4 letters on the cartridge: NUS-NSME-USA is NSME.
+code  = 8+4
+
+# For the plugin Update Cheat Files (docs/plugin.md)
+games   = Assets/n64/common
+read    = rom 0x3B 0x3F z64 bin
+lists   = libretro/libretro-database/master/cht/Nintendo - Nintendo 64
+licence = CC BY-SA 4.0

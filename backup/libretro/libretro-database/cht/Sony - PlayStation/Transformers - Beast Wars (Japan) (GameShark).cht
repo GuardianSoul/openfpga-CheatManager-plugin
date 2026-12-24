@@ -1,0 +1,22 @@
+cheats = 5 
+
+cheat0_desc = "Infinite Energon"
+cheat0_code = "800DC8B2+0000"
+cheat0_enable = false 
+
+cheat1_desc = "Infinite HP"
+cheat1_code = "800DC714+1518"
+cheat1_enable = false 
+
+cheat2_desc = "Max Score"
+cheat2_code = "800DC8A4+E0FF+800DC8A6+05F5"
+cheat2_enable = false 
+
+cheat3_desc = "Max Weapon"
+cheat3_code = "800DC948+0200"
+cheat3_enable = false 
+
+cheat4_desc = "Press X For Moon Jump"
+cheat4_code = "E00E27D3+00BF+800DC73A+000E"
+cheat4_enable = false 
+

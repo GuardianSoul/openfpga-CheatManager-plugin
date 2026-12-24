@@ -1,0 +1,25 @@
+cheats = 6
+
+cheat0_desc = "Enable Stage Select in Set Up Menu / Options"
+cheat0_code = "6D3C-4FD5"
+cheat0_enable = false
+
+cheat1_desc = "Keep Weapon Level after Getting Hit"
+cheat1_code = "826A-4DA4"
+cheat1_enable = false
+
+cheat2_desc = "Infinite Absorb Charge"
+cheat2_code = "C2B2-C4D1"
+cheat2_enable = false
+
+cheat3_desc = "Infinite Energy"
+cheat3_code = "C269-47A4+C268-4F64"
+cheat3_enable = false
+
+cheat4_desc = "Hit Anywhere by Character 1 (Hikaru)"
+cheat4_code = "6D6E-37D7+416E-3707"
+cheat4_enable = false
+
+cheat5_desc = "Hit Anywhere by Character 2 & 3 (Max & Millia)"
+cheat5_code = "DD66-34D7+DD6B-3FD7+DD65-3467"
+cheat5_enable = false

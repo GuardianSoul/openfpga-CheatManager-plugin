@@ -1,0 +1,460 @@
+{
+"tree": [
+{
+"path": "19 - Neunzehn (Japan) [b].cht",
+"sha": "4afb5b50df1736ecdf8c4382af8e2d92ab73e84f"
+},
+{
+"path": "Adian no Tsue (Japan).cht",
+"sha": "ce8aa7c88c00807635956140c58a1a86da0880ab"
+},
+{
+"path": "Ai Senshi Nicol (Japan) [b].cht",
+"sha": "65ccad941a0d0f21cc1f1c6f65184245398e64a6"
+},
+{
+"path": "Akumajou Dracula (Japan) (Rev 2) (Disk Writer).cht",
+"sha": "547d1a3d316486cb4dd7fb91463f60eba88849ca"
+},
+{
+"path": "Akumajou Dracula (Japan) (v1.0) [b].cht",
+"sha": "f9ec1b9ab0d957a19fc26bd9c2cc586c02f158ec"
+},
+{
+"path": "Akuu Senki Raijin (19xx)(Microcabin Square).cht",
+"sha": "babbd2fe3cdcc37d2d8ba1ec02ceaece50e739dc"
+},
+{
+"path": "Aliens - Alien 2 (Japan) (Proto) [b].cht",
+"sha": "70a45bc0f68e248e52bc061ac8ba6b4e54d807be"
+},
+{
+"path": "All Night Nippon Super Mario Brothers (Japan) (Promotion Card).cht",
+"sha": "eadbd812c520bd0e3d6f2bfe20fff10c16d34745"
+},
+{
+"path": "Armana no Kiseki (Japan).cht",
+"sha": "391be0c38edf91611959b4f39c64ad0e8b6d8ad0"
+},
+{
+"path": "Aspic (1988)(Bothtec).cht",
+"sha": "23d79415838ce23f4834bca51c801aa73286f2f1"
+},
+{
+"path": "Big Challenge! Dogfight Spirit (Japan).cht",
+"sha": "d3331dcca7a94ca71f9bcd41bf95a0fbd97d8fe8"
+},
+{
+"path": "Big Challenge! Go! Go! Bowling (Japan) [b].cht",
+"sha": "52f2efea334b3f3bb9e16884e129b25940070f81"
+},
+{
+"path": "Big Challenge! Gun Fighter (Japan).cht",
+"sha": "cce916ffd5c2f73b569dd2e964936e7ec931486c"
+},
+{
+"path": "Big Challenge! Juudou Senshuken (Japan) [b].cht",
+"sha": "bdca355c41e8cf1363fc1a606d4fd6ca02ce57c7"
+},
+{
+"path": "Bio Miracle Bokutte Upa (Japan).cht",
+"sha": "baab3bc1f3a79f5fc3a3f51d13df3bffaea13271"
+},
+{
+"path": "Bomberman (1985)(Hudson Soft).cht",
+"sha": "e2841c3697a1b86f2a7fe4b87dc43e541e9ab22e"
+},
+{
+"path": "Bubble Bobble (Japan) [b].cht",
+"sha": "87f83c4764caa3452f29355cb3bddb59f4fa0638"
+},
+{
+"path": "Cleopatra no Mahou (1987)(Square).cht",
+"sha": "1778aa48f1511ea88bfe7643294857aa4a3bb62d"
+},
+{
+"path": "Clu Clu Land - Welcome to New Clu Clu Land (1988)(Nintendo).cht",
+"sha": "4338da1e65791f0d3a465d57c561f4b8d96cd837"
+},
+{
+"path": "Cocona World (Japan).cht",
+"sha": "ed9ade40a55c2240b91eca78d1f6dc97f9d94cee"
+},
+{
+"path": "Dandy (19xx)(Pony Canyon).cht",
+"sha": "5d9e0b9b607828ff5a9b8e4360bc4d0d39081b84"
+},
+{
+"path": "Deep Dungeon II - Yuushi no Monshou (Japan) (v1.1) [b].cht",
+"sha": "cbb6f0024cdcddf439fb9212ae24e39d1cbcc3c3"
+},
+{
+"path": "Dirty Pair - Project Eden (Japan) [b].cht",
+"sha": "6085d6f8129383a8fca0d95b8a99d2283e5e855b"
+},
+{
+"path": "Dr. Chaos - Jigoku no Tobira (Japan) [b].cht",
+"sha": "387d01e24d7b6a0afab37b8314a650c615ea0c07"
+},
+{
+"path": "Dracula II - Noroi no Fuuin (Japan).cht",
+"sha": "ce6f4f2afebb745ba389ac1eb59ec551eb980002"
+},
+{
+"path": "Druid - Kyoufu no Tobira (Japan).cht",
+"sha": "de6cb5391ce5e8fef428c88db6db3a7dae5ed900"
+},
+{
+"path": "Eggerland (1987)(Hal Laboratory).cht",
+"sha": "6bc1291ba2f64a65651cc663cda980959bf02861"
+},
+{
+"path": "Eggerland - Souzouhe no Tabidachi (19xx)(HAL Laboratory).cht",
+"sha": "244111dbcaaecd94eb4172b8de71d3104e784622"
+},
+{
+"path": "Electrician (Japan).cht",
+"sha": "d7ebd77b80013b485df64b050721795a1b80ffc6"
+},
+{
+"path": "Esper Dream (Japan) (v1.0) [b].cht",
+"sha": "71b1fd5272a39d117a85b80f82e4a73c3effe316"
+},
+{
+"path": "Falsion (Japan).cht",
+"sha": "6ec1b3a716a76c592adcdfb7de0b9617d500d01a"
+},
+{
+"path": "Famicom Grand Prix - F1 Race (1987)(Nintendo).cht",
+"sha": "f65f25ea23e9183469d9760ed23e8d9c980cccd8"
+},
+{
+"path": "Famicom Grand Prix II - 3D Hot Rally (Japan).cht",
+"sha": "496de93631eef0534f6df30082deac7980b993cd"
+},
+{
+"path": "Famimaga Disk Vol. 1- Hong Kong.cht",
+"sha": "4208b79835aebbe1ea4d8b0329b818d4f7935482"
+},
+{
+"path": "Famimaga Disk Vol. 2 - Panic Space (1990)(Tokuma Shoten Intermedia).cht",
+"sha": "c437c6bb432d1a957ef35b2d5814aac56d675229"
+},
+{
+"path": "Famimaga Disk Vol. 3 - All One (1991)(Tokuma Shoten Intermedia).cht",
+"sha": "664bb9ccba794660814c61d5c45d156dfad08b95"
+},
+{
+"path": "Famimaga Disk Vol. 4 - Clox (1991)(Tokuma Shoten Intermedia).cht",
+"sha": "4746f7ec1cf32be52b5ed2b620a0ff6d1b411f96"
+},
+{
+"path": "Famimaga Disk Vol. 5 - Puyo Puyo (1991)(Tokuma Shoten Intermedia).cht",
+"sha": "4ceeae07f9372cb14ed5d84cd0d6303698e4d8d4"
+},
+{
+"path": "Famimaga Disk Vol. 6 - Janken Disk Shiro (1992)(Tokuma Shoten Intermedia).cht",
+"sha": "047ad7283cb0618a5ce3c36b81bdb4586364e619"
+},
+{
+"path": "Final Command - Akai Yousai (Japan).cht",
+"sha": "29fb423c57cf027e000bfe59cf720f3aa9ef574b"
+},
+{
+"path": "Fire Bam (1988)(Hal Laboratory).cht",
+"sha": "c8d94119fdee34bb5c7d5782dba5e6fd0587c300"
+},
+{
+"path": "Fire Rock (Japan).cht",
+"sha": "4a3fed1ab0dcf0c4b0dc856d466423a02ffb1fad"
+},
+{
+"path": "Fuuun Shaolin Kyo (1987)(Jaleco).cht",
+"sha": "c6c3d211564e934a5cc5517ae151fcdeb7e8a198"
+},
+{
+"path": "Galaga (1990)(Namco Ltd.).cht",
+"sha": "5cc34b28bebda86d0da44238a7693af40070a338"
+},
+{
+"path": "Gall Force - Eternal Story (19xx)(Hal - Sony).cht",
+"sha": "4adbaf636d288b144f589eb6a3d5b46cb24389f3"
+},
+{
+"path": "Ginga Denshou - Galaxy Odyssey (Japan).cht",
+"sha": "9cc18b510d8bbb910cb897885b4841d199859f2d"
+},
+{
+"path": "Green Beret (Japan).cht",
+"sha": "01d598707c237349ed46057edf07ec8784be7433"
+},
+{
+"path": "Halley Wars (1989)(Taito Corp.).cht",
+"sha": "4bebc08804c414d1364bca29e01ee11b7570fc43"
+},
+{
+"path": "Hao-kun no Fushigi na Tabi (Japan) [b].cht",
+"sha": "0e4367405fc3e9e943da92e24c3f70d38eebe558"
+},
+{
+"path": "Hikari Shinwa - Palutena no Kagami (1986)(Nintendo)[a].cht",
+"sha": "aeb1b4e21e786df56acbd74f7177ba4bdeb81dac"
+},
+{
+"path": "Ice Climber (Japan) (Disk Writer).cht",
+"sha": "ad1f0a6caf9ae53979993cbf0c76dede7da97eeb"
+},
+{
+"path": "Jikai Shounen Met Mag (1987)(Thinking Rabbit Co.).cht",
+"sha": "875a93ff83e6af954c202bb3d6591789eef499d4"
+},
+{
+"path": "Kaettekita Mario Bros. (1988)(Nintendo).cht",
+"sha": "ceccc16a16361b7accd17863c5ce32cbe788226c"
+},
+{
+"path": "Kalin no Tsurugi (1987)(Xtalsoft - DOG).cht",
+"sha": "e3a735fad7b5224ed1e9dc902fa6814159ce1257"
+},
+{
+"path": "Kamen Rider Black - Taiketsu Shadow Moon (Japan).cht",
+"sha": "0a445e62767a70c30a5a9d4bdf7c9d89d3f8dbc0"
+},
+{
+"path": "Kick Challenger - Air Foot - Yasai no Kuni no Ashi Senshi (Japan).cht",
+"sha": "63bef3cd29f3e932f60ddcbff5f736eea70b771f"
+},
+{
+"path": "Kieta Princess (Japan).cht",
+"sha": "bf066ab3b6126bced23374d7d4f38c5558a3f83e"
+},
+{
+"path": "Kiki Kaikai - Dotou Hen (1987)(Taito Corp.).cht",
+"sha": "63ab543519a3b28490373bc3fe1de4202ed01705"
+},
+{
+"path": "Knight Lore (1986)(Jaleco Ltd.).cht",
+"sha": "738a4f9f00b2fc66d91394845eb5fedad98b8f25"
+},
+{
+"path": "Knight Move (Japan).cht",
+"sha": "646614ddb88e6cee6af6d167892ed46d91eba331"
+},
+{
+"path": "Koneko Monogatari - The Adventures of Chatran (Japan).cht",
+"sha": "b88c9f811acb5c88257d29aec4ad43f27d2ddbfe"
+},
+{
+"path": "Link no Bouken - The Legend of Zelda 2 (Japan).cht",
+"sha": "85d1ee98c91a240d004db601c17eff1c34b5c95d"
+},
+{
+"path": "Lutter (1989)(Athena).cht",
+"sha": "e83e9750c3ecf6ffb8cef7b28dada596096e24fd"
+},
+{
+"path": "Madou Senki - Deep Dungeon (Japan) [b].cht",
+"sha": "4191fc01bda834d10245a91be59ddc6b90f5d305"
+},
+{
+"path": "Marchen Veil (1987)(Sunsoft).cht",
+"sha": "e452887c48b991d01deb7942afdfd9f45d5cfd0e"
+},
+{
+"path": "Mario Bobble (1989)(Sun).cht",
+"sha": "b9ca4b5e04d6c2006ead673652d833e8159cdbbc"
+},
+{
+"path": "Matou no Houkai - The Hero of Babel (1988)(Pony Canyon).cht",
+"sha": "e7452e90968e4513d4d6ed1310984e3eebf3dbac"
+},
+{
+"path": "Meikyuu Jiin Dababa (Japan).cht",
+"sha": "624c8736b3a3b19e625d09e6f373c598382e5692"
+},
+{
+"path": "Metroid (Japan) (v1.1) [b].cht",
+"sha": "9f51401690a526411b06ba9ab4d861dd1fbd7982"
+},
+{
+"path": "Moero TwinBee - Cinnamon Hakase wo Sukue! (Japan).cht",
+"sha": "b98a16c0bfba8bfdd515d28546578bb7c901779a"
+},
+{
+"path": "Monty on the Run - Monty no Doki Doki Dai Dassou (Japan) [b].cht",
+"sha": "3ec513c2feac1ee3f9a2ef05b4089fdbb3ff90cd"
+},
+{
+"path": "Moonball Magic (19xx)(-).cht",
+"sha": "cedb8fd66a4124980ca5af903e688d5d449f4f70"
+},
+{
+"path": "Namida no Soukoban Special (Japan).cht",
+"sha": "b284a6e8ba07f0370870df108fed747dd2538119"
+},
+{
+"path": "Nazo no Murasamejou (Japan).cht",
+"sha": "b26f92244cad6bca7ecc1052593cd9b74a7ecadb"
+},
+{
+"path": "Nazoraa Land Soukan Gou (Japan) (Nazo Magazine Disk) [b].cht",
+"sha": "6e41233ca07b89c3879bb2c9f7b024eeaea1e8fa"
+},
+{
+"path": "Omoikkiri Tanteidan Haado Gumi - Matenrou no Chousenjou (Japan).cht",
+"sha": "fdbc4d4352f4dae4fe35bea4f775eebd8096e632"
+},
+{
+"path": "Othello (Japan) (DV 2).cht",
+"sha": "f8a99942bbe7eb19015ddfc71e1a2c30eb36fb7c"
+},
+{
+"path": "Otocky (1987)(SEDIC).cht",
+"sha": "136c60c78b5a629bffae993bfbdd01e424e837a7"
+},
+{
+"path": "Pac-Man (1990)(Namco Ltd.).cht",
+"sha": "0c6efd803230c773924d17194c52e4d0b223b570"
+},
+{
+"path": "Patlabor The Mobile Police - Dai 2 Shoutai Shutsudou Seyo! (Japan) [b].cht",
+"sha": "09904a2345be86d1ac8dd5a9495a268bc8dfdab6"
+},
+{
+"path": "Puzzle Boys (Japan) (Disk Writer).cht",
+"sha": "aea134ee5c9fe970dcf6615cb7d66bb28ea847ae"
+},
+{
+"path": "Radical Bomber!! Jirai Kun (1988)(Jaleco).cht",
+"sha": "972eb82705bde23eaa8a6865964ab876cafae299"
+},
+{
+"path": "Reflect World (1987)(East Cube).cht",
+"sha": "de2fb64317bf1f8e45dda4bf2bdcba16c9310cbb"
+},
+{
+"path": "Relics - Ankoku Yousai (1987)(Bothtec).cht",
+"sha": "882bada73e90bf44e56acacbc623f56e1b48fb22"
+},
+{
+"path": "Replicart (1988)(Taito Corp.).cht",
+"sha": "cc6861fd57759d3d84cfbccd72ed00f15bda8cc7"
+},
+{
+"path": "Roger Rabbit (1989)(Kemco).cht",
+"sha": "ccdad554f510fb0f434cd1bdef58b345c67aecd5"
+},
+{
+"path": "Seiken - Psycho Calibur (1987)(Imagineer Co.)[tr en].cht",
+"sha": "039b662e5e6d39c1afc7f03e95fe9dc94e8d80ee"
+},
+{
+"path": "Silviana - Ai Ippai no Boukensya (Japan) [b].cht",
+"sha": "cecaf1895dc41b0d473ba947dcca9dd0ff8f1161"
+},
+{
+"path": "Smash Ping Pong (Japan) [b].cht",
+"sha": "5a69738e565aa5494e41d8e68e17b03d36839631"
+},
+{
+"path": "Solomon no Kagi (1987)(Tecmo Ltd.).cht",
+"sha": "0bc820f582f34877c556cc2622800a43c7d25333"
+},
+{
+"path": "Sted - Iseki Wakusei no Yabou.cht",
+"sha": "f2c4c1065f05ef9009dfca84d68bb7acc345010f"
+},
+{
+"path": "Super Boy Allan (Japan).cht",
+"sha": "7c76c658033c4b219e1420c214647343e446e2ad"
+},
+{
+"path": "Super Lode Runner (Japan) [b].cht",
+"sha": "01b60d94f4431ae7d5097de1208346a35364a1ae"
+},
+{
+"path": "Super Lode Runner II (1987)(Irem Corp.).cht",
+"sha": "43d59aa7dd939a16ff84c40510616fae96bd9e4d"
+},
+{
+"path": "Super Mario Brothers (Japan).cht",
+"sha": "503147a7f45da0f0f9b735b2a380cee93a2a90d3"
+},
+{
+"path": "Super Mario Brothers 2 (Japan) (DV 0).cht",
+"sha": "9e8d6b617be25ee48bcade2b453106cc8aa8b5fd"
+},
+{
+"path": "Tama _ Friends - 3 Choume Dai Bouken (1989)(Bandai).cht",
+"sha": "d79ef4710abd790625e5a5d4027e001cfab78b6c"
+},
+{
+"path": "Tobidase Daisakusen (1987)(Square).cht",
+"sha": "0b0155aaf2e0e2aac379d36241e6ab938041278b"
+},
+{
+"path": "Topple Zip (Japan) [b].cht",
+"sha": "c4273bdbf3d989ba796c1e09ec26f55f339dd0e2"
+},
+{
+"path": "Transformers- The Headmasters.cht",
+"sha": "a3b7c5476793a5af239e51e983aed3ae62401f09"
+},
+{
+"path": "TwinBee (Japan) (Disk Writer).cht",
+"sha": "753a94d76385aafe1d069a8f8f68e830dc4ae28b"
+},
+{
+"path": "Ultraman - Kaijuu Teikoku no Gyakushuu (1986)(Bandai).cht",
+"sha": "0489a02baf60c831c7dcda0301ca4bb935b9aed4"
+},
+{
+"path": "Ultraman 2 - Shutsugeki Katoku Tai (Japan).cht",
+"sha": "6791697981e9524c454c9a160bc74e5ca9446507"
+},
+{
+"path": "Ultraman Club - Chikyuu Dakkan Sakusen (Japan) [b].cht",
+"sha": "3ea166c3ae63dc98df2a68fff49f354b1d16c29b"
+},
+{
+"path": "Vs. Excitebike (Japan).cht",
+"sha": "11044bcf8cc39ce4385f648b710e8f6122966cd8"
+},
+{
+"path": "Wardner no Mori (1988)(Taito Corp.).cht",
+"sha": "9bde8135e79a1adf469e409134ba2b6c7264ae54"
+},
+{
+"path": "Winter Games (19xx)(Epyx - Pony Canyon).cht",
+"sha": "229991485f80d24da4c51df84a1037937304314b"
+},
+{
+"path": "Youkai Yashiki (Japan).cht",
+"sha": "dc59e5e0789e2c9ba2d1fc20a9ba5037c076eeb1"
+},
+{
+"path": "Yume Koujou Doki Doki Panic (1987)(Nintendo).cht",
+"sha": "09f0efb316abf6ee62bd6ca350aff55110e59dba"
+},
+{
+"path": "Yume Koujou Doki Doki Panic (1987)(Nintendo)[tr en].cht",
+"sha": "f0b1f36d6ada43784d8b12f87058da81cda9787c"
+},
+{
+"path": "Yume Koujou Doki Doki Panic (Japan) [b].cht",
+"sha": "edd4e388e8328a52fe4a9741245480ce28531f9f"
+},
+{
+"path": "Yuu Maze (Japan).cht",
+"sha": "69823592c592181cdeb5a52c4132eebfc26689b8"
+},
+{
+"path": "Zanac (1988)(Pony Canyon).cht",
+"sha": "cf33fc12898e54a51e1d7556e67dbb7fa5751331"
+},
+{
+"path": "Zelda no Densetsu - The Hyrule Fantasy (Japan) (Rev 1).cht",
+"sha": "2ed7ff44f114b69583321a961604611ccdeb00f0"
+}
+]
+}

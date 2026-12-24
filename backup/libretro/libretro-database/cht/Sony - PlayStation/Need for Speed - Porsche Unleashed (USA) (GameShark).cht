@@ -1,0 +1,182 @@
+cheats = 45 
+
+cheat0_desc = "Max Reverse Joker Command"
+cheat0_code = "D00C6252+????"
+cheat0_enable = false 
+
+cheat1_desc = "Infinite/Max Cash"
+cheat1_code = "800BDC94+FFFF+800BDC96+0FFF"
+cheat1_enable = false 
+
+cheat2_desc = "Stop Timer"
+cheat2_code = "800C1CE8+0000"
+cheat2_enable = false 
+
+cheat3_desc = "Disable Timer"
+cheat3_code = "800C1CC8+0100"
+cheat3_enable = false 
+
+cheat4_desc = "99 Points - Tournament Mode"
+cheat4_code = "800BDC9A+0063"
+cheat4_enable = false 
+
+cheat5_desc = "Have All Cars - Quick Race Modes"
+cheat5_code = "800BD658+0007"
+cheat5_enable = false 
+
+cheat6_desc = "Automatic Win - Chase Mode"
+cheat6_code = "800C1CE8+FFFF"
+cheat6_enable = false 
+
+cheat7_desc = "Enable Cheat Mode"
+cheat7_code = "800BF9DC+0001"
+cheat7_enable = false 
+
+cheat8_desc = "Laps Left Modifier Player 1 Quick Race Mode"
+cheat8_code = "800BD9DC+00??"
+cheat8_enable = false 
+
+cheat9_desc = "Laps Left Modifier Player 2/CPU Quick Race Mode"
+cheat9_code = "800BDA40+00??"
+cheat9_enable = false 
+
+cheat10_desc = "Laps Left Modifier Player 3/CPU Quick Race Mode"
+cheat10_code = "800BDAA4+00??"
+cheat10_enable = false 
+
+cheat11_desc = "Laps Left Modifier Player 4/CPU Quick Race Mode"
+cheat11_code = "800BDB08+00??"
+cheat11_enable = false 
+
+cheat12_desc = "Player 1 Laps left Modifier Evolvution Mode"
+cheat12_code = "800BDC78+00??"
+cheat12_enable = false 
+
+cheat13_desc = "CPU Cars Laps Left Modifier Evolvution Mode"
+cheat13_code = "800BDD10+00??+800BDD80+00??+800BDE60+00??+800BDDF0+00??+800BDF40+00??+800BDFB0+00??"
+cheat13_enable = false 
+
+cheat14_desc = "Player 1 Car Modifier"
+cheat14_code = "800C0C1C+0???"
+cheat14_enable = false 
+
+cheat15_desc = "Player 2/CPU/Cop Car Modifier"
+cheat15_code = "800C0C3C+0???"
+cheat15_enable = false 
+
+cheat16_desc = "Player 3/CPU/Traffic Car Modifier"
+cheat16_code = "800C0C5C+0???"
+cheat16_enable = false 
+
+cheat17_desc = "Player 4/CPU/Traffic Car Modifier"
+cheat17_code = "800C0C7C+0???"
+cheat17_enable = false 
+
+cheat18_desc = "Have All Racing Trophies - 550 Spyder"
+cheat18_code = "300BE33C+0001"
+cheat18_enable = false 
+
+cheat19_desc = "Have All Racing Trophies - 917"
+cheat19_code = "300BE33D+0001"
+cheat19_enable = false 
+
+cheat20_desc = "Have All Racing Trophies - All Racing Trophies (Cheat Device 2.2 Or Higher Needed!)"
+cheat20_code = "50000202+0000+800BE33C+0101+300BE340+0001"
+cheat20_enable = false 
+
+cheat21_desc = "Have All Racing Trophies - GT1"
+cheat21_code = "300BE340+0001"
+cheat21_enable = false 
+
+cheat22_desc = "Have All Racing Trophies - GT2"
+cheat22_code = "300BE33F+0001"
+cheat22_enable = false 
+
+cheat23_desc = "Have All Racing Trophies - GT3"
+cheat23_code = "300BE33E+0001"
+cheat23_enable = false 
+
+cheat24_desc = "Have All Tournament Trophies - All Tournament Trophies (Cheat Device 2.2 Or Higher Needed!)"
+cheat24_code = "50000402+0000+800BDFE8+0101+300BDFF0+0001"
+cheat24_enable = false 
+
+cheat25_desc = "Have All Tournament Trophies - Classic - Class 1"
+cheat25_code = "300BDFE8+0001"
+cheat25_enable = false 
+
+cheat26_desc = "Have All Tournament Trophies - Classic - Class 2"
+cheat26_code = "300BDFE9+0001"
+cheat26_enable = false 
+
+cheat27_desc = "Have All Tournament Trophies - Classic - Class 3"
+cheat27_code = "300BDFEA+0001"
+cheat27_enable = false 
+
+cheat28_desc = "Have All Tournament Trophies - Golden - Class 1"
+cheat28_code = "300BDFEB+0001"
+cheat28_enable = false 
+
+cheat29_desc = "Have All Tournament Trophies - Golden - Class 2"
+cheat29_code = "300BDFEC+0001"
+cheat29_enable = false 
+
+cheat30_desc = "Have All Tournament Trophies - Golden - Class 3"
+cheat30_code = "300BDFED+0001"
+cheat30_enable = false 
+
+cheat31_desc = "Have All Tournament Trophies - Modern - Class 1"
+cheat31_code = "300BDFEE+0001"
+cheat31_enable = false 
+
+cheat32_desc = "Have All Tournament Trophies - Modern - Class 2"
+cheat32_code = "300BDFEF+0001"
+cheat32_enable = false 
+
+cheat33_desc = "Have All Tournament Trophies - Modern - Class 3"
+cheat33_code = "300BDFF0+0001"
+cheat33_enable = false 
+
+cheat34_desc = "Have All Weekend Trophies - 356"
+cheat34_code = "300BE158+0001"
+cheat34_enable = false 
+
+cheat35_desc = "Have All Weekend Trophies - 914"
+cheat35_code = "300BE159+0001"
+cheat35_enable = false 
+
+cheat36_desc = "Have All Weekend Trophies - 924"
+cheat36_code = "300BE15A+0001"
+cheat36_enable = false 
+
+cheat37_desc = "Have All Weekend Trophies - 928"
+cheat37_code = "300BE15C+0001"
+cheat37_enable = false 
+
+cheat38_desc = "Have All Weekend Trophies - 944"
+cheat38_code = "300BE15B+0001"
+cheat38_enable = false 
+
+cheat39_desc = "Have All Weekend Trophies - 959"
+cheat39_code = "300BE15D+0001"
+cheat39_enable = false 
+
+cheat40_desc = "Have All Weekend Trophies - 968"
+cheat40_code = "300BE15E+0001"
+cheat40_enable = false 
+
+cheat41_desc = "Have All Weekend Trophies - 993"
+cheat41_code = "300BE15F+0001"
+cheat41_enable = false 
+
+cheat42_desc = "Have All Weekend Trophies - 995"
+cheat42_code = "300BE161+0001"
+cheat42_enable = false 
+
+cheat43_desc = "Have All Weekend Trophies - All Weekend Trophies (Cheat Device 2.2 Or Higher Needed!)"
+cheat43_code = "50000502+0000+800BE158+0101"
+cheat43_enable = false 
+
+cheat44_desc = "Have All Weekend Trophies - Boxster"
+cheat44_code = "300BE160+0001"
+cheat44_enable = false 
+

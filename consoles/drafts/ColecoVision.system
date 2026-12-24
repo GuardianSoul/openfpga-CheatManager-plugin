@@ -1,0 +1,14 @@
+# DRAFT for the Cheat Manager and the plugin: no core reads its cheats yet, so it is in no package. See docs/platforms.md.
+name  = ColecoVision
+tag   = CV
+file  = coleco.bin
+id    = filename
+code  = 8+8
+
+# For the plugin Update Cheat Files (docs/plugin.md)
+games   = Assets/coleco/common
+read    = name col rom bin
+lists   = libretro/libretro-database/master/cht/Coleco - ColecoVision
+licence = CC BY-SA 4.0
+convert = pairs
+base    = 0x6000

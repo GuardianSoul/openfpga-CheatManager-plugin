@@ -1,0 +1,34 @@
+cheats = 8 
+
+cheat0_desc = "Auto drive"
+cheat0_code = "8003AE3E+1000"
+cheat0_enable = false 
+
+cheat1_desc = "Auto drive and start instantly"
+cheat1_code = "8003AE4C+0001+8003AE4E+2402"
+cheat1_enable = false 
+
+cheat2_desc = "Drive alone"
+cheat2_code = "30088B76+0001"
+cheat2_enable = false 
+
+cheat3_desc = "Drive anywhere"
+cheat3_code = "800340C6+1000+8003CD96+2400+8003D602+1000+8003D68A+1000"
+cheat3_enable = false 
+
+cheat4_desc = "Drive through other opponents"
+cheat4_code = "80034C8E+1000"
+cheat4_enable = false 
+
+cheat5_desc = "Maximum auto acceleration"
+cheat5_code = "8003F082+2400"
+cheat5_enable = false 
+
+cheat6_desc = "Opponents don't move"
+cheat6_code = "8003C2EA+16E0"
+cheat6_enable = false 
+
+cheat7_desc = "Opponents don't move (Alternate code)"
+cheat7_code = "8001B26E+2400"
+cheat7_enable = false 
+

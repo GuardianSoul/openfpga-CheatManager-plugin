@@ -1,0 +1,13 @@
+# DRAFT for the Cheat Manager and the plugin: no core reads its cheats yet, so it is in no package. See docs/platforms.md.
+name  = ZX Spectrum
+tag   = ZX
+file  = zxspectrum.bin
+id    = filename
+code  = 8+8
+
+# For the plugin Update Cheat Files (docs/plugin.md)
+games   = Assets/zxspectrum/common
+read    = name tap tzx z80 sna dsk
+lists   = libretro/libretro-database/master/cht/Sinclair - ZX Spectrum +3
+licence = CC BY-SA 4.0
+convert = zx
