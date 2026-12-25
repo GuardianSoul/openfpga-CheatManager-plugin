@@ -212,7 +212,7 @@ def check(wasm, work):
     server.close(); versions_check(want, wasm, work); copies_check(want, wasm, work); letters_check(want, wasm, work)
     open_check(want, wasm, work)
     # The name of a file as the core sums it: the shared examples.
-    names_check(want, wasm, work)
+    accents_check(want, wasm, work); others_check(want, wasm, work); names_check(want, wasm, work)
     copy_check(want, wasm, work)
     carts_check(want, wasm, work); folder_check(want, wasm, work); moves_check(want, wasm, work)
     # The collection has moved: said, and nothing changes.
@@ -325,9 +325,9 @@ def open_check(want, wasm, work):
     want(f'unused: not in games.txt, the others are: {listed()}', listed() == ['Edited', 'Mine', 'Part']); want('unused: the files stay', before['Dead'] == old(dead) and before['Edited'].endswith(b'# my note\n') and before['Mine'] == dead)
     for i, n in ((1, 'Part'), (2, 'Edited'), (3, 'Mine')): at(n, i).unlink()
     run(wasm, card, server); server.close(); want('unused: the last ones went', at('Dead', 0).exists() and listed() == [])
-    # On a disc the languages say which disc it is. A console whose own file says where its games are is not one without a core
-    game(card, 'Tongue', 'Tongue (Europe) (En,Fr)', boot('SLES-00809')); f = PLUGIN.parent / 'consoles/drafts/Nintendo 64.system'; (c / f.name).write_text(re.sub('(?m)^games .*', 'games = Assets/elsewhere/common', f.read_text())); z = card / 'Assets/n64/common/A.z64'; z.parent.mkdir(parents=True); z.write_bytes(b'x')
-    server = Server({'Tongue (Europe) (GameShark).cht': dead.replace(b'????', b'0001')}); log = run(wasm, card, server); server.close(); want('a disc for other languages: not placed', not list(L.glob('Tongue*')) and 'there is: Tongue (Europe) (GameShark)' in (L / 'Cheat lists report.txt').read_text())
+    # A disc whose list doesn't name the languages, one without English, and one that was pressed in another way. A console whose own file says where its games are is not one without a core
+    game(card, 'Tongue', 'Tongue (Europe) (En,Fr)', boot('SLES-00809')); game(card, 'Langue', 'Langue (Europe) (Fr,De)', boot('SLES-00810')); game(card, 'Pressed', 'Pressed (Europe) (En,Fr) (EDC)', boot('SLES-00811')); f = PLUGIN.parent / 'consoles/drafts/Nintendo 64.system'; (c / f.name).write_text(re.sub('(?m)^games .*', 'games = Assets/elsewhere/common', f.read_text())); z = card / 'Assets/n64/common/A.z64'; z.parent.mkdir(parents=True); z.write_bytes(b'x')
+    server = Server({f'{n} (Europe) (GameShark).cht': dead.replace(b'????', b'0001') for n in ('Tongue', 'Langue', 'Pressed')}); log = run(wasm, card, server); server.close(); want('a disc and its languages', len(list(L.glob('Tongue*'))) == 1 and len(list(L.glob('Pressed*'))) == 1 and not list(L.glob('Langue*')) and 'there is: Langue (Europe) (GameShark)' in (L / 'Cheat lists report.txt').read_text())
     want('a console with a file of its own is not skipped', 'Nintendo 64: 0 games' in log and 'Nintendo 64: 1 game skipped' not in log)
 
 
@@ -417,6 +417,41 @@ def names_check(want, wasm, work):
     want(f'the shared names: {got} for {sums}', got == sums and len(sums) > 5)
 
 
+def accents_check(want, wasm, work):
+    """A file with accents and a list without, or the other way round. The list gets the file's own name, byte for byte: the core looks for that. Without the accent it is still another version, or another game."""
+    card = work / 'accents'; (card / 'Assets/cheats/common').mkdir(parents=True); cores(card, a_Plus=(['gbc'], 1, 0)); g = card / 'Assets/gbc/common'; g.mkdir(parents=True)
+    names = ['Lap (USA)', 'Yellow (USA) (CGB+SGB Enhanced)', 'Pok\u00e9mon - Crystal Version (USA)', 'Poke\u0301mon - Gold Version (USA)', 'Ast\u00c9rix (Europe)', 'Einhander (Japan)', 'Stra\u00dfe (Germany)', 'P\u00e4kmon (USA)', '\u5e74\u7269 (Japan)']
+    for n in names: (g / f'{n}.gbc').write_bytes(b'x')
+    code = lambda n: full((n, '010CAAC7')); s = Folders({'cht/Nintendo - Game Boy Color': {f'{n}.cht': code(n) for n in ('Yellow (USA) (GBC,SGB Enhanced)', 'Yellow (USA) (GameShark)', 'Lap (Japan, USA)', 'Lap (USA, Japan) (GameShark)', 'Pokemon - Crystal Version (USA)', 'Pokemon - Gold Version (USA)', 'Asterix (Europe)', 'Einh\u00e4nder (Japan)', 'Strasse (Germany)', 'Pokmon (USA)', '\u5e74 (Japan)')}})
+    log = run(wasm, card, s); s.close(); got = sorted(p.name[:-4] for p in (card / 'Assets/cheats/common/gbc').glob('*.cht')); want(f'accents: {got} {log[-300:] if not got else ""}', got == sorted(names[:7]))
+    listed = (card / GAMES_FILE).read_text(encoding='utf-8') if (card / GAMES_FILE).exists() else ''; want('accents: in games.txt with their own names', all(f'gbc/{n}.cht|' in listed for n in names[:7]))
+
+
+# a game and the lists there are, each with a cheat for memory and one for the program; what its list then holds: both, only memory ('M'), or no list ('')
+OTHERS = [('Ver (USA) (Rev 1)', ['Ver (USA)'], 'M'), ('Back (USA)', ['Back (USA) (Rev 1)', 'Back (USA) (Rev 2)'], 'M'), ('Own (USA) (Rev 1)', ['Own (USA)', 'Own (USA) (Rev 1)'], 'MP'), ('Far (USA) (Rev 1)', ['Far (Japan)'], ''),
+          ('Beta (USA) (Rev 1)', ['Beta (USA) (Beta)'], ''), ('Tongue (Europe) (En,Fr) (Rev 1)', ['Tongue (Europe)'], 'M'), ('Langue (Europe) (Fr,De) (Rev 1)', ['Langue (Europe)'], ''),
+          ('Bomberman GB 3 (Japan)', ['Bomber Man GB 3 (Japan)'], 'MP'), ('Christmas Carol, A (USA)', ['A Christmas Carol (USA)'], 'MP'), ('Dragon III (USA)', ['Dragon I _ II (USA)'], ''), ('Lost World, The - Park (USA)', ['Park - The Lost World (USA)'], ''),
+          ("Hammerin' Harry (Europe)", ["Hammerin' Harry - Ghost Building Company (Europe)"], 'MP'), ("Lock n' Chase (USA)", ["Lock n' Chase - Lock 'n' Chase (World)"], ''), ('Star Hawk (USA)', ['Starhawk (USA)', 'Sta Rhawk (Japan)'], 'MP'), ('Dual (Europe) (En,Fr)', ['Dual (Europe)', 'Dual (Europe) (En,Es)'], ''),
+          ('Water World (USA)', ['Water World (USA) (Beta)', 'Waterworld (USA)'], ''), ('Two Way (USA)', ['Twoway (USA)', 'T Woway (USA)'], ''), ('Harry (USA)', ['Harry - The Second (USA)'], '')]
+
+
+def others_check(want, wasm, work):
+    """Lists for another revision, which on the Game Boy keep the cheats that change memory, and lists under a title written in another way or since renamed."""
+    for how in ('gbc', 'NES'):
+        card = work / f'others-{how}'; (card / 'Assets/cheats/common').mkdir(parents=True); cores(card, a_Plus=([how.lower()], 1, 0)); f = card / 'Cores/a.Plus/data.json'; f.write_text(f.read_text().replace('gbc', how.lower())); g = card / f'Assets/{how.lower()}/common'; g.mkdir(parents=True)
+        for n, _, _ in OTHERS: (g / f'{n}.{how.lower()}').write_bytes(b'x')
+        body = full(('Memory', '010CAAC7'), ('Program', '010CAA47'), ('Genie', '010-2AE-E6E'), ('Both', '010CAAC7+010CAA47')) if how == 'gbc' else full(('Memory', '0075:09'), ('Program', 'SXIOPO'), ('Eight', '010CAAC7'))
+        served = {f'{l}.cht': body.replace(b'Memory', b'Memory ' + (re.findall(r'Rev \d', l) or ['first'])[0].encode()) for _, ls, _ in OTHERS for l in ls}
+        s = Folders({f"cht/Nintendo - {'Game Boy Color' if how == 'gbc' else 'Nintendo Entertainment System'}": served}); log = run(wasm, card, s); s.close(); d = card / f'Assets/cheats/common/{how.lower()}'; got = {p.name[:-4]: re.findall(r'_desc = "(.*?)"', p.read_text()) for p in d.glob('*.cht')}; note = (d / 'Cheat lists report.txt').read_text()
+        if how == 'NES': want(f'another revision: not where the program and memory move, {sorted(got)}', sorted(got) == sorted(n for n, _, k in OTHERS if k == 'MP')); continue
+        want(f'others: {got} {log[-300:] if not got else ""}', {n: len(v) for n, v in got.items()} == {n: 1 if k == 'M' else 4 for n, _, k in OTHERS if k})
+        want(f'another revision: the last one, {got.get("Back (USA)")}', got.get('Back (USA)') == ['Memory Rev 2']); want('another revision: in the report', 'Ver (USA) (Rev 1).cht: 1 of 4' in note and 'Own (USA) (Rev 1).cht: ' not in note)
+        # Run again: nothing is fetched and no file is written, not even the reports
+        when = lambda: {str(p): p.stat().st_mtime_ns for p in (card / 'Assets').rglob('*') if p.is_file()}
+        s = Folders({'cht/Nintendo - Game Boy Color': served}); run(wasm, card, s); old = when(); s.asked.clear(); run(wasm, card, s); s.close(); want(f'nothing to do: nothing written or fetched, {s.asked}', when() == old and not [a for a in s.asked if a.endswith('.cht')])
+        s = Folders({'cht/Nintendo - Game Boy Color': {'Ver (USA).cht': full(('Program', '010CAA47'))}}); (d / 'Ver (USA) (Rev 1).cht').unlink(); run(wasm, card, s); s.close(); want('another revision: nothing for memory', not (d / 'Ver (USA) (Rev 1).cht').exists() and 'Ver (USA) (Rev 1); there is: Ver (USA)' in (d / 'Cheat lists report.txt').read_text())
+
+
 # ---- consoles whose games are one file: by name, by the ROM's code, converted codes, several lists as one
 def lines(address, value, size=3, **more): return {'code': '', 'address': address, 'value': value, 'memory_search_size': size, 'cheat_type': 1, 'big_endian': 'false', 'address_bit_position': 255, 'repeat_count': 1, 'repeat_add_to_address': 1, 'repeat_add_to_value': 0, **more}
 def full(*cheats):
@@ -474,7 +509,9 @@ CARTS = {
 TONGUES = [('Lang (USA) (En,Fr,De)', b'ALAA', ['Lang (USA)'], 1), ('Back (Europe)', b'ALAB', ['Back (Europe) (En,Es)'], 1), ('Dual (Europe) (En,Fr)', b'ALAC', ['Dual (Europe)', 'Dual (Europe) (En,Es)'], 0),
            ('Without (Europe) (Fr,De)', b'ALAD', ['Without (Europe)'], 0), ('Later (USA) (En,Fr) (Rev 1)', b'ALAE', ['Later (USA)'], 0), ('Far (Europe) (En,Fr)', b'ALAF', ['Far (USA)'], 0),
            ('Differ (Europe) (En,Fr)', b'ALAG', ['Differ (Europe) (En,Es)'], 0), ('Same (USA) (En,Ja) (Rev 1)', b'ALAH', ['Same (USA) (Rev 1)', 'Same (USA)'], 1),
-           ('Dsi (USA, Europe) (NDSi Enhanced)', b'ALAJ', ['Dsi (USA, Europe)', 'Dsi (USA, Europe) (Hack (v1))'], 1), ('Dsi 2 (USA) (En,Fr) (NDSi Enhanced)', b'ALAK', ['Dsi 2 (USA)'], 1)]
+           ('Dsi (USA, Europe) (NDSi Enhanced)', b'ALAJ', ['Dsi (USA, Europe)', 'Dsi (USA, Europe) (Hack (v1))'], 1), ('Dsi 2 (USA) (En,Fr) (NDSi Enhanced)', b'ALAK', ['Dsi 2 (USA)'], 1),
+           ('Word (USA) (CGB+SGB Enhanced)', b'ALAL', ['Word (USA) (GBC,SGB Enhanced)'], 1), ('Plays (USA) (SGB Enhanced) (GB Compatible)', b'ALAM', ['Plays (USA)'], 1),
+           ('Card GB2 (Japan)', b'ALAP', ['Card GB 2 (Japan)'], 1), ('Card IV (Japan)', b'ALAQ', ['Card I V (Japan)'], 0)]
 
 
 # DS cheats that wait for buttons: name, codes, the name it gets
@@ -694,7 +731,7 @@ def folder_check(want, wasm, work):
     g = now[GAMES_FILE].decode().splitlines(); want('own: in games.txt', {'snes/|Super Nintendo', 'pce/|PC Engine', 'gg/|Game Gear', 'gb/|Game Boy', 'wonder/|Wonder Box', 'bad/|A/B', 'snes/B.cht|-', 'gbc/Mine.cht|-GBC', 'playstation/P.cht|-', 'wonder/W.cht|-', 'gbc/Uno (USA) (downloaded).cht|*GBC'} <= set(g) and not any('Unknown' in x or x.startswith('playstation/|') for x in g))
     long = 'L' * 215; put(f'gbc/common/{long}.gbc'); put(f'gbc/common/{long}.cht', own); log = run(wasm, card, s); want('own: too long a name', '5 found, 0 moved' in log and (a / f'gbc/common/{long}.cht').exists()); (a / f'gbc/common/{long}.cht').unlink(); (a / f'gbc/common/{long}.gbc').unlink()
     # without the internet the lists have moved and the Cheat Manager knows them
-    (a / 'gbc/common/Mine.gb.cht').write_bytes(own); (c / 'gbc/Mine.cht').unlink(); (c / 'games.txt').unlink(); 
+    (a / 'gbc/common/Mine.gb.cht').write_bytes(own); (c / 'gbc/Mine.cht').unlink(); (c / 'games.txt').unlink();
     dead = Folders({}); dead.close()
     try: run(wasm, card, dead); want('own: no connection', False)
     except AssertionError: pass
@@ -712,6 +749,13 @@ def folder_check(want, wasm, work):
 
 
 FAULTS = {
+    'write_again': ('card.rs', 'fs::read(path).is_ok_and(|d| d == data) { return Ok(()) }', 'false { return Ok(()) }'), 'write_never': ('card.rs', 'fs::read(path).is_ok_and(|d| d == data) { return Ok(()) }', 'fs::read(path).is_ok() { return Ok(()) }'),
+    'rev_never': ('lib.rs', 'names[0].0.but_revision(&l.name)', 'false'), 'rev_any_console': ('lib.rs', ' || console.rules.kind != Some(convert::Kind::Gb)', ''), 'rev_program': ('lib.rs', 'cheats.retain(|c| convert::in_memory(&c.code, console.rules.cht));', ''),
+    'rev_first': ('lib.rs', 'l.name.revision()).max()', 'l.name.revision()).min()'), 'rev_silent': ('lib.rs', 'r.revision.lines.push(', 'drop('), 'rev_half': ('convert.rs', 'words.iter().all(|w| w.len() == 8', 'words.iter().any(|w| w.len() == 8'),
+    'rev_low': ('convert.rs', 'h >= 0x80', 'h >= 0x40'), 'rev_same': ('lists.rs', 'self.revision() != list.revision() && (', '('), 'rev_empty': ('lib.rs', 'if cheats.is_empty() { return r.unsure', 'if false { return r.unsure'), 'rev_langs': ('lists.rs', ' || a.no_languages(&b))', ')'),
+    'loose_never': ('lists.rs', 'l.loose.is(&own)', 'false'), 'loose_numbers': ('lists.rs', ' && self.numbers == o.numbers', ''), 'loose_articles': ('lists.rs', ' || self.bare == o.bare && !self.bare.is_empty()', ''), 'loose_two': ('lists.rs', '(found.len() == 1)', '(!found.is_empty())'),
+    'loose_region': ('lists.rs', '!self.regions().is_disjoint(&l.name.regions())', 'true'), 'renamed_never': ('lists.rs', 'r.0 == self.title', 'r.0 == "none"'),
+    'accent_never': ('lists.rs', 'match bare(c) { "" => out.push(c)', 'match bare(c) { _ if true => out.push(c)'), 'accent_gone': ('lists.rs', 'b => out.push_str(b) } }', '_ => {} } }'),
     'whole_name': ('lib.rs', 'file.contains(" (Disc ") && self', 'self'), 'whole_discs': ('lib.rs', 'g.parts.len() > 1 && g.parts.iter().any(|p| p.code == code) &&', 'g.parts.iter().any(|p| p.code == code) &&'), 'whole_code': ('lib.rs', 'g.parts.len() > 1 && g.parts.iter().any(|p| p.code == code) &&', 'g.parts.len() > 1 &&'),
     'whole_lists': ('lib.rs', '!g.parts.iter().any(|p| p.code != code && self.lists', '!g.parts.iter().any(|p| false && p.code != code && self.lists'), 'whole_plus': ('lib.rs', 'format!("+{whole}")', '"+".into()'), 'whole_minus': ('lib.rs', 'format!("-{whole}")', '"-".into()'),
     'copies_one': ('lib.rs', 'if files.len() > 1 { files }', 'if !files.is_empty() { files }'),
@@ -733,7 +777,7 @@ FAULTS = {
     'dir_clean_all': ('folder.rs', 'is_ok_and(|d| d.starts_with(MADE.as_bytes()))', 'is_ok()'), 'dir_case': ('folder.rs', 'Some(p.as_str()?.to_lowercase())).collect();\n    if', 'Some(p.as_str()?.to_string())).collect();\n    if'),
     'keep_not': ('lib.rs', 'Some(d) if console.form.cht => folder::keep(d, &off)', 'Some(d) if false => folder::keep(d, &off)'), 'keep_ours': ('lib.rs', 'lists::ours(&folder::all_off(data)) }', 'lists::ours(data) }'), 'keep_name': ('folder.rs', 'a.name == b.name && a.code == b.code', 'a.code == b.code'),
     'keep_code': ('folder.rs', 'a.name == b.name && a.code == b.code', 'a.name == b.name'), 'lang_any': ('lists.rs', '&& match (of(self), of(list))', '|| match (of(self), of(list))'), 'lang_english': ('lists.rs', 't.split(\',\').any(|t| t.starts_with("en"))', 'true'), 'lang_two': ('lib.rs', 'near.iter().all(|a| a.0.name == near[0].0.name)', 'true'),
-    'lang_disc': ('lib.rs', 'fits.is_empty() && !console.device', 'fits.is_empty()'), 'lang_rest': ('lists.rs', ' && self.version().eq(list.version())', ''), 'lang_remark': ('lists.rs', ' && *t != REMARK', ''), 'lang_differ': ('lists.rs', '(a, b) => a == b', '_ => true'), 'lang_region': ('lists.rs', 'self.regions() == list.regions() && self.title', 'self.title'), 'lang_back': ('lists.rs', '(Some(t), None) | (None, Some(t))', '(Some(t), None)'),
+    'lang_disc': ('lib.rs', '    if fits.is_empty() {\n        let near', '    if false {\n        let near'), 'lang_rest': ('lists.rs', ' && self.version().eq(list.version())', ''), 'lang_remark': ('lists.rs', 'if !remark(&tag) { tags.insert(tag); }', 'tags.insert(tag);'), 'remark_edc': ('lists.rs', 'tag == "edc" || ', ''), 'remark_plays': ('lists.rs', ' || tag.ends_with(" compatible")', ''), 'regions_order': ('lists.rs', 'tag.sort()', ''), 'parted_never': ('lists.rs', 'parted(&plain(title))', 'plain(title)'), 'parted_all': ('lists.rs', 'parted(&plain(title))', 'plain(title).replace(" ", "")'), 'lang_differ': ('lists.rs', '(a, b) => a == b', '_ => true'), 'lang_region': ('lists.rs', 'self.regions() == list.regions() && self.title', 'self.title'), 'lang_back': ('lists.rs', '(Some(t), None) | (None, Some(t))', '(Some(t), None)'),
     'keep_quiet': ('lib.rs', 'if !gone.is_empty() { r.gone', 'if false { r.gone'), 'keep_sha': ('lib.rs', 'lists::git_sha(&off)', 'lists::git_sha(&text)'),
     'mark_never': ('lib.rs', 'if folder::any_on(&data) { "*" }', 'if false { "*" }'), 'mark_tag': ('lib.rs', 'console.map_or("", |c| c.tag.as_str())', '""'), 'mark_kind': ('lib.rs', 'if common.join(format!("{}.system", parts[0])).is_file() {', 'if false {'),
     'switch_none': ('lib.rs', 'if let Some(d) = folder::with_switches(&data) {', 'if let Some(d) = folder::with_switches(&data).filter(|_| false) {'), 'switch_all': ('folder.rs', '.filter(|c| c.1.switch.is_none())', ''), 'switch_head': ('folder.rs', '    all.retain(|_, c| !c.code.is_empty());\n', ''),
@@ -756,13 +800,13 @@ FAULTS = {
     'skipped_advice': ('lib.rs', 'say(if skipped.is_empty() {', 'say(if true {'), 'skipped_first': ('lib.rs', 'say(if skipped.is_empty() {', 'say(if false {'), 'empty_count': ('lib.rs', 'with += usize::from(there(&r) > before);', 'with += 1;'), 'with_all': ('lib.rs', 'with += usize::from(any);', 'with += 1;'), 'with_seen': ('lib.rs', 'Some(there) => *there,', 'Some(_) => false,'), 'with_failed': ('lib.rs', 'let new = there(&r) > before;', 'let new = true;'),
     'empty_left': ('lib.rs', 'cheats.is_empty() && open + left_out > 0', 'cheats.is_empty() && open > 0'),
     'skipped_none': ('folder.rs', '(!games.is_empty()).then(', 'true.then('), 'skipped_bare': ('folder.rs', 'if !common().is_dir() { return Vec::new() }', ''),
-    
-    
-    
-    
+
+
+
+
     'beside_dashes': ('convert.rs', 'words.iter().any(|w| w.len() == 3)', 'true'), 'beside_split': ('convert.rs', 'words.iter().any(|w| w.len() == 3)', 'false'),
     'beside_gba': ('convert.rs', "!w.starts_with(['3', '7', '8', 'A', 'B', 'C'])", 'false'), 'beside_rom': ('convert.rs', '0xC0..=0xDF', '0..=0xFF'), 'beside_outside': ('convert.rs', '(b..b + 0x2000).contains(&at)', 'at >= b'),
-    
+
     'no_same_disc': ('lib.rs', 'fits = fitting(Name::same_disc);', ''),
     'same_disc_any': ('lib.rs', 'a.1 == b.1 && a.0.name != b.0.name', 'false'),
     'same_disc_tags': ('lists.rs', "            && self.others().filter(|t| list.disc().is_some() || Some(*t) != self.disc()).eq(list.others())      // a list that names no disc is for all of them\n", ''),
@@ -856,7 +900,7 @@ FAULTS = {
     'unused_listed': ('lib.rs', '.kept.is_empty())) { return None }', '.kept.is_empty())) {}'), 'unused_changed': ('lib.rs', 'lists::ours(&data).is_some_and(|o| fill::cut(&o.body, &c.form).kept.is_empty())', 'fill::cut(&data, &c.form).kept.is_empty()'), 'unused_all': ('lib.rs', '.kept.is_empty())) { return None }', '.left_out > 0)) { return None }'), 'games_last': ('lib.rs', '.map_or(text.is_empty(), |d|', '.map_or(true, |d| text.is_empty() ||'),
     'own_copy': ('consoles.rs', 'None => lists.copy()', 'None => None'), 'own_owner': ('consoles.rs', '{BACKUP}/{}/{}", self.repo,', '{BACKUP}/{}/{}", self.repo.rsplit(\'/\').next()?,'), 'own_first': ('consoles.rs', 'Some(b) => Place::new(&b), None', 'Some(_) => lists.copy(), None'),
     'no_core': ('lib.rs', 'say(if Path::new(card::CARD).join("Assets/cheats/common").is_dir()', 'say(if Path::new(card::CARD).join("Assets/cheats/nothing").is_dir()'), 'busy_files': ('card.rs', 'crate::busy(|| format!("still looking, {} games and playlists so far", found.len()))', ''), 'busy_read': ('cd.rs', 'crate::busy(|| format!("reading the games\' codes: {n} of {all}"));', 'let _ = (n, all);'), 'busy_checked': ('lib.rs', 'busy(|| format!("{n} of {} games checked", games.len()));', 'let _ = n;'), 'busy_always': ('lib.rs', 't.elapsed().as_millis() >=', 't.elapsed().as_millis() + 99999 >='), 'busy_start': ('lib.rs', 'if !consoles.is_empty() { say("\\nLooking for games on the SD card ...") }', ''),
-    'window_all': ('lib.rs', 'k.show(&mut report, false)', 'k.show(&mut report, true)'), 'window_none': ('lib.rs', 'k.show(&mut report, true)', 'k.show(&mut report, false)'), 'count_kept': ('lib.rs', 'r.same.lines.len() + r.kept.lines.len()));', 'r.same.lines.len()));'), 
+    'window_all': ('lib.rs', 'k.show(&mut report, false)', 'k.show(&mut report, true)'), 'window_none': ('lib.rs', 'k.show(&mut report, true)', 'k.show(&mut report, false)'), 'count_kept': ('lib.rs', 'r.same.lines.len() + r.kept.lines.len()));', 'r.same.lines.len()));'),
     'open_quiet': ('lib.rs', 'if cut.left_out > 0 { r.open', 'if false { r.open'),
 }
 

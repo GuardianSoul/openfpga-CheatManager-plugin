@@ -117,7 +117,7 @@ impl Source<'_> {
     }
 }
 
-struct Results { placed: Kind, updated: Kind, renamed: Kind, same: Kind, kept: Kind, lost: Kind, unsure: Kind, none: Kind, long: Kind, failed: Kind, skipped: Kind, partly: Kind, open: Kind, empty: Kind, gone: Kind }
+struct Results { placed: Kind, updated: Kind, renamed: Kind, same: Kind, kept: Kind, lost: Kind, unsure: Kind, none: Kind, long: Kind, failed: Kind, skipped: Kind, partly: Kind, revision: Kind, open: Kind, empty: Kind, gone: Kind }
 
 fn place(source: &Source, list: &List, code: &str, game: Option<&str>, r: &mut Results) {
     let console = source.console;
@@ -186,6 +186,12 @@ fn place_joined(source: &Source, lists: &[&List], game: &str, r: &mut Results) {
         }
     }
     let mut cheats = convert::joined(parts);
+    let other = lists.iter().any(|l| l.name.revision() != lists::name(game).revision());
+    if other {
+        let all = cheats.len(); cheats.retain(|c| convert::in_memory(&c.code, console.rules.cht));
+        if cheats.is_empty() { return r.unsure.lines.push(format!("{game}; there is: {}", files.join(", ").replace(".cht", ""))) }
+        r.revision.lines.push(format!("{shown}: {} of {all}", cheats.len()));
+    }
     let found = cheats.len();
     cheats.retain(|c| console.form.count(&c.code).is_some());
     let open = found - cheats.len();
@@ -238,8 +244,21 @@ fn renames(console: &Console, games: &[Game], codes: &BTreeMap<&str, BTreeSet<&s
 
 /// The lists for a game by its name, each with the code it is for.
 fn fitting_lists<'a>(console: &Console, lists: &'a [List], game: &'a Game) -> Vec<(&'a List, &'a str)> {
-    let fitting = |fits: fn(&Name, &Name) -> bool| -> Vec<(&List, &str)> { game.parts.iter()
-        .flat_map(|p| { let name = lists::name(&p.name); lists.iter().filter(move |l| fits(&name, &l.name)).map(move |l| (l, p.code.as_str())) }).collect() };
+    let mut names: Vec<(Name, &str)> = game.parts.iter().map(|p| (lists::name(&p.name), p.code.as_str())).collect();
+    let found = by_names(lists, &names);
+    if !found.is_empty() { return found }
+    for n in &mut names { if let Some(other) = n.0.renamed(lists) { n.0 = other } }
+    let found = by_names(lists, &names);
+    // Addresses in memory stay the same from one revision to the next on these consoles, unlike on others (docs/plugin.md); place_joined leaves out the other codes.
+    if !found.is_empty() || !console.by_name || console.rules.kind != Some(convert::Kind::Gb) { return found }
+    let near: Vec<_> = lists.iter().filter(|l| names[0].0.but_revision(&l.name)).collect();
+    let last = near.iter().map(|l| l.name.revision()).max();        // one revision, the last
+    near.into_iter().filter(|l| Some(l.name.revision()) == last).map(|l| (l, names[0].1)).collect()
+}
+
+fn by_names<'a>(lists: &'a [List], names: &[(Name, &'a str)]) -> Vec<(&'a List, &'a str)> {
+    let fitting = |fits: fn(&Name, &Name) -> bool| -> Vec<(&'a List, &'a str)> { names.iter()
+        .flat_map(|(name, code)| lists.iter().filter(move |l| fits(name, &l.name)).map(move |l| (l, *code))).collect() };
     let mut fits = fitting(Name::is);
     if fits.is_empty() {
         fits = fitting(Name::same_disc);
@@ -247,8 +266,7 @@ fn fitting_lists<'a>(console: &Console, lists: &'a [List], game: &'a Game) -> Ve
         let mut once = BTreeSet::new();
         fits.retain(|f| once.insert(&f.0.file));        // a list for the whole game: once, with its first disc's code
     }
-    // Not for lists by device: a disc for other languages is a disc of its own there, with other addresses.
-    if fits.is_empty() && !console.device {
+    if fits.is_empty() {
         let near = fitting(Name::but_languages);
         if near.iter().all(|a| a.0.name == near[0].0.name) { fits = fitting(Name::no_languages) }      // else more than one could be meant
     }
@@ -285,6 +303,7 @@ fn run(console: &Console, games: &[Game], skipped: Vec<String>) -> bool {
         skipped: Kind { title: "Skipped files", lines: skipped }, partly: Kind::new("Some cheats left out, because their codes can't be converted for sure"),
         open: Kind::new("Cheats left out, because they can't be switched on: a value is missing, the core doesn't have such a code, or it is too long for the core"),
         empty: Kind::new("No list placed, because none of its cheats can be switched on"),
+        revision: Kind::new("From the list for another revision of the game: only the cheats that change its memory, not those that change its program"),
         gone: Kind::new("Cheats that were on and are not in the newer list"),
     };
     // Games with one code: their lists say which of them they are for.
@@ -332,7 +351,7 @@ fn run(console: &Console, games: &[Game], skipped: Vec<String>) -> bool {
     if !from.is_empty() { report.push_str(&format!("{from}\r\n\r\n")) }
     say(&format!("\n  Of {} games, {with} have a cheat list and {} don't.\n  New lists: {}\n  Updated lists: {}\n  Already there: {}", games.len(), games.len() - with, r.placed.lines.len(), r.updated.lines.len(), r.same.lines.len() + r.kept.lines.len()));
     for k in [&r.renamed, &r.gone, &r.lost, &r.failed] { k.show(&mut report, true) }
-    for k in [&r.unsure, &r.none, &r.empty, &r.kept, &r.partly, &r.open, &r.long, &r.skipped, &r.placed, &r.updated, &r.same] { k.show(&mut report, false) }
+    for k in [&r.unsure, &r.none, &r.empty, &r.kept, &r.revision, &r.partly, &r.open, &r.long, &r.skipped, &r.placed, &r.updated, &r.same] { k.show(&mut report, false) }
     if [&r.unsure, &r.none, &r.empty, &r.open].iter().any(|k| !k.lines.is_empty()) { report.push_str(&format!("{}\r\n", lists::OWN)) }
     let folder = card::name(&console.folder);
     match fs::create_dir_all(&console.folder).and_then(|_| card::write(&console.folder.join(REPORT), report.as_bytes())) {

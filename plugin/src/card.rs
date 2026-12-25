@@ -44,8 +44,9 @@ pub fn find(folder: &Path, wanted: &str) -> Option<PathBuf> {
     fs::read_dir(path.parent()?).ok()?.flatten().map(|e| e.path()).find(|p| p.is_file() && name(p).to_lowercase() == want)
 }
 
-/// Written under another name, read back and only then renamed: a run that is cut off leaves no half list.
+/// Not written when it is there already. Written under another name, read back and only then renamed: a run that is cut off leaves no half list.
 pub fn write(path: &Path, data: &[u8]) -> io::Result<()> {
+    if fs::metadata(path).is_ok_and(|m| m.len() == data.len() as u64) && fs::read(path).is_ok_and(|d| d == data) { return Ok(()) }
     let mut part = path.as_os_str().to_owned();
     part.push(".part");
     let part = PathBuf::from(part);

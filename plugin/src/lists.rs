@@ -14,8 +14,25 @@ pub struct Tree { pub tree: Vec<Entry>, #[serde(default)] pub truncated: bool }
 #[derive(PartialEq, Debug)]
 pub struct Name { title: String, tags: BTreeSet<String> }
 
+/// A letter without its accent: a file may be called Pokémon where the list says Pokemon.
+fn bare(c: char) -> &'static str {
+    const BARE: &[(&str, &str)] = &[("àáâãäåāăą", "a"), ("çćĉċč", "c"), ("ďđð", "d"), ("èéêëēĕėęě", "e"), ("ĝğġģ", "g"), ("ĥħ", "h"), ("ìíîïĩīĭįı", "i"), ("ĵ", "j"), ("ķ", "k"), ("ĺļľŀł", "l"),
+        ("ñńņňŋ", "n"), ("òóôõöøōŏő", "o"), ("ŕŗř", "r"), ("śŝşšș", "s"), ("ţťŧț", "t"), ("ùúûüũūŭůűų", "u"), ("ŵ", "w"), ("ýÿŷ", "y"), ("źżž", "z"), ("æ", "ae"), ("œ", "oe"), ("ß", "ss")];
+    BARE.iter().find(|(with, _)| with.contains(c)).map_or("", |b| b.1)
+}
+
 fn plain(text: &str) -> String {
-    text.split(|c: char| !c.is_alphanumeric()).filter(|w| !w.is_empty()).collect::<Vec<_>>().join(" ").to_lowercase()
+    let text = text.split(|c: char| !c.is_alphanumeric()).filter(|w| !w.is_empty()).collect::<Vec<_>>().join(" ").to_lowercase();
+    let mut out = String::new();
+    for c in text.chars() { match bare(c) { "" => out.push(c), b => out.push_str(b) } }
+    out
+}
+
+/// "GB2" and "GB 2" are the same.
+fn parted(title: &str) -> String {
+    let (mut out, mut last) = (String::new(), ' ');
+    for c in title.chars() { if c.is_alphabetic() && last.is_numeric() || c.is_numeric() && last.is_alphabetic() { out.push(' ') } out.push(c); last = c }
+    out
 }
 
 pub fn name(text: &str) -> Name {
@@ -23,16 +40,19 @@ pub fn name(text: &str) -> Name {
     let mut tags = BTreeSet::new();
     while let Some(open) = rest.find('(') {
         let Some(close) = rest[open..].find(')') else { break };
-        tags.insert(rest[open + 1..open + close].split(',').map(plain).collect::<Vec<_>>().join(","));
+        let mut tag: Vec<_> = rest[open + 1..open + close].split(',').map(plain).collect();
+        if tag.iter().all(|t| REGIONS.contains(&t.as_str())) { tag.sort() }     // (Japan, USA) or (USA, Japan)
+        let tag = tag.join(",");
+        if !remark(&tag) { tags.insert(tag); }
         rest = &rest[open + close + 1..];
     }
-    Name { title: plain(title), tags }
+    Name { title: parted(&plain(title)), tags }
 }
 
 /// The last ( ) of a name where it is a cheat device or a controller that shakes, not a version of the game.
 const DEVICES: &[&str] = &["action replay", "game genie", "gamegenie", "gameshark", "xploder", "code breaker", "codebreaker", "rumble", "rumbles"];
 
-pub struct List { pub file: String, pub sha: String, pub name: Name, pub device: String }
+pub struct List { pub file: String, pub sha: String, pub name: Name, pub device: String, loose: Loose }
 
 impl List {
     /// device: the last ( ) names the cheat device and says nothing about the game.
@@ -42,7 +62,8 @@ impl List {
         let (game, named) = if device { last? } else { last.filter(|l| DEVICES.contains(&l.1.to_lowercase().as_str())).unwrap_or((whole, "")) };
         if named.to_lowercase().starts_with("rumble") { return None }      // nothing in it but shaking
         if e.sha.len() != 40 || e.path.contains(['/', '\\']) { return None }
-        Some(List { name: name(game), device: named.into(), file: e.path, sha: e.sha })
+        let name = name(game);
+        Some(List { loose: Loose::new(&name.title), name, device: named.into(), file: e.path, sha: e.sha })
     }
 }
 
@@ -51,11 +72,48 @@ const REGIONS: &[&str] = &["usa", "europe", "japan", "asia", "australia", "canad
 
 /// The languages in ( ): "(En,Fr,De)". No-Intro and Redump put them in later, so older names go without.
 const LANGUAGES: &[&str] = &["en", "fr", "de", "es", "it", "nl", "pt", "sv", "no", "da", "fi", "ja", "ko", "zh", "pl", "ru", "el", "tr", "cs", "hu"];
-/// What No-Intro says of the cartridge and not of its version; older names go without.
-const REMARK: &str = "ndsi enhanced";
+/// What a name says of the cartridge or of how the disc was pressed, and not of the game: "(SGB Enhanced)", "(CGB+SGB Enhanced)", "(GB Compatible)", "(EDC)". Other names go without or word it differently.
+fn remark(tag: &str) -> bool { tag == "edc" || tag.ends_with(" enhanced") || tag.ends_with(" compatible") }
 fn languages(tag: &str) -> bool { tag.split(',').all(|t| LANGUAGES.contains(&t.split(' ').next().unwrap_or(""))) }
 
+/// A title in other words or with spaces elsewhere: "Bomber Man" and "Bomberman", "A Christmas Carol" and "Christmas Carol, A".
+struct Loose { whole: String, bare: String, numbers: Vec<String> }
+impl Loose {
+    fn new(title: &str) -> Loose {
+        const ARTICLES: &[&str] = &["the", "a", "an", "der", "die", "das", "le", "la", "les", "l", "il", "lo", "el", "los", "las"];
+        let words: Vec<&str> = title.split(' ').collect(); let mut numbers: Vec<String> = words.iter().filter(|w| w.chars().all(|c| c.is_numeric() || "ivx".contains(c))).map(|w| w.to_string()).collect(); numbers.sort();
+        Loose { whole: words.concat(), bare: words.iter().filter(|w| !ARTICLES.contains(w)).copied().collect(), numbers }
+    }
+    fn is(&self, o: &Loose) -> bool { (self.whole == o.whole || self.bare == o.bare && !self.bare.is_empty()) && self.numbers == o.numbers }      // "I & II" is not "III"
+}
+
+/// Games whose lists have a name that No-Intro and Redump no longer use, or that share another version's memory (Red and Blue: pret/pokered). The game's title, the list's.
+const RENAMED: &[(&str, &str)] = &[
+    ("animal crossing wild world", "welcome to animal crossing wild world"), ("bases loaded", "bases loaded for game boy"), ("hammerin harry", "hammerin harry ghost building company"),
+    ("looney tunes 2 tasmanian devil in island chase", "looney tunes 2 tasmanian devil in island chase taz mania"), ("lock n chase", "lock n chase lock n chase"), ("titus the fox", "titus the fox to marrakech and back"),
+    ("pokemon blue version", "pokemon red version"), ("my fun facts coach", "my fun facts coach facts for your daily life"), ("knight hero of the kingdom", "playmobil interactive knight hero of the kingdom"),
+    ("sangokushi ds", "rekishi simulation game sangokushi ds"), ("sangokushi ds 3", "rekishi simulation game sangokushi ds 3"), ("spongebob s boating bash", "spongebob squarepants boating bash"),
+    ("superbike 2000", "ea sports superbike 2000"), ("supercross", "ea sports supercross"), ("supercross 2000", "ea sports supercross 2000")];
+
 impl Name {
+    /// The same name with the title its lists have: one title only. An accent that is a sign of its own behind the letter, as macOS can write it, counts as a space here.
+    pub fn renamed(&self, lists: &[List]) -> Option<Name> {
+        let near = |l: &&List| !self.regions().is_disjoint(&l.name.regions());
+        let own = Loose::new(&self.title);
+        let mut found: BTreeSet<&str> = lists.iter().filter(near).filter(|l| l.loose.is(&own)).map(|l| l.name.title.as_str()).collect();
+        if let (true, Some(to)) = (found.is_empty(), RENAMED.iter().find(|r| r.0 == self.title)) { found.extend(lists.iter().filter(near).filter(|l| l.name.title == to.1).map(|l| l.name.title.as_str())) }
+        (found.len() == 1).then(|| Name { title: found.first().unwrap().to_string(), tags: self.tags.clone() })
+    }
+
+    pub fn revision(&self) -> &str { self.tags.iter().find(|t| t.starts_with("rev ")).map_or("", |t| t) }
+
+    /// Nothing but the revision differs, or the languages, which may be missing.
+    pub fn but_revision(&self, list: &Name) -> bool {
+        let bare = |n: &Name| Name { title: n.title.clone(), tags: n.tags.iter().filter(|t| !t.starts_with("rev ")).cloned().collect() };
+        let (a, b) = (bare(self), bare(list));
+        self.revision() != list.revision() && (a.is(&b) || a.same_disc(&b) || a.no_languages(&b))
+    }
+
     fn regions(&self) -> BTreeSet<&str> { self.tags.iter().flat_map(|t| t.split(',')).filter(|t| REGIONS.contains(t)).collect() }
 
     /// The same game for sure: title, region, revision, disc and everything else agree, and the name says which version it is.
@@ -68,7 +126,7 @@ impl Name {
             && self.others().filter(|t| list.disc().is_some() || Some(*t) != self.disc()).eq(list.others())      // a list that names no disc is for all of them
     }
 
-    fn version(&self) -> impl Iterator<Item = &String> { self.others().filter(|t| !languages(t) && *t != REMARK) }
+    fn version(&self) -> impl Iterator<Item = &String> { self.others().filter(|t| !languages(t)) }
 
     /// The same but for the languages, which may be missing or differ.
     pub fn but_languages(&self, list: &Name) -> bool {
@@ -151,8 +209,10 @@ pub fn cut_head(game: Option<&str>, c: &Console, list: &str, sha: &str, open: us
 }
 
 /// What a changed list was made from and how, at the end of its second line: says whether it must be made again.
+/// The version that last changed how codes and names are written into a list: a new number makes every list on the card again, so only then.
+const MADE_AS: &str = "0.1.0";
 pub fn key(c: &Console, shas: &[&str]) -> String {
-    git_sha(format!("{} {} {} {} {} {}", shas.join(" "), env!("CARGO_PKG_VERSION"), c.rules.key(), c.form.key, c.lists.path, c.licence).as_bytes())[..8].into()
+    git_sha(format!("{} {} {} {} {} {}", shas.join(" "), MADE_AS, c.rules.key(), c.form.key, c.lists.path, c.licence).as_bytes())[..8].into()
 }
 
 const MARK: &str = "; Placed by the plugin Update Cheat Files, ";

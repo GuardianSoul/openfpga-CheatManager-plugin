@@ -4,7 +4,7 @@ A plugin for Pocket Sync and pupdate. It looks at the games on your SD card, dow
 and puts them where [Cheat Manager](https://github.com/GuardianSoul/openfpga-CheatManager) finds them. It asks no questions.
 
 - **Run it again whenever you add games.** The cheats you turned on stay on.
-- **It only adds cheats that are for your version of the game.** For that, the game's file needs its usual name, such as `Spyro the Dragon (USA).cue`. If the plugin isn't sure, it adds nothing and tells you which cheats there are.
+- **It only adds cheats that are for your version of the game.** For that, the game's file needs its usual name, such as `Spyro the Dragon (USA).cue`. If the plugin isn't sure, it adds nothing and tells you which cheats there are. Game Boy games can also get cheats made for another revision, but only the kind that normally works in both.
 - **It adds the buttons to a Nintendo DS cheat's name** when you need them in the game, such as `Walk Through Walls (R+B, L+B)`. With two combinations, one is often for on and the other for off.
 - **Several copies of a game** share one list of cheats if they have the same game code, as on PlayStation and Nintendo DS. Cheat Manager then asks which copy you want: change a cheat for all copies, or for one. On platforms without game codes, each file has its own list.
 - **Cheats that can't work are left out,** such as those where you have to fill in a value yourself.

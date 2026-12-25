@@ -38,7 +38,7 @@ A console file without `lists` is one the plugin passes over.
 
 ## Upkeep
 
-There is no table of games, codes or lists. Names are compared when the plugin runs, with what is on the card and in the collection at that moment,
+Apart from a few renamed games (`RENAMED`) there is no table of games, codes or lists. Names are compared when the plugin runs, with what is on the card and in the collection at that moment,
 so new and changed lists arrive without a release. What can still need work:
 
 - **The collection moves, or gets another licence:** two lines in the console file, in the next version of the core that brings it. Until then the plugin uses its copy, and says so; lists on the card
@@ -133,7 +133,19 @@ changed it touches nothing and says which line to correct.
 
 **Other versions.** Of libretro's 2,739 PlayStation lists (December 2026) 83 name a revision, for 70 games; 47 of those games also have a list for the
 original. 82 games have a list with two or more
-regions, such as (USA, Canada): Redump adds a region when the same disc was sold there too, so (USA) fits those if no other list could be meant. No-Intro put the languages in later: `(USA) (En,Fr,De)` and `(USA)` count as the same game if only one of the two names languages, English is one of them and no other list could be meant. Not on PlayStation, where a disc for other languages has other addresses. Lists for another version are named in the report and not placed.
+regions, such as (USA, Canada): Redump adds a region when the same disc was sold there too, so (USA) fits those if no other list could be meant. No-Intro put the languages in later: `(USA) (En,Fr,De)` and `(USA)` count as the same game if only one of the two names languages, English is one of them and no other list could be meant. On PlayStation too: of the 355 lists that name no languages while
+Redump's names have them with English, 352 can stand for only one disc; the other three (Army Men - Air Attack, F1 2000, F1 Championship Season 2000, all Europe) are for one of two. What a name says of the cartridge
+or of how the disc was pressed doesn't count: `(SGB Enhanced)`, `(CGB+SGB Enhanced)`, `(GB Compatible)`, `(EDC)`; all 37 discs that Redump has with and without (EDC) have the same size and serial. Nor do accents (Pokémon,
+Pokemon), the order of regions, or a space before a number (GB2, GB 2). Lists for another version are named in the report and not placed, except on Game Boy and Game Boy Color.
+
+**Another revision on Game Boy.** Measured on the cheats that have the same name in the lists for two revisions of a game (December 2026): on PlayStation 44 of 510 have the same code, on DS about a fifth, on Nintendo 64 a quarter; there a list for
+another revision is of no use. On Game Boy and Game Boy Color 7 of 8 codes for memory are the same (the eighth is a typing error in the list) but only 71 of 124 patches of the program. So a game without a list for its own revision gets the one
+for the last other revision, with only the cheats that change nothing but memory (8000 and up). The report says how many of how many. All 571 memory codes for Pokemon - Crystal Version stand for the same variables in its Rev 1 (symbols of pret/pokecrystal).
+
+**Titles.** If no list has a game's title for its region, one that differs in spaces ("Bomber Man", "Bomberman") or in an article ("A Christmas Carol", "Christmas Carol, A") fits, if there is one such title and the numbers in it are the same. On all known
+Game Boy, DS and PlayStation games that never finds another game's list. Longer or shorter titles do (27 of 30 on PlayStation), so for those `RENAMED` in `lists.rs` names the few games whose lists have an outdated name. A new line there is never needed for the rest to work.
+
+**What a second run does.** It asks for the collection's index and fetches and writes nothing else, unless a list or a game is new or changed. A new version of the plugin doesn't make lists again either, unless `MADE_AS` in `lists.rs` says that it writes them in another way.
 
 ## Ideas, not built
 

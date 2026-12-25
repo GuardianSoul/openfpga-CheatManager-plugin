@@ -231,6 +231,13 @@ fn address_lines(f: &Fields, r: &Rules) -> Option<Vec<String>> {
     }).collect()
 }
 
+/// Game Boy: every code of a cheat changes memory (8000 and up), none the program. written: as in the list, "01FF56D3" with the address's low byte first; else address and value.
+pub fn in_memory(codes: &str, written: bool) -> bool {
+    let words: Vec<&str> = codes.split(['+', ' ']).filter(|w| !w.is_empty()).collect();
+    !words.is_empty() && if written { words.iter().all(|w| w.len() == 8 && w.is_char_boundary(6) && hex(&w[6..]).is_some_and(|h| h >= 0x80)) }
+        else { words.chunks(2).all(|w| hex(w[0]).is_some_and(|a| a & 0xFFFF >= 0x8000)) }
+}
+
 /// A list's cheats in its order, and how many had to be left out.
 pub fn cheats(list: &[u8], rules: &Rules) -> (Vec<Cheat>, usize) {
     let (mut found, mut left_out, mut skip) = (Vec::new(), 0, false);
