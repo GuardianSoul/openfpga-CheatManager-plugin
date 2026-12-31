@@ -13,6 +13,7 @@ mod folder;
 mod card;
 mod cart;
 mod cd;
+mod codes;
 mod consoles;
 mod convert;
 mod fill;
@@ -455,6 +456,7 @@ pub fn start() -> FnResult<PluginMessage> {
     }
     if !consoles.is_empty() { say("\nLooking for games on the SD card ...") }
     let found: Vec<_> = consoles.iter().map(|c| (c, c.games())).collect();
+    codes::save();
     for (c, (games, _)) in &found { say(&format!("  {}: {} game{}", c.name, games.len(), if games.len() == 1 { "" } else { "s" })) }
     let skipped = folder::without_core(&consoles);
     for l in &skipped { say(&format!("  {l}")) }

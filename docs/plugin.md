@@ -13,6 +13,7 @@ the same way.
 | `folder.rs` | Cores that [read the lists themselves](https://github.com/GuardianSoul/openfpga-CheatManager/blob/main/ADDING-SUPPORT.md), the switches in a list, people's own lists |
 | `consoles.rs` | Reads the console files |
 | `cd.rs` | `read = cd`: finds `.cue` and `.m3u` games and reads the code on the disc |
+| `codes.rs` | Remembers the games' codes for the next run |
 | `cart.rs` | `read = name` and `read = rom`: games that are one file |
 | `fill.rs` | Which cheats can't be switched on, and what doesn't fit in the Cheat Manager |
 | `convert.rs` | Codes of cheat devices and RetroArch's address lines as address and value; several lists as one |
@@ -137,6 +138,10 @@ regions, such as (USA, Canada): Redump adds a region when the same disc was sold
 Redump's names have them with English, 352 can stand for only one disc; the other three (Army Men - Air Attack, F1 2000, F1 Championship Season 2000, all Europe) are for one of two. What a name says of the cartridge
 or of how the disc was pressed doesn't count: `(SGB Enhanced)`, `(CGB+SGB Enhanced)`, `(GB Compatible)`, `(EDC)`; all 37 discs that Redump has with and without (EDC) have the same size and serial. Nor do accents (Pokémon,
 Pokemon), the order of regions, or a space before a number (GB2, GB 2). Lists for another version are named in the report and not placed, except on Game Boy and Game Boy Color.
+
+**`codes.txt`,** in the plugin's own folder on the computer, not on the card: the code of each game that has one in its file or on its disc, with the size and date of the game's files. A later run
+reads a game again only when one of those changed, or when it could not be read. Each run keeps only the games it found. Without the file, or with a damaged one, every game is read. Measured with 190 games on a card
+that another program was reading at the same time (December 2026): finding the games and their codes took 47 seconds, and half a second in the next run.
 
 **Another revision on Game Boy.** Measured on the cheats that have the same name in the lists for two revisions of a game (December 2026): on PlayStation 44 of 510 have the same code, on DS about a fifth, on Nintendo 64 a quarter; there a list for
 another revision is of no use. On Game Boy and Game Boy Color 7 of 8 codes for memory are the same (the eighth is a typing error in the list) but only 71 of 124 patches of the program. So a game without a list for its own revision gets the one

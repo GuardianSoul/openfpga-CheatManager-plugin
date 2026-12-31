@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 // Games on CD: .cue files and .m3u playlists. The code comes from the disc itself (PlayStation's SYSTEM.CNF), a few small
 // reads for each disc.
-use crate::card;
+use crate::{card, codes};
 use crate::consoles::{Game, Part};
 use std::collections::{BTreeMap, BTreeSet};
 use std::fs::{self, File};
@@ -47,11 +47,13 @@ fn code_in(cnf: &str) -> Option<String> {
 
 /// Some early Japanese discs have no SYSTEM.CNF; the console then starts PSX.EXE, and nothing on them says which game it is.
 const NAMELESS: &str = "this disc has no game code, like some early Japanese games; it can't have cheats";
+const PLAIN: &str = "PSX.EXE";
 const UNREAD: &str = "no game code found on its disc; it stays without a list";
 
-pub fn code(image: &Path) -> Result<String, &'static str> {
-    let (code, plain) = look(image).unwrap_or_default();
-    code.ok_or(if plain { NAMELESS } else { UNREAD })
+/// The code; codes::NONE or PLAIN for a disc that was read well and has none.
+fn code(image: &Path) -> Result<String, &'static str> {
+    let (code, plain) = look(image).ok_or(UNREAD)?;
+    Ok(code.unwrap_or(if plain { PLAIN } else { codes::NONE }.into()))
 }
 
 /// The code, and whether the disc starts PSX.EXE instead.
@@ -127,8 +129,8 @@ pub fn games(root: &Path, common: &Path, _: &[String]) -> (Vec<Game>, Vec<String
         crate::busy(|| format!("reading the games' codes: {n} of {all}"));
         let mut parts = Vec::new();
         for file in discs {
-            let code = if card::has_ext(&file, "cue") { image(&file).ok_or(UNREAD).and_then(|i| code(&i)) } else { code(&file) };
-            match code {
+            let code: Result<_, &str> = codes::of(&file, || { let i = if card::has_ext(&file, "cue") { image(&file).ok_or(UNREAD)? } else { file.clone() }; Ok((code(&i)?, i)) });
+            match code.and_then(|c| match c.as_str() { PLAIN => Err(NAMELESS), codes::NONE => Err(UNREAD), _ => Ok(c) }) {
                 Ok(code) => parts.push(Part { name: card::stem(&file), code }),
                 Err(why) => skipped.push(format!("{}: {why}", card::name(&file))),
             }
