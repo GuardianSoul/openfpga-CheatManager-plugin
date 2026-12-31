@@ -4,7 +4,7 @@
 use crate::card;
 use crate::consoles::{Game, Part};
 use std::collections::{BTreeMap, BTreeSet};
-use std::fs::{self, File};
+use std::fs::File;
 use std::io::{Read, Seek, SeekFrom};
 use std::path::{Path, PathBuf};
 
@@ -77,7 +77,7 @@ fn look(image: &Path) -> Option<(Option<String>, bool)> {
 
 /// The image the first FILE line of a cue names, else the .bin with the cue's name.
 fn image(cue: &Path) -> Option<PathBuf> {
-    let text = String::from_utf8_lossy(&fs::read(cue).ok()?).into_owned();
+    let text = String::from_utf8_lossy(&crate::card::read(cue).ok()?).into_owned();
     let line = text.lines().map(|l| l.trim_start_matches('\u{feff}').trim())
         .find(|l| l.get(..5).is_some_and(|k| k.eq_ignore_ascii_case("FILE ")))?;
     let rest = line[5..].trim();
@@ -96,7 +96,7 @@ fn disc(path: &str) -> Option<(u32, String)> {
 }
 
 fn playlist(list: &Path, root: &Path) -> Vec<PathBuf> {
-    let text = fs::read(list).map(|b| String::from_utf8_lossy(&b).into_owned()).unwrap_or_default();
+    let text = crate::card::read(list).map(|b| String::from_utf8_lossy(&b).into_owned()).unwrap_or_default();
     text.lines().map(|l| l.trim_start_matches('\u{feff}').trim()).filter(|l| !l.is_empty() && !l.starts_with('#'))
         .filter_map(|l| match l.strip_prefix('/') { Some(l) => card::find(root, l), None => card::find(list.parent()?, l) }).collect()
 }

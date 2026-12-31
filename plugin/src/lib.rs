@@ -123,7 +123,7 @@ fn place(source: &Source, list: &List, code: &str, game: Option<&str>, r: &mut R
     let console = source.console;
     let file = format!("{} [{code}].cht", list.file.trim_end_matches(".cht"));
     let path = console.folder.join(&file);
-    let there = match fs::read(&path) {
+    let there = match card::read(&path) {
         Ok(data) => Some(data),
         Err(e) if e.kind() == std::io::ErrorKind::NotFound => None,
         Err(e) => return r.failed.lines.push(format!("{file}: {e}")),
@@ -146,7 +146,7 @@ fn place(source: &Source, list: &List, code: &str, game: Option<&str>, r: &mut R
     if cut.left_out > 0 { r.open.lines.push(format!("{file}: {}, {} placed", cut.left_out, cut.kept.len())) }
     let mut data = if cut.left_out + cut.named == 0 { head } else { lists::cut_head(game, console, &list.file, &lists::git_sha(&cut.text), cut.left_out, cut.named, &lists::key(console, &[&sha])) }.into_bytes();
     data.extend(&cut.text);
-    if let Err(e) = fs::create_dir_all(&console.folder).and_then(|_| card::write(&path, &data)) { return r.failed.lines.push(format!("{file}: {e}")) }
+    if let Err(e) = card::create_dir_all(&console.folder).and_then(|_| card::write(&path, &data)) { return r.failed.lines.push(format!("{file}: {e}")) }
     if let Some(l) = fill::too_long(&cut.kept, &console.form) { r.long.lines.push(format!("{file}: {l}")) }
     match was {
         Some(o) if o.game.as_deref() != game => r.renamed.lines.push(match game { Some(g) => format!("{file}: now for {g}"), None => format!("{file}: now for every version") }),
@@ -160,7 +160,7 @@ fn place_joined(source: &Source, lists: &[&List], game: &str, r: &mut Results) {
     let console = source.console;
     let shown = folder::spot(&console.folder, &format!("{game}.cht"));
     let path = console.folder.join(&shown);
-    let there = match fs::read(&path) {
+    let there = match card::read(&path) {
         Ok(data) => Some(data),
         Err(e) if e.kind() == std::io::ErrorKind::NotFound => None,
         Err(e) => return r.failed.lines.push(format!("{shown}: {e}")),
@@ -203,7 +203,7 @@ fn place_joined(source: &Source, lists: &[&List], game: &str, r: &mut Results) {
     let (text, gone) = match &there { Some(d) if console.form.cht => folder::keep(d, &off), _ => (off.clone(), Vec::new()) };
     let mut data = lists::joined_head(&lists::git_sha(&off), console, &files, open, &lists::key(console, &shas.iter().map(String::as_str).collect::<Vec<_>>())).into_bytes();
     data.extend(&text);
-    if let Err(e) = path.parent().map_or(Ok(()), fs::create_dir_all).and_then(|_| card::write(&path, &data)) { return r.failed.lines.push(format!("{shown}: {e}")) }
+    if let Err(e) = path.parent().map_or(Ok(()), card::create_dir_all).and_then(|_| card::write(&path, &data)) { return r.failed.lines.push(format!("{shown}: {e}")) }
     if !gone.is_empty() { r.gone.lines.push(format!("{shown}: {}", gone.join(", "))) }
     let kept: Vec<fill::Size> = cheats.into_iter().map(|c| { let n = console.form.count(&c.code).unwrap_or(0); (c.name, n) }).collect();
     if let Some(l) = fill::too_long(&kept, &console.form) { r.long.lines.push(format!("{shown}: {l}")) }
@@ -213,7 +213,7 @@ fn place_joined(source: &Source, lists: &[&List], game: &str, r: &mut Results) {
 /// The plugin's lists for games that are not on the card under that name.
 fn without_game(console: &Console, games: &[Game], r: &mut Results) {
     for path in card::files(&console.folder, &["cht"]) {
-        if games.iter().any(|g| g.started_as.eq_ignore_ascii_case(card::stem(&path).trim_end_matches(" (downloaded)"))) || !fs::read(&path).is_ok_and(|d| lists::ours(&if console.form.cht { folder::all_off(&d) } else { d }).is_some()) { continue }
+        if games.iter().any(|g| g.started_as.eq_ignore_ascii_case(card::stem(&path).trim_end_matches(" (downloaded)"))) || !card::read(&path).is_ok_and(|d| lists::ours(&if console.form.cht { folder::all_off(&d) } else { d }).is_some()) { continue }
         r.lost.lines.push(format!("{}: no game with this name is on the card", card::name(&path)));
     }
 }
@@ -222,7 +222,7 @@ fn without_game(console: &Console, games: &[Game], r: &mut Results) {
 /// meant; for the others the report says what to change.
 fn renames(console: &Console, games: &[Game], codes: &BTreeMap<&str, BTreeSet<&str>>, r: &mut Results) {
     let named: Vec<(PathBuf, Vec<u8>, String)> = card::files(&console.folder, &["cht"]).into_iter()
-        .filter_map(|p| { let d = fs::read(&p).ok()?; let g = lists::game_of(&d)?; Some((p, d, g)) }).collect();
+        .filter_map(|p| { let d = card::read(&p).ok()?; let g = lists::game_of(&d)?; Some((p, d, g)) }).collect();
     for (path, data, game) in &named {
         if games.iter().any(|g| g.started_as == *game) { continue }
         let file = card::name(path);
@@ -310,7 +310,7 @@ fn run(console: &Console, games: &[Game], skipped: Vec<String>) -> bool {
     let mut copies = Copies::new(console, games); let codes = copies.codes.clone();
     let all: Vec<_> = games.iter().enumerate().map(|(n, g)| { busy(|| format!("{n} of {} games looked up", games.len())); fitting_lists(console, lists, g) }).collect();
     if !console.by_name { for f in &all { for &(l, code) in f { copies.lists.insert((format!("{} [{code}].cht", l.file.trim_end_matches(".cht")), code.to_string())); } } }
-    let free = |file: &str| all.iter().flatten().any(|(l, code)| file == format!("{} [{code}].cht", l.file.trim_end_matches(".cht"))) || fs::read(console.folder.join(file)).is_ok_and(|d| lists::game_of(&d).is_none());      // not for one file by its own line
+    let free = |file: &str| all.iter().flatten().any(|(l, code)| file == format!("{} [{code}].cht", l.file.trim_end_matches(".cht"))) || card::read(console.folder.join(file)).is_ok_and(|d| lists::game_of(&d).is_none());      // not for one file by its own line
     let mut seen: BTreeMap<(&str, &str), bool> = BTreeMap::new();        // true: the list is on the card
     let there = |r: &Results| r.placed.lines.len() + r.updated.lines.len() + r.same.lines.len() + r.kept.lines.len();
     let mut with = 0;       // games
@@ -354,7 +354,7 @@ fn run(console: &Console, games: &[Game], skipped: Vec<String>) -> bool {
     for k in [&r.unsure, &r.none, &r.empty, &r.kept, &r.revision, &r.partly, &r.open, &r.long, &r.skipped, &r.placed, &r.updated, &r.same] { k.show(&mut report, false) }
     if [&r.unsure, &r.none, &r.empty, &r.open].iter().any(|k| !k.lines.is_empty()) { report.push_str(&format!("{}\r\n", lists::OWN)) }
     let folder = card::name(&console.folder);
-    match fs::create_dir_all(&console.folder).and_then(|_| card::write(&console.folder.join(REPORT), report.as_bytes())) {
+    match card::create_dir_all(&console.folder).and_then(|_| card::write(&console.folder.join(REPORT), report.as_bytes())) {
         Ok(()) => say(&format!("  Every game: Assets/cheats/common/{folder}/{REPORT}")),
         Err(e) => say(&format!("  The report could not be written ({e}).")),
     }
@@ -415,8 +415,8 @@ fn list_games(consoles: &[Console], copies_of: &[Copies]) {
         let path = parts.join("/");
         if parts.len() < 2 || path.len() >= 236 { return None }
         let console = consoles.iter().find(|c| card::name(&c.folder).eq_ignore_ascii_case(&parts[0]));
-        let data = fs::read(p).unwrap_or_default();
-        let mark = if common.join(format!("{}.system", parts[0])).is_file() {
+        let data = card::read(p).unwrap_or_default();
+        let mark = if card::is_file(&common.join(format!("{}.system", parts[0]))) {
             if console.is_some_and(|c| lists::ours(&data).is_some_and(|o| fill::cut(&o.body, &c.form).kept.is_empty())) { return None }
             let name = card::name(p); let of = copies_of.iter().find(|c| card::name(&c.console.folder).eq_ignore_ascii_case(&parts[0]));
             let files = of.zip(code_in(&name)).map_or(vec![], |(c, code)| c.of(&name, code));
@@ -428,17 +428,17 @@ fn list_games(consoles: &[Console], copies_of: &[Copies]) {
             format!("{}{}", if folder::any_on(&data) { "*" } else { "-" }, console.map_or("", |c| c.tag.as_str()))
         };
         let shown = console.map_or_else(|| folder::shown(&parts[0]), |c| c.name.clone());
-        if !common.join(format!("{}.system", parts[0])).is_file() { names.insert(parts[0].clone(), shown.clone()); }
+        if !card::is_file(&common.join(format!("{}.system", parts[0]))) { names.insert(parts[0].clone(), shown.clone()); }
         Some((shown.to_lowercase(), parts[0].to_lowercase(), card::name(p).to_lowercase(), format!("{path}|{mark}")))
     }).collect();
     paths.sort();
     let text: String = names.iter().map(|(f, n)| format!("{f}/|{n}\n")).chain(paths.iter().map(|p| format!("{}\n", p.3))).collect();
     let file = common.join("copies.txt");       // first: games.txt says what is in it
     let done = if copies.is_empty() { fs::remove_file(&file).or_else(|e| if e.kind() == std::io::ErrorKind::NotFound { Ok(()) } else { Err(e) }).map_err(|e| e.to_string()) }
-        else if fs::read(&file).is_ok_and(|d| d == copies.as_bytes()) { Ok(()) } else { card::write(&file, copies.as_bytes()).map_err(|e| e.to_string()) };
+        else if card::read(&file).is_ok_and(|d| d == copies.as_bytes()) { Ok(()) } else { card::write(&file, copies.as_bytes()).map_err(|e| e.to_string()) };
     if let Err(e) = done { say(&format!("copies.txt could not be written ({e}); cheats for one copy of a game may not be shown.")) }
     let file = common.join("games.txt");
-    if fs::read(&file).map_or(text.is_empty(), |d| d == text.as_bytes()) { return }
+    if card::read(&file).map_or(text.is_empty(), |d| d == text.as_bytes()) { return }
     if let Err(e) = card::write(&file, text.as_bytes()) { say(&format!("The list of games could not be written ({e}); pick lists with Load Cheat File in the Cheat Manager.")) }
 }
 
@@ -451,7 +451,7 @@ pub fn start() -> FnResult<PluginMessage> {
     let (consoles, wrong) = consoles();
     for w in &wrong { say(w) }
     if consoles.is_empty() && wrong.is_empty() {
-        say(if Path::new(card::CARD).join("Assets/cheats/common").is_dir() { "No core on this SD card reads cheats from the Cheats folder. Install or update one that does, then run this again." } else { "There is no Cheat Manager on this SD card. Install it and a core that supports it, then run this again." })
+        say(if card::is_dir(&Path::new(card::CARD).join("Assets/cheats/common")) { "No core on this SD card reads cheats from the Cheats folder. Install or update one that does, then run this again." } else { "There is no Cheat Manager on this SD card. Install it and a core that supports it, then run this again." })
     }
     if !consoles.is_empty() { say("\nLooking for games on the SD card ...") }
     let found: Vec<_> = consoles.iter().map(|c| (c, c.games())).collect();
@@ -465,7 +465,7 @@ pub fn start() -> FnResult<PluginMessage> {
     let copies = || -> Vec<Copies> { found.iter().map(|(c, (g, _))| Copies::new(c, g)).collect() };
     // First, while nothing depends on the internet: a run without it stops in the middle.
     let moved = folder::take_in(&consoles, |console, game| codes.get(&(console.into(), game.into())).cloned());
-    let there = Path::new(card::CARD).join("Assets/cheats/common").is_dir();
+    let there = card::is_dir(&Path::new(card::CARD).join("Assets/cheats/common"));
     if moved { list_games(&consoles, &copies()) }
     let done: Vec<bool> = found.iter().filter(|(_, (g, _))| !g.is_empty()).map(|(c, (games, skipped))| run(c, games, skipped.clone())).collect();
     if there { list_games(&consoles, &copies()) }

@@ -4,7 +4,6 @@ use crate::card;
 use crate::convert::{Rules, KINDS};
 use crate::fill::Form;
 use std::collections::BTreeSet;
-use std::fs;
 use std::path::{Path, PathBuf};
 
 /// One disc or cartridge of a game.
@@ -105,7 +104,7 @@ fn console(text: &str, folder: PathBuf) -> Result<Option<Console>, String> {
 pub fn consoles() -> (Vec<Console>, Vec<String>) {
     let (mut found, mut wrong) = (Vec::new(), Vec::new());
     for file in card::files(&Path::new(card::CARD).join("Assets/cheats/common"), &["system"]) {
-        let read = fs::read(&file).map_err(|e| e.to_string()).and_then(|b| console(&String::from_utf8_lossy(&b), file.with_extension("")));
+        let read = crate::card::read(&file).map_err(|e| e.to_string()).and_then(|b| console(&String::from_utf8_lossy(&b), file.with_extension("")));
         match read { Ok(Some(c)) => found.push(c), Ok(None) => {}, Err(e) => wrong.push(format!("{}: {e}. Update its core and this plugin.", card::name(&file))) }
     }
     for (name, text) in crate::folder::readers(&found, &mut wrong) {
