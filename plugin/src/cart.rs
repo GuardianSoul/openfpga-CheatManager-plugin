@@ -30,14 +30,14 @@ pub fn by_code(_: &Path, folder: &Path, how: &[String]) -> (Vec<Game>, Vec<Strin
     let all = files.len();
     for (n, file) in files.into_iter().enumerate() {
         crate::busy(|| format!("reading the games' codes: {n} of {all}"));
-        let code = crate::codes::of(&file, || File::open(&file).ok().and_then(|mut f| Some((byte_at(&mut f, at, 4)?, byte_at(&mut f, revision, 1)?[0])))
+        let code = File::open(&file).ok().and_then(|mut f| Some((byte_at(&mut f, at, 4)?, byte_at(&mut f, revision, 1)?[0])))
             .map(|(c, r)| {
                 let fits = r < 10 && c.iter().all(|b| b.is_ascii_uppercase() || b.is_ascii_digit());
                 let c = String::from_utf8_lossy(&c).into_owned();
-                (if !fits { crate::codes::NONE.into() } else if r > 0 { format!("{c}.{r}") } else { c }, file.clone())
-            }).ok_or(()));
+                if !fits { crate::codes::NONE.into() } else if r > 0 { format!("{c}.{r}") } else { c }
+            });
         match code {
-            Ok(code) if code != crate::codes::NONE => games.push(Game { started_as: card::stem(&file), parts: vec![Part { name: card::stem(&file), code }] }),
+            Some(code) if code != crate::codes::NONE => games.push(Game { started_as: card::stem(&file), parts: vec![Part { name: card::stem(&file), code }] }),
             _ => skipped.push(format!("{}: no game code found in it; it stays without a list", card::name(&file))),
         }
     }

@@ -13,7 +13,7 @@ the same way.
 | `folder.rs` | Cores that [read the lists themselves](https://github.com/GuardianSoul/openfpga-CheatManager/blob/main/ADDING-SUPPORT.md), the switches in a list, people's own lists |
 | `consoles.rs` | Reads the console files |
 | `cd.rs` | `read = cd`: finds `.cue` and `.m3u` games and reads the code on the disc |
-| `codes.rs` | Remembers the games' codes for the next run |
+| `codes.rs` | Remembers the codes of games on CD for the next run |
 | `cart.rs` | `read = name` and `read = rom`: games that are one file |
 | `fill.rs` | Which cheats can't be switched on, and what doesn't fit in the Cheat Manager |
 | `convert.rs` | Codes of cheat devices and RetroArch's address lines as address and value; several lists as one |
@@ -139,9 +139,15 @@ Redump's names have them with English, 352 can stand for only one disc; the othe
 or of how the disc was pressed doesn't count: `(SGB Enhanced)`, `(CGB+SGB Enhanced)`, `(GB Compatible)`, `(EDC)`; all 37 discs that Redump has with and without (EDC) have the same size and serial. Nor do accents (Pokémon,
 Pokemon), the order of regions, or a space before a number (GB2, GB 2). Lists for another version are named in the report and not placed, except on Game Boy and Game Boy Color.
 
-**`codes.txt`,** in the plugin's own folder on the computer, not on the card: the code of each game that has one in its file or on its disc, with the size and date of the game's files. A later run
-reads a game again only when one of those changed, or when it could not be read. Each run keeps only the games it found. Without the file, or with a damaged one, every game is read. Measured with 190 games on a card
-that another program was reading at the same time (December 2026): finding the games and their codes took 47 seconds, and half a second in the next run.
+**`codes.txt`,** in the plugin's own folder on the computer, not on the card: the code of each game on CD that has one on its disc, with the size of the game's files. A later run reads such a game again only when a size
+changed, or when it could not be read. Each run keeps only the games it found. Without the file, or with a damaged one, every game is read. Cartridges are always read: it is one small read, and many have the same size. A disc replaced by another
+with the same name and size isn't noticed; the date would show it, but can't be asked for. Measured in 0.1.2, which still used the date and remembered cartridges too, with 190 games on a card that another program was reading at the same time
+(December 2026): finding the games and their codes took 47 seconds, and half a second in the next run. Not measured again on a card since.
+
+**Files dated before 1970.** pupdate 5.9.0 to 5.14.2 runs plugins with Extism 1.13 (wasi-common 37.0.3), which ends the whole program when a plugin asks for the size or date of such a file or folder; a plugin can't catch that. Extism 1.42 doesn't.
+So the plugin never asks (`card.rs`): a file or folder is there if it opens, a size is where the file ends, a folder's entries say themselves what they are. Reported, with a fix, by Franknozly (pull request 1 of the plugin). That fix was for 0.1.1 and
+doesn't cover `codes.rs` of 0.1.2, and it looks through the whole folder for each file: 1,000 games in one folder took 3.2 seconds, against 0.2 now. `check_plugin.py` reads the source for such questions, and with
+`--runtime ~/.net/pupdate/*/libextism.so` (unpacked there by pupdate) does everything on pupdate's own runtime, with files from 1960 among it.
 
 **Another revision on Game Boy.** Measured on the cheats that have the same name in the lists for two revisions of a game (December 2026): on PlayStation 44 of 510 have the same code, on DS about a fifth, on Nintendo 64 a quarter; there a list for
 another revision is of no use. On Game Boy and Game Boy Color 7 of 8 codes for memory are the same (the eighth is a typing error in the list) but only 71 of 124 patches of the program. So a game without a list for its own revision gets the one

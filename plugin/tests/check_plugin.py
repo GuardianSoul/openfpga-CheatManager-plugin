@@ -132,7 +132,7 @@ def run(wasm, card, server, pause=60000, own=None):
     return r.stdout
 
 
-def check(wasm, work):
+def check(wasm, work, sources=PLUGIN / 'src'):
     bad = []
     def want(what, ok):
         if not ok: bad.append(what)
@@ -212,7 +212,7 @@ def check(wasm, work):
     server.close(); versions_check(want, wasm, work); copies_check(want, wasm, work); letters_check(want, wasm, work)
     open_check(want, wasm, work)
     # The name of a file as the core sums it: the shared examples.
-    accents_check(want, wasm, work); others_check(want, wasm, work); known_check(want, wasm, work); names_check(want, wasm, work)
+    accents_check(want, wasm, work); others_check(want, wasm, work); known_check(want, wasm, work); dates_check(want, wasm, work, sources); names_check(want, wasm, work)
     copy_check(want, wasm, work)
     carts_check(want, wasm, work); folder_check(want, wasm, work); moves_check(want, wasm, work)
     # The collection has moved: said, and nothing changes.
@@ -453,7 +453,7 @@ def others_check(want, wasm, work):
 
 
 def known_check(want, wasm, work):
-    """Codes from the run before are used while a game's files keep their size and date, and only then. What a game's file says is changed behind the plugin's back to see which it took."""
+    """Codes of games on CD from the run before are used while a game's files keep their size, and only then; a cartridge is always read. What a game's file says is changed behind the plugin's back to see which it took."""
     card = work / 'known'; c = card / 'Assets/cheats/common'; c.mkdir(parents=True); own = work / 'own'; own.mkdir(); [shutil.copy(PLUGIN.parent / 'consoles' / f, c) for f in ('playstation.system', 'drafts/nds.system')]
     roms = card / 'Assets/nds/common'; roms.mkdir(parents=True); rom = roms / 'Cart (USA).nds'; cue = card / GAMES / 'Cd/Cd (USA).cue'; image = cue.with_suffix('.bin'); other = cue.with_name('other.bin')
     def cart(code): rom.write_bytes(bytes(12) + code + bytes(48))
@@ -464,20 +464,37 @@ def known_check(want, wasm, work):
     def codes(own=own):
         [p.unlink() for p in c.rglob('*.cht')]; log = run(wasm, card, server, own=own); return ' '.join(sorted(re.findall(r'\[(.*?)\]', ' '.join(p.name for p in c.rglob('*.cht'))))), log
     def step(what, wanted, **kw): got, log = codes(**kw); want(f'codes: {what}: {got} for {wanted}', got == wanted); return log
-    log = step('first', 'AAAE SLUS-00001'); kept = own / 'codes.txt'; want(f'codes: kept, not on the card: {log[-200:]}', kept.exists() and kept.read_text().count('\n') == 6 and not list(card.rglob('codes.txt')))
+    log = step('first', 'AAAE SLUS-00001'); kept = own / 'codes.txt'; want(f'codes: kept, not on the card: {log[-200:]}', kept.exists() and kept.read_text().count('\n') == 4 and not list(card.rglob('codes.txt')))
     def swap(): game(card, 'Cd', 'Cd (USA)', boot('SLUS-00002')); cart(b'BBBE')
-    quietly((cue, image, rom), swap); step('same size and date', 'AAAE SLUS-00001'); step('without its folder', 'BBBE SLUS-00002', own=None)
-    for what, spoil in (('cut off', lambda t: t[:t.index('SLUS-00001') + 8]), ('another form', lambda t: t.replace('codes 1', 'codes 2')), ('damaged', lambda t: 'x' * len(t))):
-        text = kept.read_text(); kept.write_text(spoil(text)); step(what, 'AAAE SLUS-00002' if what == 'cut off' else 'BBBE SLUS-00002'); kept.write_text(text)
-    os.utime(rom, ns=(1, 10**18)); os.utime(image, ns=(1, 10**18)); step('another date', 'BBBE SLUS-00002')
+    quietly((cue, image, rom), swap); step('same size', 'BBBE SLUS-00001'); step('without its folder', 'BBBE SLUS-00002', own=None)
+    for what, spoil in (('cut off', lambda t: t[:t.index('SLUS-00001') + 8]), ('another form', lambda t: t.replace('codes 2', 'codes 1')), ('damaged', lambda t: 'x' * len(t))):
+        text = kept.read_text(); kept.write_text(spoil(text)); step(what, 'BBBE SLUS-00002'); kept.write_text(text)
     says = lambda log: ' '.join(re.findall(r'(\w+) \(USA\)\.\w+: (?:no|this disc has no) game code', ''.join(p.read_text() for p in c.rglob('Cheat lists report.txt'))))
     def named(): none.write_bytes(bytes(12) + b'DDDE' + bytes(48)); [game(card, p.parent.name, p.stem, boot(k)) for p, k in ((plain, 'SLUS-00005'), (early, 'SLUS-00006'), (bad, 'SLUS-00007'))]
-    quietly((none, *(q for p in (plain, early, bad) for q in (p, p.with_suffix('.cue')))), named); log = step('games without one, and one that could not be read', 'BBBE SLUS-00002 SLUS-00007'); want(f'codes: none, in the report: {says(log)}', sorted(says(log).split()) == ['Early', 'None', 'Plain', 'Short'])
+    quietly((none, *(q for p in (plain, early, bad) for q in (p, p.with_suffix('.cue')))), named); log = step('games without one, and one that could not be read', 'BBBE DDDE SLUS-00001 SLUS-00007'); want(f'codes: none, in the report: {says(log)}', sorted(says(log).split()) == ['Early', 'Plain', 'Short'])
     [p.unlink() for p in (none, plain, early, bad)]
     def longer(): image.write_bytes(disc(boot('SLUS-00003')) + bytes(2352)); rom.write_bytes(bytes(12) + b'CCCE' + bytes(64))
     quietly((image, rom), longer); step('another size', 'CCCE SLUS-00003')
     other.write_bytes(disc(boot('SLUS-00004'))); cue.write_text('FILE "other.bin" BINARY\n'); os.utime(cue, ns=(1, 2 * 10**18)); step('its cue names another image', 'CCCE SLUS-00004')
-    rom.unlink(); step('a game is gone', 'SLUS-00004'); want('codes: gone there too', 'Cart' not in kept.read_text())
+    rom.unlink(); step('a game is gone', 'SLUS-00004'); want('codes: gone there too', 'Plain' not in kept.read_text())
+    server.close()
+
+
+def dates_check(want, wasm, work, src):
+    """Files and folders dated before 1970. pupdate's runtime (Extism 1.13) ends the whole program when a plugin asks for the date of one, a newer one doesn't: so with --runtime, and the source is read for it too."""
+    asks = re.compile(r'(?<!t)\.is_dir\(\)|\.is_file\(\)|\.exists\(\)|metadata\(|\.modified\(|fs::(?:read|read_to_string|copy|create_dir_all|exists)\b')
+    for f in sorted(src.glob('*.rs')):
+        for n, l in enumerate(f.read_text().splitlines(), 1): want(f'dates: {f.name}:{n} asks for a size or date: {l.strip()[:80]}', l.startswith('//') or not asks.search(l))
+    card = work / 'dates'; c = card / 'Assets/cheats/common'; c.mkdir(parents=True); own = work / 'dates-own'; own.mkdir(); [shutil.copy(PLUGIN.parent / 'consoles' / f, c) for f in ('playstation.system', 'drafts/nds.system')]
+    game(card, 'Cd', 'Cd (USA)', boot('SLUS-00001')); rom = card / 'Assets/nds/common/Cart (USA).nds'; rom.parent.mkdir(parents=True); rom.write_bytes(bytes(12) + b'AAAE' + bytes(48))
+    beside = card / 'Assets/gb/common/Mine.cht'; beside.parent.mkdir(parents=True); beside.write_bytes(cht('mine')); core = card / 'Cores/a.gb'; core.mkdir(parents=True); (core / 'core.json').write_text(json.dumps({'core': {'metadata': {'platform_ids': ['gb']}}}))
+    (core / 'data.json').write_text(json.dumps({'data': {'data_slots': [{'id': 1, 'name': 'Game', 'extensions': ['gb']}, {'id': 2, 'name': 'Cheats', 'extensions': ['cht']}]}}))
+    server = Folders({settings_of(c / 'nds.system')['lists'].split('/', 3)[3]: {'Cart (USA).cht': full(('n', '02079020 00000001'))}, settings_of(c / 'playstation.system')['lists'].split('/', 3)[3]: {'Cd (USA) (GameShark).cht': cht('p')}})
+    for n in (1, 2, 3):
+        [os.utime(p, ns=(-315619200 * 10**9,) * 2) for p in (own, *own.rglob('*'), card, *card.rglob('*'))]
+        try: run(wasm, card, server, own=own); ended = ''
+        except AssertionError as e: ended = ' '.join(l for l in str(e).splitlines() if 'panicked' in l)[:150] or str(e)[-200:]
+        want(f'dates: run {n} with files from 1960: {ended or sorted(p.name for p in c.rglob("*.cht"))}', not ended and sorted(re.findall(r'\[(.*?)\]', ' '.join(p.name for p in c.rglob('*.cht')))) == ['AAAE', 'SLUS-00001'])
     server.close()
 
 
@@ -781,12 +798,12 @@ def folder_check(want, wasm, work):
 
 
 FAULTS = {
-    'codes_never': ('lib.rs', '    codes::save();\n', ''), 'codes_size': ('codes.rs', 'm.len(), m.mod', '0, m.mod'), 'codes_date': ('codes.rs', '.as_nanos()))', '.as_nanos() * 0))'),
+    'codes_never': ('lib.rs', '    codes::save();\n', ''), 'codes_size': ('codes.rs', '|n| n.to_string()', '|_| String::new()'), 'asks_date': ('card.rs', 'size(path).is_some() && !is_dir(path)', 'path.is_file()'), 'asks_size': ('card.rs', 'let mut all = Vec::new(); fs::File::open(path)?.take(u64::MAX).read_to_end(&mut all)?; Ok(all)', 'fs::read(path)'),
     'codes_start': ('codes.rs', 'state(file).as_ref() == Some(at) && ', '{ let _ = at; true } && '), 'codes_image': ('codes.rs', ' && state(Path::new(image)).as_ref() == Some(there)', ' && { let _ = (image, there); true }'),
     'codes_cut': ('codes.rs', '(f.next().as_deref() == Some(".")).then_some(k)', 'Some(k)'), 'codes_form': ('codes.rs', 'text.strip_prefix(FORM)', 'text.split_once(\'\\n\').map(|t| t.1)'),
     'codes_gone': ('codes.rs', 'KNOWN.with_borrow(|k| k.1.iter()', 'KNOWN.with_borrow(|k| k.0.iter().flatten().chain(k.1.iter())'), 'codes_card': ('codes.rs', '"host/codes.txt"', '"pocket/Assets/cheats/common/codes.txt"'),
-    'codes_none': ('cd.rs', 'look(image).ok_or(UNREAD)?', 'look(image).unwrap_or_default()'), 'codes_no_disc': ('cd.rs', 'codes::NONE => Err(UNREAD), ', ''), 'codes_no_cart': ('cart.rs', 'Ok(code) if code != crate::codes::NONE =>', 'Ok(code) =>'),
-    'write_again': ('card.rs', 'fs::read(path).is_ok_and(|d| d == data) { return Ok(()) }', 'false { return Ok(()) }'), 'write_never': ('card.rs', 'fs::read(path).is_ok_and(|d| d == data) { return Ok(()) }', 'fs::read(path).is_ok() { return Ok(()) }'),
+    'codes_none': ('cd.rs', 'look(image).ok_or(UNREAD)?', 'look(image).unwrap_or_default()'), 'codes_no_disc': ('cd.rs', 'codes::NONE => Err(UNREAD), ', ''), 'codes_no_cart': ('cart.rs', 'Some(code) if code != crate::codes::NONE =>', 'Some(code) =>'),
+    'write_again': ('card.rs', 'read(path).is_ok_and(|d| d == data) { return Ok(()) }', 'false { return Ok(()) }'), 'write_never': ('card.rs', 'read(path).is_ok_and(|d| d == data) { return Ok(()) }', 'read(path).is_ok() { return Ok(()) }'),
     'rev_never': ('lib.rs', 'names[0].0.but_revision(&l.name)', 'false'), 'rev_any_console': ('lib.rs', ' || console.rules.kind != Some(convert::Kind::Gb)', ''), 'rev_program': ('lib.rs', 'cheats.retain(|c| convert::in_memory(&c.code, console.rules.cht));', ''),
     'rev_first': ('lib.rs', 'l.name.revision()).max()', 'l.name.revision()).min()'), 'rev_silent': ('lib.rs', 'r.revision.lines.push(', 'drop('), 'rev_half': ('convert.rs', 'words.iter().all(|w| w.len() == 8', 'words.iter().any(|w| w.len() == 8'),
     'rev_low': ('convert.rs', 'h >= 0x80', 'h >= 0x40'), 'rev_same': ('lists.rs', 'self.revision() != list.revision() && (', '('), 'rev_empty': ('lib.rs', 'if cheats.is_empty() { return r.unsure', 'if false { return r.unsure'), 'rev_langs': ('lists.rs', ' || a.no_languages(&b))', ')'),
@@ -810,33 +827,33 @@ FAULTS = {
     'copies_folder': ('lib.rs', 'c.console.folder).eq_ignore_ascii_case(&parts[0])', 'c.console.folder).eq_ignore_ascii_case("nds")'),
     'copies_beta': ('lists.rs', '["beta", "proto"', '["proto"'), 'copies_rev': ('lists.rs', 't.starts_with("rev ") || [', '['), 'copies_v': ('lists.rs', "|| t.strip_prefix('v').is_some_and(|v| v.starts_with(|c: char| c.is_ascii_digit()))", ''),
     'dir_any': ('folder.rs', 'if !ids.iter().any(|p| p == "cheats") { return None }', ''), 'dir_self': ('folder.rs', 'p != "cheats" && p != "cheatmanager"', 'p != "cheats"'), 'dir_first': ('folder.rs', 'for id in ids { wants', 'for id in ids.into_iter().take(1) { wants'),
-    'dir_make': ('folder.rs', 'if !found.is_empty() { let _ = fs::create_dir_all(common()); }', ''), 'dir_clean': ('lib.rs', '    folder::clean();\n', ''),
+    'dir_make': ('folder.rs', 'if !found.is_empty() { let _ = card::make_dir(&common()); }', ''), 'dir_clean': ('lib.rs', '    folder::clean();\n', ''),
     'dir_clean_all': ('folder.rs', 'is_ok_and(|d| d.starts_with(MADE.as_bytes()))', 'is_ok()'), 'dir_case': ('folder.rs', 'Some(p.as_str()?.to_lowercase())).collect();\n    if', 'Some(p.as_str()?.to_string())).collect();\n    if'),
     'keep_not': ('lib.rs', 'Some(d) if console.form.cht => folder::keep(d, &off)', 'Some(d) if false => folder::keep(d, &off)'), 'keep_ours': ('lib.rs', 'lists::ours(&folder::all_off(data)) }', 'lists::ours(data) }'), 'keep_name': ('folder.rs', 'a.name == b.name && a.code == b.code', 'a.code == b.code'),
     'keep_code': ('folder.rs', 'a.name == b.name && a.code == b.code', 'a.name == b.name'), 'lang_any': ('lists.rs', '&& match (of(self), of(list))', '|| match (of(self), of(list))'), 'lang_english': ('lists.rs', 't.split(\',\').any(|t| t.starts_with("en"))', 'true'), 'lang_two': ('lib.rs', 'near.iter().all(|a| a.0.name == near[0].0.name)', 'true'),
     'lang_disc': ('lib.rs', '    if fits.is_empty() {\n        let near', '    if false {\n        let near'), 'lang_rest': ('lists.rs', ' && self.version().eq(list.version())', ''), 'lang_remark': ('lists.rs', 'if !remark(&tag) { tags.insert(tag); }', 'tags.insert(tag);'), 'remark_edc': ('lists.rs', 'tag == "edc" || ', ''), 'remark_plays': ('lists.rs', ' || tag.ends_with(" compatible")', ''), 'regions_order': ('lists.rs', 'tag.sort()', ''), 'parted_never': ('lists.rs', 'parted(&plain(title))', 'plain(title)'), 'parted_all': ('lists.rs', 'parted(&plain(title))', 'plain(title).replace(" ", "")'), 'lang_differ': ('lists.rs', '(a, b) => a == b', '_ => true'), 'lang_region': ('lists.rs', 'self.regions() == list.regions() && self.title', 'self.title'), 'lang_back': ('lists.rs', '(Some(t), None) | (None, Some(t))', '(Some(t), None)'),
     'keep_quiet': ('lib.rs', 'if !gone.is_empty() { r.gone', 'if false { r.gone'), 'keep_sha': ('lib.rs', 'lists::git_sha(&off)', 'lists::git_sha(&text)'),
-    'mark_never': ('lib.rs', 'if folder::any_on(&data) { "*" }', 'if false { "*" }'), 'mark_tag': ('lib.rs', 'console.map_or("", |c| c.tag.as_str())', '""'), 'mark_kind': ('lib.rs', 'if common.join(format!("{}.system", parts[0])).is_file() {', 'if false {'),
+    'mark_never': ('lib.rs', 'if folder::any_on(&data) { "*" }', 'if false { "*" }'), 'mark_tag': ('lib.rs', 'console.map_or("", |c| c.tag.as_str())', '""'), 'mark_kind': ('lib.rs', 'if card::is_file(&common.join(format!("{}.system", parts[0]))) {', 'if false {'),
     'switch_none': ('lib.rs', 'if let Some(d) = folder::with_switches(&data) {', 'if let Some(d) = folder::with_switches(&data).filter(|_| false) {'), 'switch_all': ('folder.rs', '.filter(|c| c.1.switch.is_none())', ''), 'switch_head': ('folder.rs', '    all.retain(|_, c| !c.code.is_empty());\n', ''),
     'switch_on': ('folder.rs', 'cheat{n}_enable = false{end}', 'cheat{n}_enable = true{end}'), 'switch_end': ('folder.rs', 'if !l.ends_with(b"\\n") { out.extend(end.as_bytes()) }', ''), 'switch_place': ('folder.rs', 'if last[&n] == i && missing', 'if missing'),
     'own_never': ('folder.rs', 'if found.is_empty() { return false }', 'return false;'), 'own_made': ('folder.rs', 'if data.starts_with(MARK) {', 'if false {'), 'own_junk': ('folder.rs', 'if cheats(&data).is_empty() { left', 'if false { left'),
     'own_ext': ('folder.rs', 'for n in [card::stem(&f), card::name(&f)] { games', 'for n in [card::stem(&f)] { games'), 'own_loose': ('folder.rs', 'found.extend(loose.into_iter()', 'found.extend(loose.into_iter().take(0)'), 'own_case': ('folder.rs', 'let stem = card::stem(path).to_lowercase();', 'let stem = card::stem(path);'),
-    'file_read': ('folder.rs', '.filter(|c| !c.0.iter().any(|i| has_file(i, known)))', ''), 'file_move': ('folder.rs', '.filter(|i| !own || has_file(i, known))', ''), 'file_damaged': ('folder.rs', ' || common().join(format!("{id}.system")).is_file()', ''),
+    'file_read': ('folder.rs', '.filter(|c| !c.0.iter().any(|i| has_file(i, known)))', ''), 'file_move': ('folder.rs', '.filter(|i| !own || has_file(i, known))', ''), 'file_damaged': ('folder.rs', ' || card::is_file(&common().join(format!("{id}.system")))', ''),
     'file_known': ('folder.rs', 'let own = uses && ids', 'let own = ids'),
     'own_folder': ('folder.rs', 'if let Some(c) = consoles.iter().find(|c| folders', 'if let Some(c) = consoles.iter().filter(|_| false).find(|c| folders'), 'own_case': ('folder.rs', '.find(|n| n.eq_ignore_ascii_case(platform))', '.find(|_| false)'),
-    'name_never': ('folder.rs', 'name.filter(|n| (1..=23)', 'name.filter(|n| false && (1..=23)'), 'name_long': ('folder.rs', '(1..=23)', '(1..=99)'), 'name_plain': ('folder.rs', "n.bytes().all(|b| (b' '..=b'~').contains(&b) && b != b'|')", 'true'), 'name_line': ('lib.rs', 'names.insert(parts[0].clone(), shown.clone());', ''), 'name_all': ('lib.rs', 'if !common.join(format!("{}.system", parts[0])).is_file() { names', 'if true { names'), 'name_sort': ('lib.rs', 'Some((shown.to_lowercase(), parts', 'Some((String::new(), parts'), 'own_code': ('lib.rs', 'codes.get(&(console.into(), game.into())).cloned()', 'codes.get(&(console.into(), game.into())).cloned().filter(|_| false)'),
-    'own_waiting': ('folder.rs', 'if !consoles.iter().any(|c| card::name(&c.folder) == console) {', 'if false {'), 'own_kind': ('folder.rs', '.is_file() { data } else', '.is_dir() { data } else'), 'own_other': ('folder.rs', '.filter(|p| beside.is_none_or(|b| b == *p))', ''), 'own_long': ('folder.rs', '>= 236 { left', '>= 999 { left'),
+    'name_never': ('folder.rs', 'name.filter(|n| (1..=23)', 'name.filter(|n| false && (1..=23)'), 'name_long': ('folder.rs', '(1..=23)', '(1..=99)'), 'name_plain': ('folder.rs', "n.bytes().all(|b| (b' '..=b'~').contains(&b) && b != b'|')", 'true'), 'name_line': ('lib.rs', 'names.insert(parts[0].clone(), shown.clone());', ''), 'name_all': ('lib.rs', 'if !card::is_file(&common.join(format!("{}.system", parts[0]))) { names', 'if true { names'), 'name_sort': ('lib.rs', 'Some((shown.to_lowercase(), parts', 'Some((String::new(), parts'), 'own_code': ('lib.rs', 'codes.get(&(console.into(), game.into())).cloned()', 'codes.get(&(console.into(), game.into())).cloned().filter(|_| false)'),
+    'own_waiting': ('folder.rs', 'if !consoles.iter().any(|c| card::name(&c.folder) == console) {', 'if false {'), 'own_kind': ('folder.rs', 'if card::is_file(&common().join(format!("{console}.system"))) { data } else', 'if card::is_dir(&common().join(format!("{console}.system"))) { data } else'), 'own_other': ('folder.rs', '.filter(|p| beside.is_none_or(|b| b == *p))', ''), 'own_long': ('folder.rs', '>= 236 { left', '>= 999 { left'),
     'own_late': ('lib.rs', '    if moved { list_games(&consoles, &copies()) }\n    let done', '    let done'), 'move_all': ('folder.rs', 'if beside.is_some() && folder_cores.is_empty() && !beside_cores.is_empty() {', 'if false {'), 'move_deaf': ('folder.rs', '} else if slot { c.1', '} else { c.1'), 'move_both': ('folder.rs', 'folder_cores.is_empty() && !beside_cores', '!beside_cores'),
     'move_none': ('folder.rs', 'folder_cores.is_empty() && !beside_cores.is_empty() {', 'folder_cores.is_empty() {'), 'move_warn': ('folder.rs', 'if beside.is_some() { lost', 'if false { lost'), 'move_over': ('folder.rs', 'if all_off(&d) != all_off(data) { return', 'if false { return'), 'move_same': ('folder.rs', 'if all_off(&d) != all_off(data) {', 'if d != data {'),
-    'move_taken': ('folder.rs', 'Ok(_) if long.exists() =>', 'Ok(_) if false =>'), 'move_two': ('folder.rs', 'fs::remove_file(from).map_err(|e| format!("it can', 'Ok(()).map_err(|e: std::io::Error| format!("it can'), 'move_undo': ('folder.rs', 'if from.is_file() { let _ = fs::remove_file(&to); }', ''), 'move_undo_name': ('folder.rs', 'if aside && !to.exists() {', 'if false {'),
-    'move_first': ('folder.rs', 'if done.is_err() {\n', 'if done.is_err() && { let _ = fs::remove_file(from); true } {\n'), 'move_history': ('folder.rs', '.filter(|l| l.contains(ARROW))', '.filter(|_| false)'), 'spot_plain': ('folder.rs', 'Ok(d) if !crate::lists::placed(&d) => long,', 'Ok(_) if false => long,'), 'spot_back': ('folder.rs', '&& folder.join(&long).is_file() && fs', '&& false && fs'),
+    'move_taken': ('folder.rs', 'Ok(_) if (card::is_file(&long) || card::is_dir(&long)) =>', 'Ok(_) if false =>'), 'move_two': ('folder.rs', 'fs::remove_file(from).map_err(|e| format!("it can', 'Ok(()).map_err(|e: std::io::Error| format!("it can'), 'move_undo': ('folder.rs', 'if card::is_file(from) { let _ = fs::remove_file(&to); }', ''), 'move_undo_name': ('folder.rs', 'if aside && !card::is_file(&to) {', 'if false {'),
+    'move_first': ('folder.rs', 'if done.is_err() {\n', 'if done.is_err() && { let _ = fs::remove_file(from); true } {\n'), 'move_history': ('folder.rs', '.filter(|l| l.contains(ARROW))', '.filter(|_| false)'), 'spot_plain': ('folder.rs', 'Ok(d) if !crate::lists::placed(&d) => long,', 'Ok(_) if false => long,'), 'spot_back': ('folder.rs', '&& card::is_file(&folder.join(&long)) && fs', '&& false && fs'),
     'spot_lost': ('lib.rs', 'card::stem(&path).trim_end_matches(" (downloaded)")', '&card::stem(&path)'), 'half_repair': ('folder.rs', '&& !all.keys().any(|n| bad(*n))', ''), 'half_all': ('folder.rs', 'if bad(n) { Some(false) } else { None }', 'Some(false)'), 'half_word': ('folder.rs', '"true" | "1" => Some(true), "false" | "0" => Some(false), _ => None }', '"false" | "0" => Some(false), _ => Some(true) }'),
     'open_letters': ('fill.rs', ' && one.iter().all(|c| c.is_ascii_hexdigit()', ' && one.iter().all(|c| true || c.is_ascii_hexdigit()'), 'open_ask': ('fill.rs', "let open = one.contains(&b'?') || ", 'let open = '),
     'skipped_silent': ('lib.rs', 'for l in &skipped {', 'for l in Vec::<String>::new() {'), 'skipped_name': ('folder.rs', 'consoles.iter().any(|c| c.name.eq_ignore_ascii_case(name)) || ', ''),
     'skipped_folder': ('folder.rs', ' || !of.is_disjoint(&covered)', ''), 'skipped_twice': ('folder.rs', '.map(|p| card::stem(&p)).collect();\n        (!games', '.map(|p| card::name(&p)).collect();\n        (!games'),
     'skipped_advice': ('lib.rs', 'say(if skipped.is_empty() {', 'say(if true {'), 'skipped_first': ('lib.rs', 'say(if skipped.is_empty() {', 'say(if false {'), 'empty_count': ('lib.rs', 'with += usize::from(there(&r) > before);', 'with += 1;'), 'with_all': ('lib.rs', 'with += usize::from(any);', 'with += 1;'), 'with_seen': ('lib.rs', 'Some(there) => *there,', 'Some(_) => false,'), 'with_failed': ('lib.rs', 'let new = there(&r) > before;', 'let new = true;'),
     'empty_left': ('lib.rs', 'cheats.is_empty() && open + left_out > 0', 'cheats.is_empty() && open > 0'),
-    'skipped_none': ('folder.rs', '(!games.is_empty()).then(', 'true.then('), 'skipped_bare': ('folder.rs', 'if !common().is_dir() { return Vec::new() }', ''),
+    'skipped_none': ('folder.rs', '(!games.is_empty()).then(', 'true.then('), 'skipped_bare': ('folder.rs', 'if !card::is_dir(&common()) { return Vec::new() }', ''),
 
 
 
@@ -936,14 +953,14 @@ FAULTS = {
     'copy_empty': ('lib.rs', 'if lists.is_empty() { return', 'if false { return'), 'copy_goes_on': ('lib.rs', 'those that are there keep working.", console.name)); return false }', 'those that are there keep working.", console.name)); return true }'),
     'unused_listed': ('lib.rs', '.kept.is_empty())) { return None }', '.kept.is_empty())) {}'), 'unused_changed': ('lib.rs', 'lists::ours(&data).is_some_and(|o| fill::cut(&o.body, &c.form).kept.is_empty())', 'fill::cut(&data, &c.form).kept.is_empty()'), 'unused_all': ('lib.rs', '.kept.is_empty())) { return None }', '.left_out > 0)) { return None }'), 'games_last': ('lib.rs', '.map_or(text.is_empty(), |d|', '.map_or(true, |d| text.is_empty() ||'),
     'own_copy': ('consoles.rs', 'None => lists.copy()', 'None => None'), 'own_owner': ('consoles.rs', '{BACKUP}/{}/{}", self.repo,', '{BACKUP}/{}/{}", self.repo.rsplit(\'/\').next()?,'), 'own_first': ('consoles.rs', 'Some(b) => Place::new(&b), None', 'Some(_) => lists.copy(), None'),
-    'no_core': ('lib.rs', 'say(if Path::new(card::CARD).join("Assets/cheats/common").is_dir()', 'say(if Path::new(card::CARD).join("Assets/cheats/nothing").is_dir()'), 'busy_files': ('card.rs', 'crate::busy(|| format!("still looking, {} games and playlists so far", found.len()))', ''), 'busy_read': ('cd.rs', 'crate::busy(|| format!("reading the games\' codes: {n} of {all}"));', 'let _ = (n, all);'), 'busy_checked': ('lib.rs', 'busy(|| format!("{n} of {} games checked", games.len()));', 'let _ = n;'), 'busy_always': ('lib.rs', 't.elapsed().as_millis() >=', 't.elapsed().as_millis() + 99999 >='), 'busy_start': ('lib.rs', 'if !consoles.is_empty() { say("\\nLooking for games on the SD card ...") }', ''),
+    'no_core': ('lib.rs', 'say(if card::is_dir(&Path::new(card::CARD).join("Assets/cheats/common"))', 'say(if card::is_dir(&Path::new(card::CARD).join("Assets/cheats/nothing"))'), 'busy_files': ('card.rs', 'crate::busy(|| format!("still looking, {} games and playlists so far", found.len()))', ''), 'busy_read': ('cd.rs', 'crate::busy(|| format!("reading the games\' codes: {n} of {all}"));', 'let _ = (n, all);'), 'busy_checked': ('lib.rs', 'busy(|| format!("{n} of {} games checked", games.len()));', 'let _ = n;'), 'busy_always': ('lib.rs', 't.elapsed().as_millis() >=', 't.elapsed().as_millis() + 99999 >='), 'busy_start': ('lib.rs', 'if !consoles.is_empty() { say("\\nLooking for games on the SD card ...") }', ''),
     'window_all': ('lib.rs', 'k.show(&mut report, false)', 'k.show(&mut report, true)'), 'window_none': ('lib.rs', 'k.show(&mut report, true)', 'k.show(&mut report, false)'), 'count_kept': ('lib.rs', 'r.same.lines.len() + r.kept.lines.len()));', 'r.same.lines.len()));'),
     'open_quiet': ('lib.rs', 'if cut.left_out > 0 { r.open', 'if false { r.open'),
 }
 
 
-def one(wasm):
-    with tempfile.TemporaryDirectory() as t: return check(wasm, Path(t))
+def one(wasm, src=PLUGIN / 'src'):
+    with tempfile.TemporaryDirectory() as t: return check(wasm, Path(t), src)
 
 
 def fault(name, work, builds):
@@ -969,7 +986,7 @@ def fault_in(name, d, file, old, new, out):
     p.write_text(s.replace(old, new))
     r = subprocess.run(['cargo', 'build', '--release', '--locked', '--offline', '-j', '2'], cwd=d, env=os.environ | {'CARGO_TARGET_DIR': str(out)}, capture_output=True, text=True)
     if r.returncode: return f'WRONG {name}: does not build: {r.stderr[-500:]}'
-    try: bad = one(wasm)
+    try: bad = one(wasm, d / 'src')
     except subprocess.TimeoutExpired as e: bad = [f'it never ends ({e.timeout:.0f} s)']
     except (AssertionError, OSError, LookupError, ValueError, TypeError) as e: bad = [f'the check could not go on: {e}'.replace('\n', ' ')]     # what it looks for is not there
     return f'ok    {name}: caught, {bad[0][:150]}' if bad else f'WRONG {name}: not caught'
@@ -977,7 +994,10 @@ def fault_in(name, d, file, old, new, out):
 
 def main():
     a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    a.add_argument('--faults', action='store_true'); a.add_argument('--only', default='', help='these faults, with commas'); a.add_argument('--jobs', type=int, default=4); a = a.parse_args()
+    a.add_argument('--faults', action='store_true'); a.add_argument('--only', default='', help='these faults, with commas'); a.add_argument('--jobs', type=int, default=4); a.add_argument('--runtime', type=Path, help="another Extism runtime: pupdate's own libextism.so, which it unpacks below ~/.net/pupdate"); a = a.parse_args()
+    if a.runtime:       # the extism package with that library in it, for every run
+        import atexit, extism_sys; d = tempfile.mkdtemp(); atexit.register(shutil.rmtree, d, True); shutil.copytree(Path(extism_sys.__file__).parent, Path(d) / 'extism_sys'); so = Path(d) / 'extism_sys' / 'libextism_sys.so'; so.unlink(); shutil.copyfile(a.runtime, so)
+        os.environ['PYTHONPATH'] = d
     subprocess.run(['sh', 'scripts/build.sh'], cwd=PLUGIN, check=True, capture_output=True)
     bad = one(PLUGIN / 'target/wasm32-wasip1/release/plugin.wasm')
     if str(Path.home()).encode() in (PLUGIN / 'target/wasm32-wasip1/release/plugin.wasm').read_bytes(): bad.append('the home folder is in plugin.wasm')

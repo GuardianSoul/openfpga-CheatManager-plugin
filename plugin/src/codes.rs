@@ -1,16 +1,14 @@
 // SPDX-License-Identifier: MIT
-// The games' codes from the run before, in the plugin's own folder on the computer: reading them from a slow or busy card is most of a run
-// that finds nothing new. A file with another size or date is read again. Without that folder, or with a damaged file, every game is read.
+// The codes of games on CD from the run before, in the plugin's own folder on the computer: reading them from a slow or busy card is most of a run
+// that finds nothing new. A file with another size is read again (not its date: see card.rs). Without that folder, or with a damaged file, every game is read.
 use crate::card;
 use std::cell::RefCell;
 use std::collections::BTreeMap;
-use std::fs;
 use std::path::{Path, PathBuf};
-use std::time::UNIX_EPOCH;
 
 const FILE: &str = "host/codes.txt";
 /// The first line; another number when what stands in the file changes.
-const FORM: &str = "codes 1";
+const FORM: &str = "codes 2";
 
 /// In place of a code: the game was read and has none. A game that could not be read is not remembered.
 pub const NONE: &str = "-";
@@ -19,13 +17,10 @@ pub const NONE: &str = "-";
 type Known = BTreeMap<String, [String; 4]>;
 thread_local! { static KNOWN: RefCell<(Option<Known>, Known)> = const { RefCell::new((None, Known::new())) } }
 
-fn state(file: &Path) -> Option<String> {
-    let m = fs::metadata(file).ok()?;
-    Some(format!("{} {}", m.len(), m.modified().ok()?.duration_since(UNIX_EPOCH).ok()?.as_nanos()))
-}
+fn state(file: &Path) -> Option<String> { card::size(file).map(|n| n.to_string()) }
 
 fn load() -> Known {
-    let text = fs::read_to_string(FILE).unwrap_or_default();
+    let text = card::text(FILE).unwrap_or_default();
     let Some(rest) = text.strip_prefix(FORM) else { return Known::new() };
     rest.lines().filter_map(|l| { let mut f = l.split('\t').map(str::to_string); let k = (f.next()?, [f.next()?, f.next()?, f.next()?, f.next()?]); (f.next().as_deref() == Some(".")).then_some(k) }).collect()
 }

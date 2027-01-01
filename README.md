@@ -34,4 +34,5 @@ faults planted in it that the check must catch. Even so, review it with that ori
 ## Licences
 
 - **The plugin's code:** MIT, [LICENSE](LICENSE); the libraries built into `plugin.wasm`: [THIRD_PARTY_LICENSES.md](plugin/THIRD_PARTY_LICENSES.md).
+  [Franknozly](https://github.com/Franknozly) found how to handle files dated before 1970 (`card.rs`).
 - **The cheat lists in `backup/`:** CC BY-SA 4.0. They are an unchanged copy of libretro-database, made by the libretro project and its contributors, and not part of the plugin or its download.
